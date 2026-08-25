@@ -44,8 +44,8 @@ export const AdminView: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Building className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">Administração & Governança</h1>
+            <Building className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">Administração & Governança</h1>
           </div>
           <p className="text-xs text-slate-500 mt-1">
             Configuração da empresa, controle de permissões por perfil, cofre de documentos e trilha de auditoria
@@ -54,7 +54,7 @@ export const AdminView: React.FC = () => {
 
         {/* Onboarding progress bar */}
         <div className="bg-emerald-50 border border-emerald-200 p-3 rounded-2xl flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2F6B3F] text-white font-black text-xs">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#05521F] text-white font-black text-xs">
             88%
           </div>
           <div>
@@ -69,7 +69,7 @@ export const AdminView: React.FC = () => {
         <button
           onClick={() => setAdminTab('empresa')}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 cursor-pointer ${
-            adminTab === 'empresa' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            adminTab === 'empresa' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           Dados da Empresa
@@ -78,7 +78,7 @@ export const AdminView: React.FC = () => {
         <button
           onClick={() => setAdminTab('permissoes')}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 cursor-pointer ${
-            adminTab === 'permissoes' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            adminTab === 'permissoes' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           Perfis & Permissões
@@ -87,7 +87,7 @@ export const AdminView: React.FC = () => {
         <button
           onClick={() => setAdminTab('documentos')}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 cursor-pointer ${
-            adminTab === 'documentos' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            adminTab === 'documentos' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           Cofre de Documentos ({documents.length})
@@ -96,7 +96,7 @@ export const AdminView: React.FC = () => {
         <button
           onClick={() => setAdminTab('auditoria')}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 cursor-pointer ${
-            adminTab === 'auditoria' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            adminTab === 'auditoria' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           Rastreabilidade & Logs ({auditLogs.length})
@@ -107,7 +107,7 @@ export const AdminView: React.FC = () => {
       {adminTab === 'empresa' && (
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <div className="lg:col-span-2 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-4">
-            <h3 className="font-extrabold text-base text-[#17211C] border-b border-slate-100 pb-3">
+            <h3 className="font-extrabold text-base text-[#111827] border-b border-slate-100 pb-3">
               Dados Cadastrais & Fiscais
             </h3>
 
@@ -177,14 +177,14 @@ export const AdminView: React.FC = () => {
             </div>
 
             <div className="flex justify-end pt-3">
-              <button className="rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-5 py-2.5 text-xs font-bold transition-colors cursor-pointer border border-[#5F8F4E]/30">
+              <button className="rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-5 py-2.5 text-xs font-bold transition-colors cursor-pointer border border-[#05521F]/30">
                 Salvar Alterações
               </button>
             </div>
           </div>
 
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-4">
-            <h3 className="font-extrabold text-base text-[#17211C] border-b border-slate-100 pb-3">
+            <h3 className="font-extrabold text-base text-[#111827] border-b border-slate-100 pb-3">
               Dados Bancários & PIX
             </h3>
 
@@ -211,7 +211,7 @@ export const AdminView: React.FC = () => {
       {/* TAB 2: PERMISSÕES */}
       {adminTab === 'permissoes' && (
         <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-4">
-          <h3 className="font-extrabold text-base text-[#17211C]">Matriz de Perfis & Acessos da Plataforma</h3>
+          <h3 className="font-extrabold text-base text-[#111827]">Matriz de Perfis & Acessos da Plataforma</h3>
           <p className="text-xs text-slate-500">Controle granular de visualização e edição de módulos</p>
 
           <div className="overflow-x-auto">
@@ -277,9 +277,9 @@ export const AdminView: React.FC = () => {
             <div key={doc.id} className="p-5 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-3">
               <div className="flex justify-between items-start">
                 <div className="flex items-center gap-2.5">
-                  <FileText className="h-5 w-5 text-[#2F6B3F]" />
+                  <FileText className="h-5 w-5 text-[#05521F]" />
                   <div>
-                    <h4 className="font-bold text-sm text-[#17211C]">{doc.title}</h4>
+                    <h4 className="font-bold text-sm text-[#111827]">{doc.title}</h4>
                     <p className="text-xs text-slate-500">{doc.category} • {doc.relatedName || ''}</p>
                   </div>
                 </div>
@@ -309,7 +309,7 @@ export const AdminView: React.FC = () => {
       {/* TAB 4: AUDITORIA / LOGS */}
       {adminTab === 'auditoria' && (
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
-          <h3 className="font-black text-sm text-[#17211C]">Trilha de Rastreabilidade & Auditoria</h3>
+          <h3 className="font-black text-sm text-[#111827]">Trilha de Rastreabilidade & Auditoria</h3>
           <p className="text-xs text-slate-500">Histórico de ações críticas realizadas por usuários na empresa</p>
 
           <div className="divide-y divide-slate-100 text-xs">

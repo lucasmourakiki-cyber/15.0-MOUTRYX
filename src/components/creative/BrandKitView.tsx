@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useApp } from '../../context/AppContext';
-import moutryxOfficialLogo from '../../assets/images/moutryx_official_logo_1787452104677.jpg';
-import moutryxSymbolIcon from '../../assets/images/moutryx_symbol_icon_1787452117866.jpg';
+import moutryxOfficialLogo from '../../assets/images/moutryx_uploaded_logo.png';
+import moutryxSymbolIcon from '../../assets/images/moutryx_uploaded_logo.png';
 import {
   Palette,
   Upload,
@@ -38,9 +38,9 @@ export const BrandKitView: React.FC = () => {
   const [companyName, setCompanyName] = useState(brandKit.companyName || '');
   const [tradeName, setTradeName] = useState(brandKit.tradeName || '');
   const [slogan, setSlogan] = useState(brandKit.slogan || '');
-  const [primaryColor, setPrimaryColor] = useState(brandKit.primaryColor || '#123C2A');
-  const [secondaryColor, setSecondaryColor] = useState(brandKit.secondaryColor || '#2F6B3F');
-  const [accentColor, setAccentColor] = useState(brandKit.accentColor || '#D8C7A3');
+  const [primaryColor, setPrimaryColor] = useState(brandKit.primaryColor || '#111827');
+  const [secondaryColor, setSecondaryColor] = useState(brandKit.secondaryColor || '#05521F');
+  const [accentColor, setAccentColor] = useState(brandKit.accentColor || '#667085');
   const [whatsapp, setWhatsapp] = useState(brandKit.whatsapp || '');
   const [phone, setPhone] = useState(brandKit.phone || '');
   const [instagram, setInstagram] = useState(brandKit.instagram || '');
@@ -115,8 +115,8 @@ export const BrandKitView: React.FC = () => {
       <div className="rounded-2xl bg-white p-6 shadow-sm border border-slate-200">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="flex items-start gap-4">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#123C2A] text-white shadow-md">
-              <Palette className="h-6 w-6 text-[#D8C7A3]" />
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#111827] text-white shadow-md">
+              <Palette className="h-6 w-6 text-[#667085]" />
             </div>
             <div>
               <h2 className="text-xl font-black text-slate-900">Minha Identidade Visual</h2>
@@ -141,7 +141,7 @@ export const BrandKitView: React.FC = () => {
         <div className="lg:col-span-2 space-y-6">
           <form onSubmit={handleSaveBrandKit} className="rounded-2xl bg-white p-6 shadow-sm border border-slate-200 space-y-6">
             <h3 className="text-base font-bold text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-3">
-              <Building className="h-4 w-4 text-[#2F6B3F]" />
+              <Building className="h-4 w-4 text-[#05521F]" />
               Dados da Empresa & Slogan Comercial
             </h3>
 
@@ -155,7 +155,7 @@ export const BrandKitView: React.FC = () => {
                   value={tradeName}
                   onChange={(e) => setTradeName(e.target.value)}
                   placeholder="Ex: AeroAgro Drones"
-                  className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-[#2F6B3F] focus:ring-1 focus:ring-[#2F6B3F] outline-none"
+                  className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-[#05521F] focus:ring-1 focus:ring-[#05521F] outline-none"
                   required
                 />
               </div>
@@ -169,7 +169,7 @@ export const BrandKitView: React.FC = () => {
                   value={companyName}
                   onChange={(e) => setCompanyName(e.target.value)}
                   placeholder="Ex: AeroAgro Pulverização de Precisão Ltda"
-                  className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm text-slate-700 focus:border-[#2F6B3F] focus:ring-1 focus:ring-[#2F6B3F] outline-none"
+                  className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm text-slate-700 focus:border-[#05521F] focus:ring-1 focus:ring-[#05521F] outline-none"
                 />
               </div>
             </div>
@@ -183,7 +183,7 @@ export const BrandKitView: React.FC = () => {
                 value={slogan}
                 onChange={(e) => setSlogan(e.target.value)}
                 placeholder="Ex: Alta tecnologia e máxima precisão para sua lavoura."
-                className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm text-slate-800 focus:border-[#2F6B3F] focus:ring-1 focus:ring-[#2F6B3F] outline-none"
+                className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm text-slate-800 focus:border-[#05521F] focus:ring-1 focus:ring-[#05521F] outline-none"
               />
               <p className="text-[11px] text-slate-500 mt-1">
                 A IA pode utilizar este slogan em artes institucionais e banners de divulgação.
@@ -193,7 +193,7 @@ export const BrandKitView: React.FC = () => {
             {/* Colors */}
             <div className="border-t border-slate-100 pt-5">
               <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider mb-3 flex items-center gap-1.5">
-                <Palette className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                <Palette className="h-3.5 w-3.5 text-[#05521F]" />
                 Paleta de Cores da Marca
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -250,7 +250,7 @@ export const BrandKitView: React.FC = () => {
             {/* Contacts */}
             <div className="border-t border-slate-100 pt-5">
               <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider mb-3 flex items-center gap-1.5">
-                <Phone className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                <Phone className="h-3.5 w-3.5 text-[#05521F]" />
                 Contatos Comerciais (Exibidos nos Criativos)
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -263,7 +263,7 @@ export const BrandKitView: React.FC = () => {
                       value={whatsapp}
                       onChange={(e) => setWhatsapp(e.target.value)}
                       placeholder="(66) 99655-2244"
-                      className="w-full pl-9 rounded-xl border border-slate-200 py-2 text-sm text-slate-800 focus:border-[#2F6B3F] outline-none"
+                      className="w-full pl-9 rounded-xl border border-slate-200 py-2 text-sm text-slate-800 focus:border-[#05521F] outline-none"
                     />
                   </div>
                 </div>
@@ -277,7 +277,7 @@ export const BrandKitView: React.FC = () => {
                       value={instagram}
                       onChange={(e) => setInstagram(e.target.value)}
                       placeholder="@aeroagrodrones.mt"
-                      className="w-full pl-9 rounded-xl border border-slate-200 py-2 text-sm text-slate-800 focus:border-[#2F6B3F] outline-none"
+                      className="w-full pl-9 rounded-xl border border-slate-200 py-2 text-sm text-slate-800 focus:border-[#05521F] outline-none"
                     />
                   </div>
                 </div>
@@ -291,7 +291,7 @@ export const BrandKitView: React.FC = () => {
                       value={city}
                       onChange={(e) => setCity(e.target.value)}
                       placeholder="Sorriso / MT"
-                      className="w-full pl-9 rounded-xl border border-slate-200 py-2 text-sm text-slate-800 focus:border-[#2F6B3F] outline-none"
+                      className="w-full pl-9 rounded-xl border border-slate-200 py-2 text-sm text-slate-800 focus:border-[#05521F] outline-none"
                     />
                   </div>
                 </div>
@@ -305,7 +305,7 @@ export const BrandKitView: React.FC = () => {
                       value={region}
                       onChange={(e) => setRegion(e.target.value)}
                       placeholder="Médio-Norte MT (Sorriso, Sinop, Lucas)"
-                      className="w-full pl-9 rounded-xl border border-slate-200 py-2 text-sm text-slate-800 focus:border-[#2F6B3F] outline-none"
+                      className="w-full pl-9 rounded-xl border border-slate-200 py-2 text-sm text-slate-800 focus:border-[#05521F] outline-none"
                     />
                   </div>
                 </div>
@@ -361,9 +361,9 @@ export const BrandKitView: React.FC = () => {
             <div className="pt-2 flex justify-end">
               <button
                 type="submit"
-                className="flex items-center gap-2 rounded-xl bg-[#123C2A] hover:bg-[#2F6B3F] text-white px-6 py-2.5 text-sm font-bold shadow-sm transition-all cursor-pointer"
+                className="flex items-center gap-2 rounded-xl bg-[#111827] hover:bg-[#05521F] text-white px-6 py-2.5 text-sm font-bold shadow-sm transition-all cursor-pointer"
               >
-                <Sparkles className="h-4 w-4 text-[#D8C7A3]" />
+                <Sparkles className="h-4 w-4 text-[#667085]" />
                 Salvar Identidade Visual
               </button>
             </div>
@@ -374,7 +374,7 @@ export const BrandKitView: React.FC = () => {
         <div className="space-y-6">
           <div className="rounded-2xl bg-white p-6 shadow-sm border border-slate-200">
             <h3 className="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4 flex items-center gap-2">
-              <Sparkles className="h-4 w-4 text-[#2F6B3F]" />
+              <Sparkles className="h-4 w-4 text-[#05521F]" />
               Simulação de Aplicação de Marca
             </h3>
 
@@ -434,7 +434,7 @@ export const BrandKitView: React.FC = () => {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
           <div>
             <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
-              <Camera className="h-5 w-5 text-[#2F6B3F]" />
+              <Camera className="h-5 w-5 text-[#05521F]" />
               Biblioteca de Fotos Reais para Referência de IA
             </h3>
             <p className="text-xs text-slate-500 mt-0.5">
@@ -444,7 +444,7 @@ export const BrandKitView: React.FC = () => {
 
           <button
             onClick={() => setIsAddingRef(true)}
-            className="flex items-center gap-2 rounded-xl bg-[#2F6B3F] hover:bg-[#123C2A] text-white px-4 py-2 text-xs font-bold shadow-xs transition-all cursor-pointer self-start sm:self-auto"
+            className="flex items-center gap-2 rounded-xl bg-[#05521F] hover:bg-[#111827] text-white px-4 py-2 text-xs font-bold shadow-xs transition-all cursor-pointer self-start sm:self-auto"
           >
             <Plus className="h-4 w-4" />
             Adicionar Foto Real
@@ -465,7 +465,7 @@ export const BrandKitView: React.FC = () => {
               onClick={() => setActiveRefCategory(cat.id as any)}
               className={`rounded-xl px-3.5 py-1.5 text-xs font-bold whitespace-nowrap transition-colors cursor-pointer ${
                 activeRefCategory === cat.id
-                  ? 'bg-[#123C2A] text-white shadow-xs'
+                  ? 'bg-[#111827] text-white shadow-xs'
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
             >
@@ -550,7 +550,7 @@ export const BrandKitView: React.FC = () => {
 
               <button
                 type="submit"
-                className="rounded-lg bg-[#123C2A] text-white px-4 py-2 text-xs font-bold shadow-xs hover:bg-[#2F6B3F] transition-colors cursor-pointer"
+                className="rounded-lg bg-[#111827] text-white px-4 py-2 text-xs font-bold shadow-xs hover:bg-[#05521F] transition-colors cursor-pointer"
               >
                 Salvar Foto
               </button>
@@ -572,7 +572,7 @@ export const BrandKitView: React.FC = () => {
 
               <div className="p-3 bg-white space-y-1">
                 <div className="flex items-center justify-between">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#2F6B3F] bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-100">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#05521F] bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-100">
                     {ref.category === 'drone' ? (ref.droneModel || 'Drone') : ref.category}
                   </span>
                   <button

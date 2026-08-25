@@ -525,7 +525,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xs">
       <div className="relative w-full max-w-3xl max-h-[90vh] rounded-2xl bg-white p-6 shadow-2xl overflow-y-auto space-y-4 text-slate-800">
         <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-          <div className="flex items-center gap-2 text-[#2F6B3F] font-black text-base">
+          <div className="flex items-center gap-2 text-[#05521F] font-black text-base">
             <ClipboardList className="h-5 w-5" /> Nova Ordem de Serviço (OS)
           </div>
           <button onClick={onClose} className="text-slate-400 hover:text-slate-600">
@@ -550,7 +550,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
               <select
                 value={clientId}
                 onChange={(e) => handleClientChange(e.target.value)}
-                className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-semibold text-slate-800 focus:border-[#2F6B3F] focus:outline-hidden"
+                className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-semibold text-slate-800 focus:border-[#05521F] focus:outline-hidden"
               >
                 {clients.length === 0 ? (
                   <option value="">Nenhum cliente cadastrado</option>
@@ -572,7 +572,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                 value={propertyId}
                 onChange={(e) => handlePropertyChange(e.target.value)}
                 disabled={clientProperties.length === 0}
-                className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-semibold text-slate-800 focus:border-[#2F6B3F] focus:outline-hidden disabled:bg-slate-100"
+                className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-semibold text-slate-800 focus:border-[#05521F] focus:outline-hidden disabled:bg-slate-100"
               >
                 {clientProperties.length === 0 ? (
                   <option value="">Cliente sem fazendas cadastradas</option>
@@ -602,7 +602,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                 value={talhaoId}
                 onChange={(e) => handleTalhaoChange(e.target.value)}
                 disabled={propertyTalhoes.length === 0}
-                className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-semibold text-slate-800 focus:border-[#2F6B3F] focus:outline-hidden disabled:bg-slate-100"
+                className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-semibold text-slate-800 focus:border-[#05521F] focus:outline-hidden disabled:bg-slate-100"
               >
                 {propertyTalhoes.length === 0 ? (
                   <option value="">Fazenda sem talhões</option>
@@ -871,14 +871,14 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                 <button
                   type="button"
                   onClick={handleAddProduct}
-                  className="text-[#2F6B3F] font-bold text-xs flex items-center gap-1 hover:bg-emerald-100 bg-emerald-50 px-2.5 py-1 rounded-lg transition-colors cursor-pointer border border-[#5F8F4E]/30"
+                  className="text-[#05521F] font-bold text-xs flex items-center gap-1 hover:bg-emerald-100 bg-emerald-50 px-2.5 py-1 rounded-lg transition-colors cursor-pointer border border-[#05521F]/30"
                 >
                   <Plus className="h-3.5 w-3.5" /> Adicionar do Catálogo
                 </button>
                 <button
                   type="button"
                   onClick={handleAddManualProduct}
-                  className="text-[#2F6B3F] font-bold text-xs flex items-center gap-1 hover:bg-emerald-100 bg-emerald-50 px-2.5 py-1 rounded-lg transition-colors border border-emerald-200 cursor-pointer"
+                  className="text-[#05521F] font-bold text-xs flex items-center gap-1 hover:bg-emerald-100 bg-emerald-50 px-2.5 py-1 rounded-lg transition-colors border border-emerald-200 cursor-pointer"
                 >
                   <Edit3 className="h-3.5 w-3.5" /> + Escrever Manualmente
                 </button>
@@ -909,7 +909,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                             };
                             setSelectedProducts(updated);
                           }}
-                          className="flex-1 min-w-[150px] rounded-lg border border-amber-300 bg-amber-50/50 p-1.5 font-bold text-xs text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                          className="flex-1 min-w-[150px] rounded-lg border border-amber-300 bg-amber-50/50 p-1.5 font-bold text-xs text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                         />
 
                         <select
@@ -948,9 +948,9 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                               setSelectedProducts(updated);
                             }
                           }}
-                          className="p-1.5 bg-white border border-slate-300 text-slate-600 hover:text-[#2F6B3F] hover:bg-emerald-50 rounded-lg text-[10px] font-bold flex items-center gap-1 shrink-0 cursor-pointer"
+                          className="p-1.5 bg-white border border-slate-300 text-slate-600 hover:text-[#05521F] hover:bg-emerald-50 rounded-lg text-[10px] font-bold flex items-center gap-1 shrink-0 cursor-pointer"
                         >
-                          <Layers className="h-3 w-3 text-[#2F6B3F]" /> Catálogo
+                          <Layers className="h-3 w-3 text-[#05521F]" /> Catálogo
                         </button>
                       </div>
                     ) : (
@@ -1036,7 +1036,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                           updated[idx].plannedTotalQty = Number((dose * areaHa).toFixed(2));
                           setSelectedProducts(updated);
                         }}
-                        className="w-20 sm:w-24 rounded-lg border border-slate-300 bg-white p-1.5 text-xs text-center font-bold text-slate-900 focus:outline-hidden focus:border-[#2F6B3F]"
+                        className="w-20 sm:w-24 rounded-lg border border-slate-300 bg-white p-1.5 text-xs text-center font-bold text-slate-900 focus:outline-hidden focus:border-[#05521F]"
                       />
                       {!isManual && <span className="text-slate-600 font-bold text-[11px]">{sp.unit}</span>}
                     </div>
@@ -1062,7 +1062,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
           <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200 space-y-3">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 text-slate-800 font-bold text-xs uppercase tracking-wider">
-                <SlidersHorizontal className="h-4 w-4 text-[#2F6B3F]" /> Parâmetros de Aplicação
+                <SlidersHorizontal className="h-4 w-4 text-[#05521F]" /> Parâmetros de Aplicação
               </div>
               <span className="text-[11px] font-semibold text-slate-400">Configuração de Voo & Pulverização</span>
             </div>
@@ -1080,7 +1080,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                     placeholder="Ex: 30"
                     value={flightSpeedKmH}
                     onChange={(e) => setFlightSpeedKmH(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 bg-white p-2.5 pr-12 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 bg-white p-2.5 pr-12 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                   />
                   <span className="absolute right-2.5 top-2.5 text-[11px] font-bold text-slate-400">km/h</span>
                 </div>
@@ -1098,7 +1098,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                     placeholder="Ex: 4"
                     value={flightHeightMeters}
                     onChange={(e) => setFlightHeightMeters(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 bg-white p-2.5 pr-8 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 bg-white p-2.5 pr-8 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                   />
                   <span className="absolute right-2.5 top-2.5 text-[11px] font-bold text-slate-400">m</span>
                 </div>
@@ -1116,7 +1116,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                     placeholder="Ex: 7"
                     value={swathWidthMeters}
                     onChange={(e) => setSwathWidthMeters(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 bg-white p-2.5 pr-8 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 bg-white p-2.5 pr-8 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                   />
                   <span className="absolute right-2.5 top-2.5 text-[11px] font-bold text-slate-400">m</span>
                 </div>
@@ -1134,7 +1134,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                     placeholder="Ex: 10"
                     value={caldaVolumeLPerHa}
                     onChange={(e) => setCaldaVolumeLPerHa(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 bg-white p-2.5 pr-12 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 bg-white p-2.5 pr-12 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                   />
                   <span className="absolute right-2.5 top-2.5 text-[11px] font-bold text-slate-400">L/ha</span>
                 </div>
@@ -1147,7 +1147,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                 <select
                   value={dropletSize}
                   onChange={(e) => setDropletSize(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-semibold text-xs text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-semibold text-xs text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                 >
                   <option value="">Selecione...</option>
                   {DROPLET_SIZES.map((size) => (
@@ -1163,7 +1163,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
           {/* FORMA DE PAGAMENTO & CONDIÇÕES */}
           <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200 space-y-3">
             <div className="flex items-center gap-2 text-slate-800 font-bold text-xs uppercase tracking-wider">
-              <CreditCard className="h-4 w-4 text-[#2F6B3F]" /> Forma de Pagamento
+              <CreditCard className="h-4 w-4 text-[#05521F]" /> Forma de Pagamento
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1180,7 +1180,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                       setHarvestPaymentDate('');
                     }
                   }}
-                  className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-bold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 bg-white p-2.5 font-bold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                 >
                   <option value="PIX">PIX</option>
                   <option value="BOLETO">BOLETO</option>
@@ -1192,7 +1192,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
               {paymentMethod === 'PAGAMENTO SAFRA' && (
                 <div className="animate-fadeIn">
                   <label className="font-bold text-emerald-800 block mb-1 flex items-center gap-1">
-                    <Calendar className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                    <Calendar className="h-3.5 w-3.5 text-[#05521F]" />
                     Data Prevista para Pagamento Safra <span className="text-rose-500">*</span>
                   </label>
                   <input
@@ -1214,7 +1214,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
           <div className="p-3.5 bg-slate-50/80 rounded-xl border border-slate-200 space-y-3">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 text-slate-800 font-bold text-xs uppercase tracking-wider">
-                <CloudSun className="h-4 w-4 text-[#2F6B3F]" /> Condições Climáticas da Aplicação
+                <CloudSun className="h-4 w-4 text-[#05521F]" /> Condições Climáticas da Aplicação
               </div>
               <span className="text-[11px] font-semibold text-slate-400">Opcional • Não inventa dados</span>
             </div>
@@ -1229,7 +1229,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                   placeholder="Ex: 25 °C"
                   value={weatherTemp}
                   onChange={(e) => setWeatherTemp(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -1242,7 +1242,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                   placeholder="Ex: 72 %"
                   value={weatherHumidity}
                   onChange={(e) => setWeatherHumidity(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -1255,7 +1255,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                   placeholder="Ex: 8 km/h"
                   value={weatherWindSpeed}
                   onChange={(e) => setWeatherWindSpeed(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -1268,7 +1268,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                   placeholder="Ex: NE"
                   value={weatherWindDirection}
                   onChange={(e) => setWeatherWindDirection(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
             </div>
@@ -1282,7 +1282,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
                 placeholder="Ex: Condições adequadas para aplicação no momento da operação."
                 value={weatherNotes}
                 onChange={(e) => setWeatherNotes(e.target.value)}
-                className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                className="w-full rounded-xl border border-slate-300 bg-white p-2 font-semibold text-xs text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
               />
             </div>
           </div>
@@ -1295,15 +1295,15 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Instruções de acesso à fazenda, ponto de recarga de baterias, orientações ao piloto..."
-              className="w-full rounded-xl border border-slate-300 p-2 text-xs font-medium text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+              className="w-full rounded-xl border border-slate-300 p-2 text-xs font-medium text-slate-800 placeholder:text-slate-400 focus:outline-hidden focus:border-[#05521F]"
             />
           </div>
 
           {/* FINANCIAL SUMMARY & PILOT / CALDISTA COMMISSION BOX */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 p-3.5 bg-emerald-50/50 rounded-xl border border-emerald-200">
             <div>
-              <span className="text-[#123C2A] text-[10px] uppercase font-bold block">Valor Total do Serviço</span>
-              <span className="text-xl font-black text-[#2F6B3F]">
+              <span className="text-[#111827] text-[10px] uppercase font-bold block">Valor Total do Serviço</span>
+              <span className="text-xl font-black text-[#05521F]">
                 R$ {finalAmount.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}
               </span>
               <span className="text-[10px] text-slate-500 block mt-0.5">
@@ -1344,7 +1344,7 @@ export const NewOSModal: React.FC<NewOSModalProps> = ({ isOpen, onClose }) => {
             </button>
             <button
               type="submit"
-              className="rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-5 py-2.5 text-xs font-bold shadow-md transition-colors flex items-center gap-1.5 cursor-pointer border border-[#5F8F4E]/30"
+              className="rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-5 py-2.5 text-xs font-bold shadow-md transition-colors flex items-center gap-1.5 cursor-pointer border border-[#05521F]/30"
             >
               <ClipboardList className="h-4 w-4" /> Criar Ordem de Serviço
             </button>

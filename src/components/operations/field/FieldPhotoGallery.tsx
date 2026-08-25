@@ -44,11 +44,11 @@ export const FieldPhotoGallery: React.FC<FieldPhotoGalleryProps> = ({
       {/* Header */}
       <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
         <div className="flex items-center gap-2">
-          <div className="p-2 rounded-xl bg-[#123C2A] text-[#D8C7A3]">
+          <div className="p-2 rounded-xl bg-[#111827] text-[#667085]">
             <Camera className="h-4 w-4" />
           </div>
           <div>
-            <h4 className="text-sm font-extrabold text-[#123C2A] leading-tight">
+            <h4 className="text-sm font-extrabold text-[#111827] leading-tight">
               Fotos da Operação
             </h4>
             <p className="text-[11px] text-slate-500 font-medium">
@@ -63,7 +63,7 @@ export const FieldPhotoGallery: React.FC<FieldPhotoGalleryProps> = ({
           <button
             type="button"
             onClick={onAddPhoto}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#2F6B3F] hover:bg-[#235330] text-white text-xs font-bold shadow-xs transition-colors cursor-pointer"
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white text-xs font-bold shadow-xs transition-colors cursor-pointer"
           >
             <Camera className="h-3.5 w-3.5" />
             <span>Adicionar Foto</span>
@@ -85,7 +85,7 @@ export const FieldPhotoGallery: React.FC<FieldPhotoGalleryProps> = ({
             <button
               type="button"
               onClick={onAddPhoto}
-              className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#123C2A] text-white text-xs font-extrabold shadow-sm hover:bg-[#0B251A] cursor-pointer"
+              className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#111827] text-white text-xs font-extrabold shadow-sm hover:bg-[#111827] cursor-pointer"
             >
               <Camera className="h-3.5 w-3.5" />
               <span>Tirar Primeira Foto</span>
@@ -143,7 +143,7 @@ export const FieldPhotoGallery: React.FC<FieldPhotoGalleryProps> = ({
             {/* Top Bar */}
             <div className="flex items-center justify-between px-4 py-3 bg-black/60 text-white border-b border-white/10">
               <div className="flex items-center gap-2">
-                <span className="px-2.5 py-0.5 rounded-full bg-[#5F8F4E] text-white text-[10px] font-black">
+                <span className="px-2.5 py-0.5 rounded-full bg-[#05521F] text-white text-[10px] font-black">
                   Foto {selectedIndex + 1} de {photos.length}
                 </span>
                 <span className="text-xs font-bold text-slate-300">

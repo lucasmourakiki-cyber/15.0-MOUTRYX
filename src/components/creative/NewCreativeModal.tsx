@@ -115,7 +115,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
     showBadges: true,
     theme: 'bold_banner',
     textColor: '#FFFFFF',
-    accentColor: brandKit.accentColor || '#D8C7A3',
+    accentColor: brandKit.accentColor || '#667085',
     position: 'bottom',
     fontSizeScale: 'md',
     overlayOpacity: 85,
@@ -580,14 +580,14 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
         {/* Modal Header */}
         <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4 bg-slate-50/90">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#123C2A] text-white shadow-xs">
-              <Wand2 className="h-5 w-5 text-[#D8C7A3]" />
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#111827] text-white shadow-xs">
+              <Wand2 className="h-5 w-5 text-[#667085]" />
             </div>
             <div>
               <div className="flex items-center gap-2">
                 <h3 className="text-base font-black text-slate-900">MOUTRYX CREATIVE</h3>
-                <span className="text-[10px] font-bold uppercase tracking-wider bg-[#123C2A]/10 text-[#123C2A] px-2 py-0.5 rounded-md flex items-center gap-1">
-                  <Sparkles className="h-3 w-3 text-[#2F6B3F]" /> Diretor de Arte IA Especializado
+                <span className="text-[10px] font-bold uppercase tracking-wider bg-[#111827]/10 text-[#111827] px-2 py-0.5 rounded-md flex items-center gap-1">
+                  <Sparkles className="h-3 w-3 text-[#05521F]" /> Diretor de Arte IA Especializado
                 </span>
               </div>
               <p className="text-xs text-slate-500">
@@ -627,7 +627,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                   </div>
                   <button
                     onClick={handleStartCreation}
-                    className="flex items-center gap-2 bg-[#123C2A] text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-[#2F6B3F] transition-all cursor-pointer whitespace-nowrap"
+                    className="flex items-center gap-2 bg-[#111827] text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-[#05521F] transition-all cursor-pointer whitespace-nowrap"
                   >
                     <RefreshCw className="h-3.5 w-3.5" /> Tentar Novamente
                   </button>
@@ -638,10 +638,10 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
               <div className="rounded-3xl bg-slate-900 text-white p-6 sm:p-8 shadow-xl border border-slate-800 space-y-4">
                 <div className="flex items-center justify-between">
                   <label className="text-base sm:text-lg font-black text-white flex items-center gap-2">
-                    <Sparkles className="h-5 w-5 text-[#D8C7A3]" />
+                    <Sparkles className="h-5 w-5 text-[#667085]" />
                     O que você quer divulgar?
                   </label>
-                  <span className="text-[11px] font-bold text-[#D8C7A3] bg-white/10 px-2.5 py-1 rounded-full">
+                  <span className="text-[11px] font-bold text-[#667085] bg-white/10 px-2.5 py-1 rounded-full">
                     Linguagem Natural
                   </span>
                 </div>
@@ -652,7 +652,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                     value={briefingPrompt}
                     onChange={(e) => setBriefingPrompt(e.target.value)}
                     placeholder="Ex: Quero divulgar pulverização de soja em Sorriso para conseguir novos clientes."
-                    className="w-full rounded-2xl bg-slate-800/90 border border-white/20 px-4 py-3.5 text-sm text-white placeholder-slate-400 focus:border-[#D8C7A3] focus:ring-2 focus:ring-[#D8C7A3]/30 outline-none resize-none font-medium leading-relaxed"
+                    className="w-full rounded-2xl bg-slate-800/90 border border-white/20 px-4 py-3.5 text-sm text-white placeholder-slate-400 focus:border-[#667085] focus:ring-2 focus:ring-[#667085]/30 outline-none resize-none font-medium leading-relaxed"
                   />
                 </div>
 
@@ -674,7 +674,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                       onClick={() => setFormat(f.id)}
                       className={`p-3 rounded-2xl border-2 text-left transition-all cursor-pointer flex flex-col justify-between h-24 ${
                         format === f.id
-                          ? 'border-[#2F6B3F] bg-emerald-50/60 shadow-xs'
+                          ? 'border-[#05521F] bg-emerald-50/60 shadow-xs'
                           : 'border-slate-200 bg-white hover:border-slate-300'
                       }`}
                     >
@@ -705,7 +705,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                       onClick={() => setObjective(obj.id)}
                       className={`p-3.5 rounded-2xl border-2 text-left transition-all cursor-pointer flex items-start gap-3 ${
                         objective === obj.id
-                          ? 'border-[#2F6B3F] bg-emerald-50/60 shadow-xs'
+                          ? 'border-[#05521F] bg-emerald-50/60 shadow-xs'
                           : 'border-slate-200 bg-white hover:border-slate-300'
                       }`}
                     >
@@ -727,7 +727,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                   className="w-full flex items-center justify-between p-4 text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors cursor-pointer"
                 >
                   <div className="flex items-center gap-2">
-                    <Sliders className="h-4 w-4 text-[#2F6B3F]" />
+                    <Sliders className="h-4 w-4 text-[#05521F]" />
                     <span>Ajustes Avançados & Equipamento Próprio (Opcional)</span>
                   </div>
                   {showAdvanced ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
@@ -810,7 +810,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                             type="checkbox"
                             checked={useRealDrone}
                             onChange={(e) => setUseRealDrone(e.target.checked)}
-                            className="rounded accent-[#2F6B3F] h-4 w-4"
+                            className="rounded accent-[#05521F] h-4 w-4"
                           />
                           <span>Usar foto do meu drone como referência geométrica</span>
                         </label>
@@ -829,7 +829,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                                 type="button"
                                 onClick={() => setSelectedDronePhoto(img.url)}
                                 className={`relative rounded-lg overflow-hidden aspect-video border-2 transition-all cursor-pointer ${
-                                  selectedDronePhoto === img.url ? 'border-[#2F6B3F] ring-2 ring-[#2F6B3F]/40' : 'border-transparent'
+                                  selectedDronePhoto === img.url ? 'border-[#05521F] ring-2 ring-[#05521F]/40' : 'border-transparent'
                                 }`}
                               >
                                 <img src={img.url} alt={img.title} className="h-full w-full object-cover" />
@@ -846,16 +846,16 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
               {/* PRIMARY CALL TO ACTION BUTTON */}
               <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div className="flex items-center gap-2 text-xs text-slate-500">
-                  <ShieldCheck className="h-4 w-4 text-[#2F6B3F]" />
+                  <ShieldCheck className="h-4 w-4 text-[#05521F]" />
                   <span>Branding vinculado: <strong>{brandKit.tradeName || brandKit.companyName}</strong></span>
                 </div>
 
                 <button
                   type="button"
                   onClick={handleStartCreation}
-                  className="w-full sm:w-auto flex items-center justify-center gap-2.5 rounded-2xl bg-[#123C2A] hover:bg-[#2F6B3F] text-white px-8 py-4 text-sm font-black shadow-lg hover:shadow-xl transition-all cursor-pointer"
+                  className="w-full sm:w-auto flex items-center justify-center gap-2.5 rounded-2xl bg-[#111827] hover:bg-[#05521F] text-white px-8 py-4 text-sm font-black shadow-lg hover:shadow-xl transition-all cursor-pointer"
                 >
-                  <Sparkles className="h-4 w-4 text-[#D8C7A3]" />
+                  <Sparkles className="h-4 w-4 text-[#667085]" />
                   CRIAR CAMPANHA (DIRETOR DE ARTE IA)
                   <ArrowRight className="h-4 w-4 ml-1" />
                 </button>
@@ -867,15 +867,15 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
           {isGenerating && (
             <div className="py-20 text-center space-y-6 animate-fadeIn">
               <div className="relative mx-auto flex h-28 w-28 items-center justify-center">
-                <div className="absolute inset-0 rounded-full border-4 border-[#123C2A]/20 border-t-[#2F6B3F] animate-spin" />
-                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-[#123C2A] text-white shadow-xl">
-                  <Wand2 className="h-10 w-10 text-[#D8C7A3] animate-pulse" />
+                <div className="absolute inset-0 rounded-full border-4 border-[#111827]/20 border-t-[#05521F] animate-spin" />
+                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-[#111827] text-white shadow-xl">
+                  <Wand2 className="h-10 w-10 text-[#667085] animate-pulse" />
                 </div>
               </div>
 
               <div className="space-y-2 max-w-md mx-auto">
                 <h4 className="text-xl font-black text-slate-900">Diretor de Arte IA em Ação</h4>
-                <p className="text-sm font-bold text-[#2F6B3F] animate-pulse">{generationPhase}</p>
+                <p className="text-sm font-bold text-[#05521F] animate-pulse">{generationPhase}</p>
                 <p className="text-xs text-slate-500 leading-relaxed">
                   Gerando fotografia original em alta resolução, compondo copy publicitária e aplicando branding determinístico no espaço negativo.
                 </p>
@@ -891,8 +891,8 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                 <div className="rounded-2xl bg-slate-900 text-white p-4 shadow-md space-y-3">
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-2">
                     <div className="flex items-center gap-2">
-                      <Sparkles className="h-4 w-4 text-[#D8C7A3]" />
-                      <span className="text-xs font-black uppercase tracking-wider text-[#D8C7A3]">
+                      <Sparkles className="h-4 w-4 text-[#667085]" />
+                      <span className="text-xs font-black uppercase tracking-wider text-[#667085]">
                         3 Conceitos Criados pelo Diretor de Arte IA
                       </span>
                     </div>
@@ -908,7 +908,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                         onClick={() => handleSelectConcept(idx)}
                         className={`rounded-xl p-3 text-left transition-all cursor-pointer border flex flex-col justify-between ${
                           activeConceptIndex === idx
-                            ? 'bg-emerald-950/80 border-[#D8C7A3] ring-1 ring-[#D8C7A3]'
+                            ? 'bg-emerald-950/80 border-[#667085] ring-1 ring-[#667085]'
                             : 'bg-slate-800/60 border-white/10 hover:bg-slate-800'
                         }`}
                       >
@@ -917,7 +917,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                             <span className="text-[10px] font-black uppercase text-emerald-400">
                               Conceito {idx + 1}
                             </span>
-                            <span className="text-[10px] font-bold bg-white/10 text-[#D8C7A3] px-2 py-0.5 rounded-full">
+                            <span className="text-[10px] font-bold bg-white/10 text-[#667085] px-2 py-0.5 rounded-full">
                               Score {conc.qualityScore || 98}%
                             </span>
                           </div>
@@ -927,7 +927,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                           </p>
                         </div>
 
-                        <div className="mt-2 flex items-center justify-between text-[10px] font-bold text-[#D8C7A3]">
+                        <div className="mt-2 flex items-center justify-between text-[10px] font-bold text-[#667085]">
                           <span>{activeConceptIndex === idx ? '● Ativo no Studio' : 'Selecionar'}</span>
                           <ArrowRight className="h-3 w-3" />
                         </div>
@@ -960,7 +960,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                         onClick={() => setViewMode('composite')}
                         className={`px-2.5 py-1 text-[10px] font-bold rounded-md transition-all cursor-pointer ${
                           viewMode === 'composite'
-                            ? 'bg-[#123C2A] text-white shadow-xs'
+                            ? 'bg-[#111827] text-white shadow-xs'
                             : 'text-slate-600 hover:text-slate-900'
                         }`}
                       >
@@ -971,7 +971,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                         onClick={() => setViewMode('pure_photo')}
                         className={`px-2.5 py-1 text-[10px] font-bold rounded-md transition-all cursor-pointer ${
                           viewMode === 'pure_photo'
-                            ? 'bg-[#123C2A] text-white shadow-xs'
+                            ? 'bg-[#111827] text-white shadow-xs'
                             : 'text-slate-600 hover:text-slate-900'
                         }`}
                       >
@@ -1008,8 +1008,8 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                             <span
                               className="px-2.5 py-1 rounded-md text-[10px] font-black uppercase tracking-wider shadow-md"
                               style={{
-                                backgroundColor: brandKit.accentColor || '#D8C7A3',
-                                color: brandKit.primaryColor || '#123C2A',
+                                backgroundColor: brandKit.accentColor || '#667085',
+                                color: brandKit.primaryColor || '#111827',
                               }}
                             >
                               {badgeText || 'ALTA PRECISÃO'}
@@ -1047,8 +1047,8 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                               <div
                                 className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider shadow-lg"
                                 style={{
-                                  backgroundColor: brandKit.accentColor || '#D8C7A3',
-                                  color: brandKit.primaryColor || '#123C2A',
+                                  backgroundColor: brandKit.accentColor || '#667085',
+                                  color: brandKit.primaryColor || '#111827',
                                 }}
                               >
                                 <Zap className="h-3.5 w-3.5" />
@@ -1061,8 +1061,8 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                             <div
                               className="rounded-xl p-2.5 flex items-center justify-between text-[11px] font-bold text-white shadow-md backdrop-blur-sm"
                               style={{
-                                backgroundColor: `${brandKit.primaryColor || '#123C2A'}F0`,
-                                borderBottom: `2px solid ${brandKit.accentColor || '#D8C7A3'}`,
+                                backgroundColor: `${brandKit.primaryColor || '#111827'}F0`,
+                                borderBottom: `2px solid ${brandKit.accentColor || '#667085'}`,
                               }}
                             >
                               <div className="flex items-center gap-1.5">
@@ -1096,7 +1096,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                   <div className="w-full max-w-[420px] mt-4 rounded-2xl bg-slate-50 border border-slate-200 p-3.5 space-y-3">
                     <div className="flex items-center justify-between border-b border-slate-200 pb-2">
                       <div className="flex items-center gap-1.5 text-xs font-bold text-slate-800 uppercase tracking-wider">
-                        <ImageIcon className="h-4 w-4 text-[#2F6B3F]" />
+                        <ImageIcon className="h-4 w-4 text-[#05521F]" />
                         <span>Variações Fotográficas por IA</span>
                       </div>
                     </div>
@@ -1124,15 +1124,15 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                     </div>
 
                     {isRegeneratingPhoto && (
-                      <div className="flex items-center justify-center gap-2 text-xs font-bold text-[#2F6B3F] py-1 animate-pulse">
+                      <div className="flex items-center justify-center gap-2 text-xs font-bold text-[#05521F] py-1 animate-pulse">
                         <RefreshCw className="h-3.5 w-3.5 animate-spin" />
                         Compondo nova fotografia original com IA...
                       </div>
                     )}
 
                     <div className="pt-2 border-t border-slate-200">
-                      <label className="flex items-center justify-center gap-2 rounded-xl border border-dashed border-slate-300 hover:border-[#2F6B3F] p-2 text-center cursor-pointer bg-white transition-colors">
-                        <Upload className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                      <label className="flex items-center justify-center gap-2 rounded-xl border border-dashed border-slate-300 hover:border-[#05521F] p-2 text-center cursor-pointer bg-white transition-colors">
+                        <Upload className="h-3.5 w-3.5 text-[#05521F]" />
                         <span className="text-[11px] font-bold text-slate-700">Usar foto enviada da minha fazenda</span>
                         <input
                           type="file"
@@ -1150,7 +1150,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                   {/* Compositor Controls Card */}
                   <div className="rounded-2xl bg-white p-4 border border-slate-200 shadow-xs space-y-3">
                     <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                      <Sliders className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                      <Sliders className="h-3.5 w-3.5 text-[#05521F]" />
                       Textos & Chamadas da Marca
                     </h4>
 
@@ -1162,7 +1162,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                         type="text"
                         value={headline}
                         onChange={(e) => setHeadline(e.target.value)}
-                        className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-bold text-slate-900 outline-none focus:border-[#2F6B3F]"
+                        className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-bold text-slate-900 outline-none focus:border-[#05521F]"
                       />
                     </div>
 
@@ -1174,7 +1174,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                         type="text"
                         value={subtitle}
                         onChange={(e) => setSubtitle(e.target.value)}
-                        className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs text-slate-800 outline-none focus:border-[#2F6B3F]"
+                        className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs text-slate-800 outline-none focus:border-[#05521F]"
                       />
                     </div>
 
@@ -1187,7 +1187,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                           type="text"
                           value={cta}
                           onChange={(e) => setCta(e.target.value)}
-                          className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs text-slate-800 outline-none focus:border-[#2F6B3F]"
+                          className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs text-slate-800 outline-none focus:border-[#05521F]"
                         />
                       </div>
 
@@ -1199,7 +1199,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                           type="text"
                           value={badgeText}
                           onChange={(e) => setBadgeText(e.target.value)}
-                          className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs text-slate-800 outline-none focus:border-[#2F6B3F]"
+                          className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs text-slate-800 outline-none focus:border-[#05521F]"
                         />
                       </div>
                     </div>
@@ -1213,7 +1213,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                           onChange={(e) =>
                             setOverlaySettings({ ...overlaySettings, showLogo: e.target.checked })
                           }
-                          className="rounded accent-[#2F6B3F]"
+                          className="rounded accent-[#05521F]"
                         />
                         Logo
                       </label>
@@ -1224,7 +1224,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                           onChange={(e) =>
                             setOverlaySettings({ ...overlaySettings, showContact: e.target.checked })
                           }
-                          className="rounded accent-[#2F6B3F]"
+                          className="rounded accent-[#05521F]"
                         />
                         Contatos
                       </label>
@@ -1235,7 +1235,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                           onChange={(e) =>
                             setOverlaySettings({ ...overlaySettings, showBadges: e.target.checked })
                           }
-                          className="rounded accent-[#2F6B3F]"
+                          className="rounded accent-[#05521F]"
                         />
                         Selo
                       </label>
@@ -1246,7 +1246,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                           onChange={(e) =>
                             setOverlaySettings({ ...overlaySettings, showCta: e.target.checked })
                           }
-                          className="rounded accent-[#2F6B3F]"
+                          className="rounded accent-[#05521F]"
                         />
                         Botão CTA
                       </label>
@@ -1257,12 +1257,12 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                   <div className="rounded-2xl bg-white p-4 border border-slate-200 shadow-xs space-y-3">
                     <div className="flex items-center justify-between">
                       <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                        <FileText className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                        <FileText className="h-3.5 w-3.5 text-[#05521F]" />
                         Legenda Pronta para Redes Sociais
                       </h4>
                       <button
                         onClick={handleCopyCaption}
-                        className="flex items-center gap-1 text-[11px] font-bold text-[#2F6B3F] hover:text-[#123C2A] bg-emerald-50 px-2 py-1 rounded-md border border-emerald-200 cursor-pointer"
+                        className="flex items-center gap-1 text-[11px] font-bold text-[#05521F] hover:text-[#111827] bg-emerald-50 px-2 py-1 rounded-md border border-emerald-200 cursor-pointer"
                       >
                         {copiedCaption ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
                         {copiedCaption ? 'Copiada!' : 'Copiar Legenda'}
@@ -1283,9 +1283,9 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                     <div className="grid grid-cols-2 gap-2">
                       <button
                         onClick={handleSaveToLibrary}
-                        className="flex items-center justify-center gap-1.5 rounded-xl bg-[#123C2A] hover:bg-[#2F6B3F] text-white py-2.5 text-xs font-bold shadow-xs transition-all cursor-pointer"
+                        className="flex items-center justify-center gap-1.5 rounded-xl bg-[#111827] hover:bg-[#05521F] text-white py-2.5 text-xs font-bold shadow-xs transition-all cursor-pointer"
                       >
-                        {savedSuccess ? <CheckCircle2 className="h-4 w-4 text-emerald-400" /> : <Sparkles className="h-4 w-4 text-[#D8C7A3]" />}
+                        {savedSuccess ? <CheckCircle2 className="h-4 w-4 text-emerald-400" /> : <Sparkles className="h-4 w-4 text-[#667085]" />}
                         {savedSuccess ? 'Salvo na Biblioteca!' : 'Salvar na Biblioteca'}
                       </button>
 
@@ -1304,7 +1304,7 @@ export const NewCreativeModal: React.FC<NewCreativeModalProps> = ({
                         onClick={handleDownloadPurePhoto}
                         className="flex items-center justify-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white py-2 text-xs font-bold shadow-xs transition-all cursor-pointer"
                       >
-                        <Camera className="h-3.5 w-3.5 text-[#D8C7A3]" /> Baixar Foto
+                        <Camera className="h-3.5 w-3.5 text-[#667085]" /> Baixar Foto
                       </button>
 
                       <button

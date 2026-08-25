@@ -101,7 +101,7 @@ export function generateServiceOrderPdfVector(
   let y = 14;
 
   // Header Banner
-  doc.setFillColor(18, 60, 42); // #123C2A Primary Dark
+  doc.setFillColor(18, 60, 42); // #111827 Primary Dark
   doc.rect(10, y, pageWidth - 20, 20, 'F');
 
   doc.setTextColor(255, 255, 255);
@@ -570,7 +570,7 @@ export function openPrintableTab(elementId: string, title: string = 'Documento M
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       font-size: 11pt;
       line-height: 1.4;
-      color: #17211C;
+      color: #111827;
       background: #FFFFFF;
       padding: 24px;
       max-width: 820px;
@@ -612,7 +612,7 @@ export function openPrintableTab(elementId: string, title: string = 'Documento M
     .top-actions {
       margin-bottom: 24px;
       padding: 14px 18px;
-      background: #123C2A;
+      background: #111827;
       color: #FFFFFF;
       border-radius: 10px;
       display: flex;
@@ -620,9 +620,9 @@ export function openPrintableTab(elementId: string, title: string = 'Documento M
       align-items: center;
     }
     .print-btn {
-      background: #2F6B3F;
+      background: #05521F;
       color: white;
-      border: 1px solid #5F8F4E;
+      border: 1px solid #05521F;
       padding: 9px 18px;
       border-radius: 8px;
       font-weight: bold;
@@ -639,7 +639,7 @@ export function openPrintableTab(elementId: string, title: string = 'Documento M
   <div class="top-actions">
     <div>
       <strong style="font-size: 15px;">MOUTRYX — Documento Oficial</strong>
-      <div style="font-size: 12px; color: #D8C7A3; margin-top: 2px;">
+      <div style="font-size: 12px; color: #667085; margin-top: 2px;">
         Clique no botão para imprimir ou salvar como PDF no seu computador.
       </div>
     </div>

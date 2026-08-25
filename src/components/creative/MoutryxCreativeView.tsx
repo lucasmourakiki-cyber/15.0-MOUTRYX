@@ -40,14 +40,14 @@ export const MoutryxCreativeView: React.FC = () => {
   return (
     <div className="space-y-8 animate-fadeIn">
       {/* Hero Welcome Banner */}
-      <div className="relative rounded-3xl bg-gradient-to-br from-[#123C2A] via-[#1a4a35] to-[#0d2a1d] text-white p-6 sm:p-8 shadow-xl border border-emerald-800/40 overflow-hidden">
+      <div className="relative rounded-3xl bg-gradient-to-br from-[#111827] via-[#1a4a35] to-[#0d2a1d] text-white p-6 sm:p-8 shadow-xl border border-emerald-800/40 overflow-hidden">
         {/* Background Subtle Tech Rings */}
         <div className="absolute right-0 top-0 -mr-16 -mt-16 h-80 w-80 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none" />
-        <div className="absolute right-20 bottom-0 h-40 w-40 rounded-full bg-[#D8C7A3]/10 blur-2xl pointer-events-none" />
+        <div className="absolute right-20 bottom-0 h-40 w-40 rounded-full bg-[#667085]/10 blur-2xl pointer-events-none" />
 
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 text-[11px] font-bold text-[#D8C7A3] tracking-wide uppercase">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 text-[11px] font-bold text-[#667085] tracking-wide uppercase">
               <Sparkles className="h-3.5 w-3.5" /> MOUTRYX CREATIVE • MARKETING DE PRECISÃO
             </div>
             <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
@@ -62,9 +62,9 @@ export const MoutryxCreativeView: React.FC = () => {
           <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
             <button
               onClick={() => setIsNewCreativeOpen(true)}
-              className="flex items-center gap-2 rounded-2xl bg-[#D8C7A3] hover:bg-white text-[#123C2A] px-5 py-3 text-xs font-black shadow-lg hover:shadow-xl transition-all cursor-pointer"
+              className="flex items-center gap-2 rounded-2xl bg-[#667085] hover:bg-white text-[#111827] px-5 py-3 text-xs font-black shadow-lg hover:shadow-xl transition-all cursor-pointer"
             >
-              <Wand2 className="h-4 w-4 text-[#123C2A]" />
+              <Wand2 className="h-4 w-4 text-[#111827]" />
               Criar Nova Arte
             </button>
 
@@ -72,7 +72,7 @@ export const MoutryxCreativeView: React.FC = () => {
               onClick={() => setIsCampaignGeneratorOpen(true)}
               className="flex items-center gap-2 rounded-2xl bg-white/15 hover:bg-white/25 text-white border border-white/20 px-5 py-3 text-xs font-bold shadow-md transition-all cursor-pointer backdrop-blur-sm"
             >
-              <Megaphone className="h-4 w-4 text-[#D8C7A3]" />
+              <Megaphone className="h-4 w-4 text-[#667085]" />
               Criar Campanha
             </button>
           </div>
@@ -87,7 +87,7 @@ export const MoutryxCreativeView: React.FC = () => {
 
           <div className="p-3 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10">
             <span className="text-[10px] uppercase font-bold text-slate-300 tracking-wider">Campanhas Ativas</span>
-            <div className="text-xl font-black text-[#D8C7A3] mt-0.5">{totalCampaigns}</div>
+            <div className="text-xl font-black text-[#667085] mt-0.5">{totalCampaigns}</div>
           </div>
 
           <div className="p-3 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10">
@@ -111,7 +111,7 @@ export const MoutryxCreativeView: React.FC = () => {
             onClick={() => setActiveSubTab('library')}
             className={`flex items-center gap-2 px-5 py-3 text-xs font-bold border-b-2 transition-all cursor-pointer whitespace-nowrap ${
               activeSubTab === 'library'
-                ? 'border-[#2F6B3F] text-[#123C2A] font-black'
+                ? 'border-[#05521F] text-[#111827] font-black'
                 : 'border-transparent text-slate-500 hover:text-slate-900'
             }`}
           >
@@ -122,7 +122,7 @@ export const MoutryxCreativeView: React.FC = () => {
             onClick={() => setActiveSubTab('campaigns')}
             className={`flex items-center gap-2 px-5 py-3 text-xs font-bold border-b-2 transition-all cursor-pointer whitespace-nowrap ${
               activeSubTab === 'campaigns'
-                ? 'border-[#2F6B3F] text-[#123C2A] font-black'
+                ? 'border-[#05521F] text-[#111827] font-black'
                 : 'border-transparent text-slate-500 hover:text-slate-900'
             }`}
           >
@@ -133,7 +133,7 @@ export const MoutryxCreativeView: React.FC = () => {
             onClick={() => setActiveSubTab('brandkit')}
             className={`flex items-center gap-2 px-5 py-3 text-xs font-bold border-b-2 transition-all cursor-pointer whitespace-nowrap ${
               activeSubTab === 'brandkit'
-                ? 'border-[#2F6B3F] text-[#123C2A] font-black'
+                ? 'border-[#05521F] text-[#111827] font-black'
                 : 'border-transparent text-slate-500 hover:text-slate-900'
             }`}
           >

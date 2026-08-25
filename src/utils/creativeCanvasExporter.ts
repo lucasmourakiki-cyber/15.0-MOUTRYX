@@ -62,13 +62,13 @@ export async function exportCreativeToCanvas(
     ctx.drawImage(img, 0, 0, width, height);
   } catch (e) {
     // Fallback background color if image failed to draw
-    ctx.fillStyle = '#123C2A';
+    ctx.fillStyle = '#111827';
     ctx.fillRect(0, 0, width, height);
   }
 
   // 2. High-Legibility Gradients
-  const primaryColor = brandKit.primaryColor || '#123C2A';
-  const accentColor = brandKit.accentColor || '#D8C7A3';
+  const primaryColor = brandKit.primaryColor || '#111827';
+  const accentColor = brandKit.accentColor || '#667085';
   const layout = overlaySettings.theme || 'bold_banner';
 
   // Top gradient for logo / badge

@@ -262,11 +262,11 @@ export const FleetManagementView: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2.5">
-            <div className="h-9 w-9 rounded-xl bg-[#123C2A] text-white flex items-center justify-center shadow-xs">
-              <Plane className="h-5 w-5 text-[#D8C7A3]" />
+            <div className="h-9 w-9 rounded-xl bg-[#111827] text-white flex items-center justify-center shadow-xs">
+              <Plane className="h-5 w-5 text-[#667085]" />
             </div>
             <div>
-              <h1 className="text-xl sm:text-2xl font-black text-[#17211C] tracking-tight">
+              <h1 className="text-xl sm:text-2xl font-black text-[#111827] tracking-tight">
                 Gestão de Frota, Baterias & Manutenção
               </h1>
             </div>
@@ -284,7 +284,7 @@ export const FleetManagementView: React.FC = () => {
                 setEditingDrone(null);
                 setIsDroneModalOpen(true);
               }}
-              className="flex items-center justify-center gap-2 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2.5 text-xs font-bold transition-all shadow-md cursor-pointer border border-[#5F8F4E]/30"
+              className="flex items-center justify-center gap-2 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2.5 text-xs font-bold transition-all shadow-md cursor-pointer border border-[#05521F]/30"
             >
               <Plus className="h-4 w-4" /> Cadastrar Drone
             </button>
@@ -297,7 +297,7 @@ export const FleetManagementView: React.FC = () => {
                 setInitialDroneForBattery(undefined);
                 setIsBatteryModalOpen(true);
               }}
-              className="flex items-center justify-center gap-2 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2.5 text-xs font-bold transition-all shadow-md cursor-pointer border border-[#5F8F4E]/30"
+              className="flex items-center justify-center gap-2 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2.5 text-xs font-bold transition-all shadow-md cursor-pointer border border-[#05521F]/30"
             >
               <Plus className="h-4 w-4" /> Cadastrar Bateria
             </button>
@@ -306,7 +306,7 @@ export const FleetManagementView: React.FC = () => {
           {activeTab === 'manutencoes' && (
             <button
               onClick={() => setIsAddMaintenanceOpen(true)}
-              className="flex items-center justify-center gap-2 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2.5 text-xs font-bold transition-all shadow-md cursor-pointer border border-[#5F8F4E]/30"
+              className="flex items-center justify-center gap-2 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2.5 text-xs font-bold transition-all shadow-md cursor-pointer border border-[#05521F]/30"
             >
               <Wrench className="h-4 w-4" /> Registrar Manutenção
             </button>
@@ -322,7 +322,7 @@ export const FleetManagementView: React.FC = () => {
         <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-1">
           <div className="flex items-center justify-between text-slate-500">
             <span className="text-[10px] font-bold uppercase tracking-wider">Total de Drones</span>
-            <Plane className="h-4 w-4 text-[#2F6B3F]" />
+            <Plane className="h-4 w-4 text-[#05521F]" />
           </div>
           <span className="text-2xl font-black text-slate-900 block">{fleetKPIs.totalDrones}</span>
           <span className="text-[10px] text-slate-400 font-medium">Frota cadastrada</span>
@@ -334,7 +334,7 @@ export const FleetManagementView: React.FC = () => {
             <span className="text-[10px] font-bold uppercase tracking-wider">Drones Ativos</span>
             <CheckCircle2 className="h-4 w-4 text-emerald-600" />
           </div>
-          <span className="text-2xl font-black text-[#2F6B3F] block">{fleetKPIs.activeDrones}</span>
+          <span className="text-2xl font-black text-[#05521F] block">{fleetKPIs.activeDrones}</span>
           <span className="text-[10px] text-emerald-700 font-medium">Prontos para voo</span>
         </div>
 
@@ -344,7 +344,7 @@ export const FleetManagementView: React.FC = () => {
             <span className="text-[10px] font-bold uppercase tracking-wider">Em Manutenção</span>
             <Wrench className="h-4 w-4 text-amber-600" />
           </div>
-          <span className="text-2xl font-black text-[#C6922E] block">{fleetKPIs.maintenanceDrones}</span>
+          <span className="text-2xl font-black text-[#F59E0B] block">{fleetKPIs.maintenanceDrones}</span>
           <span className="text-[10px] text-amber-700 font-medium">Em revisão técnica</span>
         </div>
 
@@ -352,7 +352,7 @@ export const FleetManagementView: React.FC = () => {
         <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-1">
           <div className="flex items-center justify-between text-slate-500">
             <span className="text-[10px] font-bold uppercase tracking-wider">Total de Baterias</span>
-            <BatteryCharging className="h-4 w-4 text-[#2F6B3F]" />
+            <BatteryCharging className="h-4 w-4 text-[#05521F]" />
           </div>
           <span className="text-2xl font-black text-slate-900 block">{fleetKPIs.totalBatteries}</span>
           <span className="text-[10px] text-slate-400 font-medium">Conjunto de células</span>
@@ -364,7 +364,7 @@ export const FleetManagementView: React.FC = () => {
             <span className="text-[10px] font-bold uppercase tracking-wider">Baterias Disponíveis</span>
             <Zap className="h-4 w-4 text-emerald-600" />
           </div>
-          <span className="text-2xl font-black text-[#2F6B3F] block">{fleetKPIs.availableBatteries}</span>
+          <span className="text-2xl font-black text-[#05521F] block">{fleetKPIs.availableBatteries}</span>
           <span className="text-[10px] text-emerald-700 font-medium">Carga apta para uso</span>
         </div>
 
@@ -374,7 +374,7 @@ export const FleetManagementView: React.FC = () => {
             <span className="text-[10px] font-bold uppercase tracking-wider">Baterias em Atenção</span>
             <AlertTriangle className="h-4 w-4 text-amber-600" />
           </div>
-          <span className="text-2xl font-black text-[#C6922E] block">{fleetKPIs.maintenanceBatteries}</span>
+          <span className="text-2xl font-black text-[#F59E0B] block">{fleetKPIs.maintenanceBatteries}</span>
           <span className="text-[10px] text-amber-700 font-medium">Revisão ou limite</span>
         </div>
       </div>
@@ -387,7 +387,7 @@ export const FleetManagementView: React.FC = () => {
           onClick={() => setActiveTab('drones')}
           className={`pb-3 text-xs font-bold transition-all border-b-2 cursor-pointer flex items-center gap-2 ${
             activeTab === 'drones'
-              ? 'border-[#2F6B3F] text-[#2F6B3F]'
+              ? 'border-[#05521F] text-[#05521F]'
               : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
@@ -398,7 +398,7 @@ export const FleetManagementView: React.FC = () => {
           onClick={() => setActiveTab('baterias')}
           className={`pb-3 text-xs font-bold transition-all border-b-2 cursor-pointer flex items-center gap-2 ${
             activeTab === 'baterias'
-              ? 'border-[#2F6B3F] text-[#2F6B3F]'
+              ? 'border-[#05521F] text-[#05521F]'
               : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
@@ -409,7 +409,7 @@ export const FleetManagementView: React.FC = () => {
           onClick={() => setActiveTab('manutencoes')}
           className={`pb-3 text-xs font-bold transition-all border-b-2 cursor-pointer flex items-center gap-2 ${
             activeTab === 'manutencoes'
-              ? 'border-[#2F6B3F] text-[#2F6B3F]'
+              ? 'border-[#05521F] text-[#05521F]'
               : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
@@ -431,7 +431,7 @@ export const FleetManagementView: React.FC = () => {
                 placeholder="Pesquisar drone por nome, modelo, número de série ou tag..."
                 value={droneSearch}
                 onChange={(e) => setDroneSearch(e.target.value)}
-                className="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-200 text-xs font-medium focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] bg-slate-50/50"
+                className="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-200 text-xs font-medium focus:outline-hidden focus:ring-2 focus:ring-[#05521F] bg-slate-50/50"
               />
               {droneSearch && (
                 <button
@@ -449,7 +449,7 @@ export const FleetManagementView: React.FC = () => {
                 onClick={() => setDroneStatusFilter('todos')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                   droneStatusFilter === 'todos'
-                    ? 'bg-[#2F6B3F] text-white shadow-xs'
+                    ? 'bg-[#05521F] text-white shadow-xs'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}
               >
@@ -516,7 +516,7 @@ export const FleetManagementView: React.FC = () => {
                     setEditingDrone(null);
                     setIsDroneModalOpen(true);
                   }}
-                  className="px-4 py-2.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white text-xs font-bold transition-all shadow-md cursor-pointer"
+                  className="px-4 py-2.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white text-xs font-bold transition-all shadow-md cursor-pointer"
                 >
                   <Plus className="h-4 w-4 inline mr-1" /> Cadastrar Drone
                 </button>
@@ -532,7 +532,7 @@ export const FleetManagementView: React.FC = () => {
                 return (
                   <div
                     key={drone.id}
-                    className="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#2F6B3F]/60 hover:shadow-md transition-all flex flex-col justify-between space-y-4 group"
+                    className="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#05521F]/60 hover:shadow-md transition-all flex flex-col justify-between space-y-4 group"
                   >
                     <div className="space-y-3.5">
                       {/* Top Header: Foto + Dados Principais */}
@@ -570,12 +570,12 @@ export const FleetManagementView: React.FC = () => {
                             </span>
                           </div>
 
-                          <h3 className="font-black text-sm text-[#17211C] truncate mt-0.5 group-hover:text-[#2F6B3F] transition-colors">
+                          <h3 className="font-black text-sm text-[#111827] truncate mt-0.5 group-hover:text-[#05521F] transition-colors">
                             {drone.name || drone.model}
                           </h3>
 
                           <div className="flex items-center gap-2 mt-0.5 text-[11px]">
-                            <span className="font-mono font-bold text-[#2F6B3F] bg-emerald-50 px-1.5 py-0.2 rounded border border-emerald-200/60">
+                            <span className="font-mono font-bold text-[#05521F] bg-emerald-50 px-1.5 py-0.2 rounded border border-emerald-200/60">
                               {drone.assetTag}
                             </span>
                             <span className="text-slate-500 truncate">{drone.model}</span>
@@ -598,7 +598,7 @@ export const FleetManagementView: React.FC = () => {
                           <span className="text-emerald-700 font-semibold block text-[10px] uppercase">
                             Área Aplicada
                           </span>
-                          <span className="font-black text-sm text-[#2F6B3F] mt-0.5 block">
+                          <span className="font-black text-sm text-[#05521F] mt-0.5 block">
                             {(drone.accumulatedHectares || 0).toLocaleString('pt-BR')} ha
                           </span>
                         </div>
@@ -617,7 +617,7 @@ export const FleetManagementView: React.FC = () => {
                     <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-1.5">
                       <button
                         onClick={() => setViewingDrone(drone)}
-                        className="flex-1 inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-[#2F6B3F] hover:text-white text-slate-700 text-xs font-bold transition-colors cursor-pointer"
+                        className="flex-1 inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-[#05521F] hover:text-white text-slate-700 text-xs font-bold transition-colors cursor-pointer"
                       >
                         <Eye className="h-3.5 w-3.5" /> Ver detalhes
                       </button>
@@ -671,7 +671,7 @@ export const FleetManagementView: React.FC = () => {
                 placeholder="Pesquisar bateria por identificação, modelo, marca ou drone vinculado..."
                 value={batterySearch}
                 onChange={(e) => setBatterySearch(e.target.value)}
-                className="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-200 text-xs font-medium focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] bg-slate-50/50"
+                className="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-200 text-xs font-medium focus:outline-hidden focus:ring-2 focus:ring-[#05521F] bg-slate-50/50"
               />
               {batterySearch && (
                 <button
@@ -689,7 +689,7 @@ export const FleetManagementView: React.FC = () => {
                 onClick={() => setBatteryStatusFilter('todos')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                   batteryStatusFilter === 'todos'
-                    ? 'bg-[#2F6B3F] text-white shadow-xs'
+                    ? 'bg-[#05521F] text-white shadow-xs'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}
               >
@@ -766,7 +766,7 @@ export const FleetManagementView: React.FC = () => {
                     setEditingBattery(null);
                     setIsBatteryModalOpen(true);
                   }}
-                  className="px-4 py-2.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white text-xs font-bold transition-all shadow-md cursor-pointer"
+                  className="px-4 py-2.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white text-xs font-bold transition-all shadow-md cursor-pointer"
                 >
                   <Plus className="h-4 w-4 inline mr-1" /> Cadastrar Bateria
                 </button>
@@ -783,7 +783,7 @@ export const FleetManagementView: React.FC = () => {
                 return (
                   <div
                     key={bat.id}
-                    className="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#2F6B3F]/60 hover:shadow-md transition-all flex flex-col justify-between space-y-4 group"
+                    className="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#05521F]/60 hover:shadow-md transition-all flex flex-col justify-between space-y-4 group"
                   >
                     <div className="space-y-3.5">
                       {/* Header do Card */}
@@ -792,7 +792,7 @@ export const FleetManagementView: React.FC = () => {
                           <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
                             {bat.manufacturer} • {bat.model}
                           </span>
-                          <h3 className="font-black text-base text-[#17211C] group-hover:text-[#2F6B3F] transition-colors">
+                          <h3 className="font-black text-base text-[#111827] group-hover:text-[#05521F] transition-colors">
                             {bat.identifier}
                           </h3>
                         </div>
@@ -821,7 +821,7 @@ export const FleetManagementView: React.FC = () => {
                           Drone:
                         </span>
                         {linkedDrone ? (
-                          <span className="font-bold text-[#2F6B3F] truncate max-w-[160px]">
+                          <span className="font-bold text-[#05521F] truncate max-w-[160px]">
                             {linkedDrone.name || linkedDrone.model}
                           </span>
                         ) : (
@@ -862,7 +862,7 @@ export const FleetManagementView: React.FC = () => {
                     <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-1.5">
                       <button
                         onClick={() => setViewingBattery(bat)}
-                        className="flex-1 inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-[#2F6B3F] hover:text-white text-slate-700 text-xs font-bold transition-colors cursor-pointer"
+                        className="flex-1 inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-[#05521F] hover:text-white text-slate-700 text-xs font-bold transition-colors cursor-pointer"
                       >
                         <Eye className="h-3.5 w-3.5" /> Ver detalhes
                       </button>
@@ -911,7 +911,7 @@ export const FleetManagementView: React.FC = () => {
               </div>
               <button
                 onClick={() => setIsAddMaintenanceOpen(true)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white text-xs font-bold shadow-xs cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white text-xs font-bold shadow-xs cursor-pointer"
               >
                 <Plus className="h-3.5 w-3.5" /> Novo Registro
               </button>
@@ -1059,7 +1059,7 @@ export const FleetManagementView: React.FC = () => {
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xs">
           <div className="relative w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl border border-slate-200 space-y-4 text-slate-800">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-              <div className="flex items-center gap-2 text-[#2F6B3F] font-black text-sm">
+              <div className="flex items-center gap-2 text-[#05521F] font-black text-sm">
                 <Wrench className="h-5 w-5" /> Registrar Manutenção de Drone
               </div>
               <button
@@ -1076,7 +1076,7 @@ export const FleetManagementView: React.FC = () => {
                 <select
                   value={maintDroneId}
                   onChange={(e) => setMaintDroneId(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 p-2.5 font-bold focus:border-[#2F6B3F] focus:outline-hidden"
+                  className="w-full rounded-xl border border-slate-300 p-2.5 font-bold focus:border-[#05521F] focus:outline-hidden"
                 >
                   {drones.map((d) => (
                     <option key={d.id} value={d.id}>
@@ -1094,7 +1094,7 @@ export const FleetManagementView: React.FC = () => {
                     onChange={(e) =>
                       setMaintType(e.target.value as 'preventiva' | 'corretiva' | 'inspecao' | 'troca_peca')
                     }
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold focus:border-[#2F6B3F] focus:outline-hidden"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold focus:border-[#05521F] focus:outline-hidden"
                   >
                     <option value="preventiva">Preventiva</option>
                     <option value="corretiva">Corretiva</option>
@@ -1109,7 +1109,7 @@ export const FleetManagementView: React.FC = () => {
                     type="number"
                     value={maintCost}
                     onChange={(e) => setMaintCost(parseFloat(e.target.value) || 0)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-bold focus:border-[#2F6B3F] focus:outline-hidden"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-bold focus:border-[#05521F] focus:outline-hidden"
                   />
                 </div>
               </div>
@@ -1120,7 +1120,7 @@ export const FleetManagementView: React.FC = () => {
                   type="text"
                   value={maintProvider}
                   onChange={(e) => setMaintProvider(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 p-2.5 focus:border-[#2F6B3F] focus:outline-hidden"
+                  className="w-full rounded-xl border border-slate-300 p-2.5 focus:border-[#05521F] focus:outline-hidden"
                 />
               </div>
 
@@ -1131,7 +1131,7 @@ export const FleetManagementView: React.FC = () => {
                   value={maintDesc}
                   onChange={(e) => setMaintDesc(e.target.value)}
                   placeholder="Ex: Troca de hélices, calibragem dos bicos e teste em bancada..."
-                  className="w-full rounded-xl border border-slate-300 p-2.5 focus:border-[#2F6B3F] focus:outline-hidden"
+                  className="w-full rounded-xl border border-slate-300 p-2.5 focus:border-[#05521F] focus:outline-hidden"
                 />
               </div>
 
@@ -1145,7 +1145,7 @@ export const FleetManagementView: React.FC = () => {
                 </button>
                 <button
                   type="submit"
-                  className="rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2 text-xs font-bold shadow-md cursor-pointer border border-[#5F8F4E]/30"
+                  className="rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2 text-xs font-bold shadow-md cursor-pointer border border-[#05521F]/30"
                 >
                   Salvar Registro
                 </button>

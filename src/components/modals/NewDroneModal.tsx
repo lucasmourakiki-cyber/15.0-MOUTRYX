@@ -208,10 +208,10 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xs overflow-y-auto">
       <div className="relative w-full max-w-2xl rounded-3xl bg-white shadow-2xl border border-slate-200 overflow-hidden my-6">
         {/* Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-linear-to-r from-slate-900 via-[#123C2A] to-slate-900 text-white">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-linear-to-r from-slate-900 via-[#111827] to-slate-900 text-white">
           <div className="flex items-center gap-3">
             <div className="h-10 w-10 rounded-2xl bg-white/10 flex items-center justify-center border border-white/20">
-              <Plane className="h-5 w-5 text-[#D8C7A3]" />
+              <Plane className="h-5 w-5 text-[#667085]" />
             </div>
             <div>
               <h2 className="text-base font-black tracking-tight text-white">
@@ -249,7 +249,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                     onClick={() => handleSelectPreset(p)}
                     className={`px-2.5 py-1 text-[11px] font-bold rounded-lg transition-all cursor-pointer ${
                       formData.model === p.model
-                        ? 'bg-[#2F6B3F] text-white shadow-xs'
+                        ? 'bg-[#05521F] text-white shadow-xs'
                         : 'bg-white text-slate-700 hover:bg-slate-200 border border-slate-200'
                     }`}
                   >
@@ -262,8 +262,8 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
 
           {/* Seção 1: Identificação & Modelo */}
           <div className="space-y-3">
-            <h3 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
-              <Layers className="h-3.5 w-3.5 text-[#2F6B3F]" /> Identificação da Aeronave
+            <h3 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
+              <Layers className="h-3.5 w-3.5 text-[#05521F]" /> Identificação da Aeronave
             </h3>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -276,7 +276,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   placeholder="Ex: Drone Alpha 01, T50 Fazenda Sede"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className={`w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] ${
+                  className={`w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F] ${
                     errors.name ? 'border-red-400 bg-red-50' : 'border-slate-300'
                   }`}
                 />
@@ -292,7 +292,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   placeholder="Ex: DRONE-01, AGR-2026"
                   value={formData.assetTag}
                   onChange={(e) => setFormData({ ...formData, assetTag: e.target.value })}
-                  className={`w-full rounded-xl border px-3 py-2 text-xs font-bold uppercase focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] ${
+                  className={`w-full rounded-xl border px-3 py-2 text-xs font-bold uppercase focus:outline-hidden focus:ring-2 focus:ring-[#05521F] ${
                     errors.assetTag ? 'border-red-400 bg-red-50' : 'border-slate-300'
                   }`}
                 />
@@ -308,7 +308,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                 <select
                   value={formData.manufacturer}
                   onChange={(e) => setFormData({ ...formData, manufacturer: e.target.value })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 >
                   <option value="DJI Agriculture">DJI Agriculture</option>
                   <option value="XAG">XAG</option>
@@ -327,7 +327,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   placeholder="Ex: DJI Agras T50"
                   value={formData.model}
                   onChange={(e) => setFormData({ ...formData, model: e.target.value })}
-                  className={`w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] ${
+                  className={`w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F] ${
                     errors.model ? 'border-red-400 bg-red-50' : 'border-slate-300'
                   }`}
                 />
@@ -343,7 +343,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   placeholder="Ex: DJI-T50-BR-99882"
                   value={formData.serialNumber}
                   onChange={(e) => setFormData({ ...formData, serialNumber: e.target.value })}
-                  className={`w-full rounded-xl border px-3 py-2 text-xs font-mono font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] ${
+                  className={`w-full rounded-xl border px-3 py-2 text-xs font-mono font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F] ${
                     errors.serialNumber ? 'border-red-400 bg-red-50' : 'border-slate-300'
                   }`}
                 />
@@ -354,8 +354,8 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
 
           {/* Seção 2: Especificações Técnicas & Status */}
           <div className="space-y-3">
-            <h3 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
-              <Plane className="h-3.5 w-3.5 text-[#2F6B3F]" /> Especificações & Status Operacional
+            <h3 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
+              <Plane className="h-3.5 w-3.5 text-[#05521F]" /> Especificações & Status Operacional
             </h3>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -366,7 +366,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                 <select
                   value={formData.status}
                   onChange={(e) => setFormData({ ...formData, status: e.target.value as DroneStatus })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 >
                   <option value="disponivel">🟢 Ativo / Disponível</option>
                   <option value="em_operacao">🔵 Em Operação (Voo)</option>
@@ -385,7 +385,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   max="200"
                   value={formData.tankCapacityLiters}
                   onChange={(e) => setFormData({ ...formData, tankCapacityLiters: parseFloat(e.target.value) || 0 })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
 
@@ -397,7 +397,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   max="2030"
                   value={formData.year}
                   onChange={(e) => setFormData({ ...formData, year: parseInt(e.target.value, 10) || 2026 })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
             </div>
@@ -411,7 +411,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   min="0"
                   value={formData.flightHours}
                   onChange={(e) => setFormData({ ...formData, flightHours: parseFloat(e.target.value) || 0 })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
 
@@ -423,7 +423,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   min="0"
                   value={formData.accumulatedHectares}
                   onChange={(e) => setFormData({ ...formData, accumulatedHectares: parseFloat(e.target.value) || 0 })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-emerald-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-emerald-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
 
@@ -433,7 +433,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   type="date"
                   value={formData.purchaseDate}
                   onChange={(e) => setFormData({ ...formData, purchaseDate: e.target.value })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
             </div>
@@ -445,15 +445,15 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                 placeholder="Ex: PP-AGR-01 ou PR-998271"
                 value={formData.anacRegistration}
                 onChange={(e) => setFormData({ ...formData, anacRegistration: e.target.value })}
-                className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-mono font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-mono font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
               />
             </div>
           </div>
 
           {/* Seção 3: Foto do Drone */}
           <div className="space-y-3">
-            <h3 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
-              <Camera className="h-3.5 w-3.5 text-[#2F6B3F]" /> Foto do Drone
+            <h3 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
+              <Camera className="h-3.5 w-3.5 text-[#05521F]" /> Foto do Drone
             </h3>
 
             <div className="flex flex-col sm:flex-row items-center gap-4">
@@ -502,7 +502,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
                   placeholder="Ou cole a URL direta de uma imagem..."
                   value={formData.photoUrl}
                   onChange={(e) => setFormData({ ...formData, photoUrl: e.target.value })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-1.5 text-xs text-slate-700 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-1.5 text-xs text-slate-700 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
                 <p className="text-[10px] text-slate-400">
                   Formatos aceitos: JPG, PNG ou WebP (máx. 5MB).
@@ -519,7 +519,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
               placeholder="Ex: Equipado com bicos centrífugos e radar omnidirecional. Histórico de revisão em dia."
               value={formData.notes}
               onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-              className="w-full rounded-xl border border-slate-300 p-2.5 text-xs focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+              className="w-full rounded-xl border border-slate-300 p-2.5 text-xs focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
             />
           </div>
 
@@ -535,7 +535,7 @@ export const NewDroneModal: React.FC<NewDroneModalProps> = ({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white text-xs font-bold transition-all shadow-md cursor-pointer border border-[#5F8F4E]/30 disabled:opacity-50"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white text-xs font-bold transition-all shadow-md cursor-pointer border border-[#05521F]/30 disabled:opacity-50"
             >
               <CheckCircle2 className="h-4 w-4" />
               {isSubmitting ? 'Salvando...' : droneToEdit ? 'Salvar Alterações' : 'Concluir Cadastro'}

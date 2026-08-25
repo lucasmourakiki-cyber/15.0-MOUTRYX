@@ -192,7 +192,7 @@ export const ReactivationFlowModal: React.FC<ReactivationFlowModalProps> = ({
         id="reactivation-flow-modal"
       >
         {/* MODAL TOP HEADER */}
-        <div className="bg-[#15231B] text-white px-5 py-4 flex items-center justify-between border-b border-[#243B2E]">
+        <div className="bg-[#111827] text-white px-5 py-4 flex items-center justify-between border-b border-[#111827]">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-lg shadow-inner">
               <Send className="w-5 h-5" />
@@ -225,7 +225,7 @@ export const ReactivationFlowModal: React.FC<ReactivationFlowModalProps> = ({
 
         {/* QUEUE PROGRESS BAR (if multiple) */}
         {isMultiple && (
-          <div className="bg-[#0E1712] px-5 py-2.5 flex items-center justify-between border-b border-[#243B2E] text-xs">
+          <div className="bg-[#111827] px-5 py-2.5 flex items-center justify-between border-b border-[#111827] text-xs">
             <div className="flex items-center gap-2 text-stone-300">
               <span className="font-semibold text-emerald-400">
                 Cliente {currentIndex + 1} de {totalInQueue}:
@@ -257,7 +257,7 @@ export const ReactivationFlowModal: React.FC<ReactivationFlowModalProps> = ({
         )}
 
         {/* MODAL BODY */}
-        <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-5 bg-[#F9FAF7]">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-5 bg-[#F7F8F7]">
           {/* CLIENT SUMMARY CARD */}
           <div className="bg-white rounded-xl p-4 border border-stone-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="space-y-1">
@@ -550,7 +550,7 @@ export const ReactivationFlowModal: React.FC<ReactivationFlowModalProps> = ({
               <button
                 type="button"
                 onClick={handleNextClient}
-                className="inline-flex items-center justify-center gap-1.5 bg-[#15231B] hover:bg-[#20372A] text-white px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm shadow transition-all cursor-pointer"
+                className="inline-flex items-center justify-center gap-1.5 bg-[#111827] hover:bg-[#111827] text-white px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm shadow transition-all cursor-pointer"
               >
                 <span>
                   {currentIndex < totalInQueue - 1 ? 'Próximo Cliente' : 'Concluir Fila'}

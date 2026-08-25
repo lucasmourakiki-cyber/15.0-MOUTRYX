@@ -432,7 +432,7 @@ export const MoutryxReativaView: React.FC<MoutryxReativaViewProps> = ({
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-stone-200/80 pb-6">
         <div>
           <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-2xl bg-[#15231B] text-emerald-400 flex items-center justify-center font-bold text-xl shadow-md border border-[#233B2E]">
+            <div className="w-11 h-11 rounded-2xl bg-[#111827] text-emerald-400 flex items-center justify-center font-bold text-xl shadow-md border border-[#111827]">
               <Target className="w-6 h-6" />
             </div>
             <div>
@@ -566,7 +566,7 @@ export const MoutryxReativaView: React.FC<MoutryxReativaViewProps> = ({
       {/* ========================================== */}
       {/* 3. CONTEXT INSIGHT BANNER */}
       {/* ========================================== */}
-      <div className="bg-[#15231B] text-white p-4 sm:p-5 rounded-2xl shadow-md border border-[#233B2E] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div className="bg-[#111827] text-white p-4 sm:p-5 rounded-2xl shadow-md border border-[#111827] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <div className="w-9 h-9 rounded-xl bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold shrink-0">
             <Sparkles className="w-5 h-5" />
@@ -605,7 +605,7 @@ export const MoutryxReativaView: React.FC<MoutryxReativaViewProps> = ({
               setIsFlowModalOpen(true);
             }
           }}
-          className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-[#0E1712] px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all shadow-sm shrink-0 cursor-pointer hover:scale-102"
+          className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-[#111827] px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all shadow-sm shrink-0 cursor-pointer hover:scale-102"
         >
           <span>Iniciar Reativações ({metrics.highPriorityCount + metrics.mediumPriorityCount})</span>
           <ArrowRight className="w-4 h-4" />
@@ -659,7 +659,7 @@ export const MoutryxReativaView: React.FC<MoutryxReativaViewProps> = ({
                 onClick={() => setActiveFilter(tab.id as FilterTab)}
                 className={`px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-all flex items-center gap-1.5 cursor-pointer ${
                   isSelected
-                    ? 'bg-[#15231B] text-white shadow-xs'
+                    ? 'bg-[#111827] text-white shadow-xs'
                     : 'bg-stone-100 hover:bg-stone-200 text-stone-700'
                 }`}
               >
@@ -703,7 +703,7 @@ export const MoutryxReativaView: React.FC<MoutryxReativaViewProps> = ({
             <button
               type="button"
               onClick={handleOpenSelectedReactivation}
-              className="inline-flex items-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-[#0E1712] px-4 py-2 rounded-xl font-bold text-xs sm:text-sm shadow transition-all cursor-pointer hover:scale-102"
+              className="inline-flex items-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-[#111827] px-4 py-2 rounded-xl font-bold text-xs sm:text-sm shadow transition-all cursor-pointer hover:scale-102"
               id="btn-reactivate-selected"
             >
               <Send className="w-4 h-4" />
@@ -948,7 +948,7 @@ export const MoutryxReativaView: React.FC<MoutryxReativaViewProps> = ({
                           <button
                             type="button"
                             onClick={() => handleOpenSingleReactivation(client)}
-                            className="inline-flex items-center gap-1 bg-[#15231B] hover:bg-[#22392C] text-white px-3 py-1.5 rounded-lg font-bold text-xs shadow-2xs transition-all cursor-pointer hover:scale-102"
+                            className="inline-flex items-center gap-1 bg-[#111827] hover:bg-[#111827] text-white px-3 py-1.5 rounded-lg font-bold text-xs shadow-2xs transition-all cursor-pointer hover:scale-102"
                             id={`btn-reactivate-${client.clientId}`}
                           >
                             <Send className="w-3 h-3 text-emerald-400" />

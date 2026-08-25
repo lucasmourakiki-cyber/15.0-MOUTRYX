@@ -66,7 +66,7 @@ export const CreativePreviewModal: React.FC<CreativePreviewModalProps> = ({
           showBadges: true,
           theme: 'bold_banner',
           textColor: '#FFFFFF',
-          accentColor: brandKit.accentColor || '#D8C7A3',
+          accentColor: brandKit.accentColor || '#667085',
           position: 'bottom',
           fontSizeScale: 'md',
           overlayOpacity: 85,
@@ -104,8 +104,8 @@ export const CreativePreviewModal: React.FC<CreativePreviewModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4 bg-slate-50/80">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#123C2A] text-white shadow-xs">
-              <Sparkles className="h-5 w-5 text-[#D8C7A3]" />
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#111827] text-white shadow-xs">
+              <Sparkles className="h-5 w-5 text-[#667085]" />
             </div>
             <div>
               <h3 className="text-base font-black text-slate-900">{asset.title}</h3>
@@ -231,7 +231,7 @@ export const CreativePreviewModal: React.FC<CreativePreviewModalProps> = ({
               )}
 
               {activeTab === 'whatsapp' && (
-                <div className="w-full max-w-[360px] rounded-2xl bg-[#EFEAE2] p-4 shadow-xl border border-slate-300 space-y-2">
+                <div className="w-full max-w-[360px] rounded-2xl bg-[#F7F8F7] p-4 shadow-xl border border-slate-300 space-y-2">
                   <div className="bg-white rounded-xl p-2.5 shadow-xs space-y-2 max-w-[90%]">
                     <img src={asset.imageUrl} alt="Zap" className="w-full rounded-lg object-cover aspect-video" />
                     <p className="text-xs font-bold text-slate-900">{asset.headline}</p>
@@ -273,7 +273,7 @@ export const CreativePreviewModal: React.FC<CreativePreviewModalProps> = ({
                 <div className="grid grid-cols-2 gap-2">
                   <button
                     onClick={handleCopyCaption}
-                    className="flex items-center justify-center gap-1.5 rounded-xl bg-[#123C2A] hover:bg-[#2F6B3F] text-white py-2.5 text-xs font-bold shadow-xs transition-all cursor-pointer"
+                    className="flex items-center justify-center gap-1.5 rounded-xl bg-[#111827] hover:bg-[#05521F] text-white py-2.5 text-xs font-bold shadow-xs transition-all cursor-pointer"
                   >
                     {copiedCaption ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
                     {copiedCaption ? 'Legenda Copiada!' : 'Copiar Legenda'}

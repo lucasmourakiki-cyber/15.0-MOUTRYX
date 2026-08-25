@@ -97,7 +97,7 @@ export const CreativeLibraryView: React.FC<CreativeLibraryViewProps> = ({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Buscar por cultura, serviço, região ou frase..."
-              className="w-full pl-10 rounded-xl border border-slate-200 py-2.5 text-xs text-slate-800 focus:border-[#2F6B3F] outline-none"
+              className="w-full pl-10 rounded-xl border border-slate-200 py-2.5 text-xs text-slate-800 focus:border-[#05521F] outline-none"
             />
           </div>
 
@@ -116,7 +116,7 @@ export const CreativeLibraryView: React.FC<CreativeLibraryViewProps> = ({
 
             <button
               onClick={onOpenCreateModal}
-              className="flex items-center gap-2 rounded-xl bg-[#123C2A] hover:bg-[#2F6B3F] text-white px-5 py-2.5 text-xs font-black shadow-sm transition-all cursor-pointer"
+              className="flex items-center gap-2 rounded-xl bg-[#111827] hover:bg-[#05521F] text-white px-5 py-2.5 text-xs font-black shadow-sm transition-all cursor-pointer"
             >
               <Plus className="h-4 w-4" />
               Nova Arte
@@ -140,7 +140,7 @@ export const CreativeLibraryView: React.FC<CreativeLibraryViewProps> = ({
               onClick={() => setSelectedFormat(fmt.id)}
               className={`rounded-xl px-3 py-1.5 text-xs font-bold whitespace-nowrap transition-colors cursor-pointer ${
                 selectedFormat === fmt.id
-                  ? 'bg-[#2F6B3F] text-white shadow-xs'
+                  ? 'bg-[#05521F] text-white shadow-xs'
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
             >
@@ -170,7 +170,7 @@ export const CreativeLibraryView: React.FC<CreativeLibraryViewProps> = ({
 
               {/* Top Badges */}
               <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span className="text-[10px] font-black uppercase tracking-wider bg-slate-900/80 backdrop-blur-md text-[#D8C7A3] px-2 py-0.5 rounded-md border border-white/10">
+                <span className="text-[10px] font-black uppercase tracking-wider bg-slate-900/80 backdrop-blur-md text-[#667085] px-2 py-0.5 rounded-md border border-white/10">
                   {asset.crop}
                 </span>
 
@@ -194,7 +194,7 @@ export const CreativeLibraryView: React.FC<CreativeLibraryViewProps> = ({
                 </h4>
                 <div className="flex items-center justify-between text-[10px] text-slate-300">
                   <span>{asset.service}</span>
-                  <span className="font-semibold text-[#D8C7A3]">{brandKit.tradeName}</span>
+                  <span className="font-semibold text-[#667085]">{brandKit.tradeName}</span>
                 </div>
               </div>
             </div>
@@ -203,7 +203,7 @@ export const CreativeLibraryView: React.FC<CreativeLibraryViewProps> = ({
             <div className="p-4 space-y-3 flex-1 flex flex-col justify-between bg-white">
               <div>
                 <div className="flex items-center justify-between text-[11px] text-slate-400 mb-1">
-                  <span className="uppercase font-bold tracking-wider text-[#2F6B3F]">
+                  <span className="uppercase font-bold tracking-wider text-[#05521F]">
                     {asset.format.replace('_', ' ')}
                   </span>
                   <span>{new Date(asset.createdAt).toLocaleDateString('pt-BR')}</span>
@@ -278,8 +278,8 @@ export const CreativeLibraryView: React.FC<CreativeLibraryViewProps> = ({
 
         {filteredAssets.length === 0 && (
           <div className="col-span-full text-center py-16 border-2 border-dashed border-slate-200 rounded-3xl bg-white p-8">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-50 text-[#2F6B3F] mb-4">
-              <Sparkles className="h-8 w-8 text-[#2F6B3F]" />
+            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-50 text-[#05521F] mb-4">
+              <Sparkles className="h-8 w-8 text-[#05521F]" />
             </div>
             <h4 className="text-base font-bold text-slate-900">Nenhum criativo encontrado</h4>
             <p className="text-xs text-slate-500 max-w-md mx-auto mt-1 mb-6">
@@ -287,7 +287,7 @@ export const CreativeLibraryView: React.FC<CreativeLibraryViewProps> = ({
             </p>
             <button
               onClick={onOpenCreateModal}
-              className="inline-flex items-center gap-2 rounded-2xl bg-[#123C2A] hover:bg-[#2F6B3F] text-white px-6 py-3 text-xs font-bold shadow-sm transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-2xl bg-[#111827] hover:bg-[#05521F] text-white px-6 py-3 text-xs font-bold shadow-sm transition-all cursor-pointer"
             >
               <Plus className="h-4 w-4" /> Criar Minha Primeira Arte
             </button>

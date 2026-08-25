@@ -600,7 +600,7 @@ export const ReceiptsView: React.FC = () => {
             onClick={() => {
               openNewReceiptModal();
             }}
-            className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white text-xs font-extrabold transition-all shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+            className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white text-xs font-extrabold transition-all shadow-xs cursor-pointer border border-[#05521F]/30"
           >
             <Plus className="w-4 h-4" />
             <span>Nova Despesa</span>
@@ -672,7 +672,7 @@ export const ReceiptsView: React.FC = () => {
               onClick={() => setActiveTab('pilotos')}
               className={`pb-3 text-xs font-bold transition-all border-b-2 flex items-center gap-1.5 cursor-pointer ${
                 activeTab === 'pilotos'
-                  ? 'border-[#2F6B3F] text-[#2F6B3F]'
+                  ? 'border-[#05521F] text-[#05521F]'
                   : 'border-transparent text-slate-500 hover:text-slate-800'
               }`}
             >
@@ -684,7 +684,7 @@ export const ReceiptsView: React.FC = () => {
               onClick={() => setActiveTab('todas')}
               className={`pb-3 text-xs font-bold transition-all border-b-2 flex items-center gap-1.5 cursor-pointer ${
                 activeTab === 'todas'
-                  ? 'border-[#2F6B3F] text-[#2F6B3F]'
+                  ? 'border-[#05521F] text-[#05521F]'
                   : 'border-transparent text-slate-500 hover:text-slate-800'
               }`}
             >
@@ -1323,7 +1323,7 @@ export const ReceiptsView: React.FC = () => {
               <button
                 type="button"
                 onClick={handleSaveReceipt}
-                className="px-5 py-2 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white font-extrabold text-xs flex items-center gap-1.5 cursor-pointer border border-[#5F8F4E]/30"
+                className="px-5 py-2 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white font-extrabold text-xs flex items-center gap-1.5 cursor-pointer border border-[#05521F]/30"
               >
                 <Check className="w-4 h-4" /> Salvar Despesa
               </button>

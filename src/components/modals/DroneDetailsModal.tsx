@@ -90,7 +90,7 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xs overflow-y-auto">
       <div className="relative w-full max-w-3xl rounded-3xl bg-white shadow-2xl border border-slate-200 overflow-hidden my-6">
         {/* Header com Foto de Capa / Resumo */}
-        <div className="relative bg-linear-to-r from-slate-900 via-[#123C2A] to-slate-900 p-6 text-white">
+        <div className="relative bg-linear-to-r from-slate-900 via-[#111827] to-slate-900 p-6 text-white">
           <button
             onClick={onClose}
             className="absolute top-4 right-4 p-2 rounded-xl bg-black/30 hover:bg-black/50 text-white transition-colors cursor-pointer"
@@ -114,7 +114,7 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
 
             <div className="flex-1 space-y-1.5">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-[11px] font-black uppercase tracking-wider text-[#D8C7A3] bg-white/10 px-2 py-0.5 rounded-md">
+                <span className="text-[11px] font-black uppercase tracking-wider text-[#667085] bg-white/10 px-2 py-0.5 rounded-md">
                   {drone.assetTag}
                 </span>
                 {getStatusBadge()}
@@ -125,7 +125,7 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
               </h2>
 
               <p className="text-xs text-slate-300">
-                {drone.manufacturer} • {drone.model} • SN: <span className="font-mono text-[#D8C7A3]">{drone.serialNumber}</span>
+                {drone.manufacturer} • {drone.model} • SN: <span className="font-mono text-[#667085]">{drone.serialNumber}</span>
               </p>
             </div>
 
@@ -171,7 +171,7 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
               <span className="text-[10px] font-bold text-emerald-700 uppercase tracking-wider block">
                 Área Aplicada
               </span>
-              <span className="text-lg font-black text-[#2F6B3F] mt-0.5 block">
+              <span className="text-lg font-black text-[#05521F] mt-0.5 block">
                 {(drone.accumulatedHectares || 0).toLocaleString('pt-BR')} ha
               </span>
             </div>
@@ -197,8 +197,8 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
 
           {/* 1. Informações Gerais & Especificações */}
           <div className="space-y-3">
-            <h3 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-2 border-b border-slate-100 pb-2">
-              <Layers className="h-4 w-4 text-[#2F6B3F]" /> Informações Gerais do Equipamento
+            <h3 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-2 border-b border-slate-100 pb-2">
+              <Layers className="h-4 w-4 text-[#05521F]" /> Informações Gerais do Equipamento
             </h3>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
@@ -245,8 +245,8 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
           {/* 2. Baterias Vinculadas */}
           <div className="space-y-3">
             <div className="flex items-center justify-between border-b border-slate-100 pb-2">
-              <h3 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-2">
-                <BatteryCharging className="h-4 w-4 text-[#2F6B3F]" /> Baterias Vinculadas ({linkedBatteries.length})
+              <h3 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-2">
+                <BatteryCharging className="h-4 w-4 text-[#05521F]" /> Baterias Vinculadas ({linkedBatteries.length})
               </h3>
             </div>
 
@@ -263,11 +263,11 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
                       onClose();
                       onSelectBattery(bat);
                     }}
-                    className="p-3.5 rounded-2xl border border-slate-200 bg-white hover:border-[#2F6B3F] hover:shadow-xs transition-all cursor-pointer space-y-2 group"
+                    className="p-3.5 rounded-2xl border border-slate-200 bg-white hover:border-[#05521F] hover:shadow-xs transition-all cursor-pointer space-y-2 group"
                   >
                     <div className="flex items-start justify-between">
                       <div>
-                        <h4 className="font-black text-xs text-slate-900 group-hover:text-[#2F6B3F] transition-colors flex items-center gap-1.5">
+                        <h4 className="font-black text-xs text-slate-900 group-hover:text-[#05521F] transition-colors flex items-center gap-1.5">
                           <Zap className="h-3.5 w-3.5 text-amber-500" />
                           {bat.identifier}
                         </h4>
@@ -280,7 +280,7 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
 
                     <div className="flex items-center justify-between text-[11px] text-slate-600 pt-1 border-t border-slate-100">
                       <span>Saúde: <strong className="text-slate-900">{bat.healthPercent}%</strong></span>
-                      <span className="text-[#2F6B3F] font-bold flex items-center gap-0.5 group-hover:underline">
+                      <span className="text-[#05521F] font-bold flex items-center gap-0.5 group-hover:underline">
                         Ver Bateria <ArrowRight className="h-3 w-3" />
                       </span>
                     </div>
@@ -293,15 +293,15 @@ export const DroneDetailsModal: React.FC<DroneDetailsModalProps> = ({
           {/* 3. Histórico de Manutenções */}
           <div className="space-y-3">
             <div className="flex items-center justify-between border-b border-slate-100 pb-2">
-              <h3 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-2">
-                <Wrench className="h-4 w-4 text-[#2F6B3F]" /> Histórico de Manutenções ({droneMaintenances.length})
+              <h3 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-2">
+                <Wrench className="h-4 w-4 text-[#05521F]" /> Histórico de Manutenções ({droneMaintenances.length})
               </h3>
               <button
                 onClick={() => {
                   onClose();
                   onAddMaintenance(drone);
                 }}
-                className="inline-flex items-center gap-1 text-[11px] font-bold text-[#2F6B3F] hover:text-[#245431] cursor-pointer"
+                className="inline-flex items-center gap-1 text-[11px] font-bold text-[#05521F] hover:text-[#2E7D32] cursor-pointer"
               >
                 <Plus className="h-3.5 w-3.5" /> Registrar Manutenção
               </button>

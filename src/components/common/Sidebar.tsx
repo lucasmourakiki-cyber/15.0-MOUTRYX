@@ -153,12 +153,12 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
 
       {/* Sidebar Container */}
       <aside
-        className={`fixed top-0 bottom-0 left-0 z-50 flex w-64 flex-col border-r border-[#2F6B3F]/20 bg-[#123C2A] text-slate-200 transition-transform duration-300 ease-in-out lg:static lg:translate-x-0 ${
+        className={`fixed top-0 bottom-0 left-0 z-50 flex w-64 flex-col border-r border-[#E2E8E5] bg-white text-[#111827] shadow-xs transition-transform duration-300 ease-in-out lg:static lg:translate-x-0 ${
           isOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
         {/* Header inside sidebar */}
-        <div className="flex h-16 items-center justify-between border-b border-[#2F6B3F]/30 px-4">
+        <div className="flex h-16 items-center justify-between border-b border-[#E2E8E5] px-4">
           <MoutryxLogo
             variant="horizontal"
             size="md"
@@ -167,7 +167,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
 
           <button
             onClick={onClose}
-            className="rounded-lg p-1.5 text-slate-400 hover:bg-[#2F6B3F]/30 hover:text-white lg:hidden cursor-pointer"
+            className="rounded-lg p-1.5 text-[#64748B] hover:bg-[#F0F4F1] hover:text-[#111827] lg:hidden cursor-pointer"
             aria-label="Fechar menu"
           >
             <X className="h-5 w-5" />
@@ -175,37 +175,37 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
         </div>
 
         {/* Company Switcher in Sidebar */}
-        <div ref={companyRef} className="px-3 pt-3 pb-1 border-b border-[#2F6B3F]/20">
+        <div ref={companyRef} className="px-3 pt-3 pb-1 border-b border-[#E2E8E5]">
           <button
             onClick={() => setIsCompanyDropdownOpen(!isCompanyDropdownOpen)}
-            className="flex w-full items-center justify-between rounded-xl bg-[#0B251A] px-3 py-2 text-xs font-semibold text-slate-200 border border-[#2F6B3F]/40 hover:bg-[#2F6B3F]/25 transition-colors cursor-pointer"
+            className="flex w-full items-center justify-between rounded-xl bg-[#F0F4F1] px-3 py-2 text-xs font-semibold text-[#263238] border border-[#E2E8E5] hover:bg-[#E8F3EC] hover:border-[#B7D8C1] transition-colors cursor-pointer"
           >
             <div className="flex items-center gap-2 truncate">
-              <Building2 className="h-4 w-4 text-[#D8C7A3] shrink-0" />
+              <Building2 className="h-4 w-4 text-[#05521F] shrink-0" />
               <span className="truncate">{currentCompany.tradeName || currentCompany.name}</span>
             </div>
             {authUser?.role === 'super_admin' ? (
-              <span className="rounded bg-purple-900/80 px-1 py-0.2 text-[8px] font-bold text-purple-200 border border-purple-600">
+              <span className="rounded bg-purple-100 px-1 py-0.2 text-[8px] font-bold text-purple-700 border border-purple-200">
                 Master
               </span>
             ) : (
-              <span className="h-1.5 w-1.5 rounded-full bg-[#5F8F4E] shrink-0" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A] shrink-0" />
             )}
-            <ChevronDown className={`h-3.5 w-3.5 text-slate-400 shrink-0 transition-transform ${isCompanyDropdownOpen ? 'rotate-180' : ''}`} />
+            <ChevronDown className={`h-3.5 w-3.5 text-[#718096] shrink-0 transition-transform ${isCompanyDropdownOpen ? 'rotate-180' : ''}`} />
           </button>
 
           {isCompanyDropdownOpen && (
-            <div className="mt-2 space-y-1.5 rounded-xl bg-[#0B251A] p-2 border border-[#2F6B3F]/40 animate-fadeIn">
+            <div className="mt-2 space-y-1.5 rounded-xl bg-white p-2 border border-[#E2E8E5] shadow-xl animate-fadeIn">
               <div className="flex items-center justify-between px-1 py-0.5">
-                <span className="text-[10px] font-bold text-[#D8C7A3] uppercase tracking-wider">
+                <span className="text-[10px] font-bold text-[#718096] uppercase tracking-wider">
                   Alternar Empresa (Tenant)
                 </span>
                 {authUser?.role === 'super_admin' ? (
-                  <span className="text-[8px] font-bold text-purple-300 bg-purple-950/80 px-1 rounded border border-purple-800">
+                  <span className="text-[8px] font-bold text-purple-700 bg-purple-50 px-1 rounded border border-purple-200">
                     Master
                   </span>
                 ) : (
-                  <span className="text-[8px] font-bold text-emerald-300 bg-emerald-950/80 px-1 rounded border border-emerald-800">
+                  <span className="text-[8px] font-bold text-[#05521F] bg-[#E8F3EC] px-1 rounded border border-[#B7D8C1]">
                     SaaS
                   </span>
                 )}
@@ -222,36 +222,36 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
                       }}
                       className={`flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-left text-xs transition-colors cursor-pointer ${
                         c.id === currentCompany.id
-                          ? 'bg-[#2F6B3F] text-white font-bold'
-                          : 'text-slate-300 hover:bg-[#2F6B3F]/30 hover:text-white'
+                          ? 'bg-[#E8F3EC] text-[#05521F] font-bold'
+                          : 'text-[#52636B] hover:bg-[#F0F4F1] hover:text-[#263238]'
                       }`}
                     >
                       <div className="truncate">
                         <p className="truncate font-medium">{c.name}</p>
-                        <p className="text-[9px] text-slate-400">{c.city}/{c.state}</p>
+                        <p className="text-[9px] text-[#718096]">{c.city}/{c.state}</p>
                       </div>
-                      {c.id === currentCompany.id && <CheckCircle2 className="h-3.5 w-3.5 text-[#D8C7A3] shrink-0" />}
+                      {c.id === currentCompany.id && <CheckCircle2 className="h-3.5 w-3.5 text-[#05521F] shrink-0" />}
                     </button>
                   ))}
                 </div>
               ) : (
                 <div className="space-y-2 pt-1">
-                  <div className="rounded-lg bg-[#2F6B3F] p-2 text-white font-medium border border-[#5F8F4E]/40">
+                  <div className="rounded-lg bg-[#E8F3EC] p-2 text-[#263238] font-medium border border-[#B7D8C1]">
                     <div className="flex items-center justify-between">
-                      <p className="font-bold text-xs truncate">{currentCompany.name}</p>
-                      <CheckCircle2 className="h-3.5 w-3.5 text-[#D8C7A3] shrink-0 ml-1" />
+                      <p className="font-bold text-xs truncate text-[#05521F]">{currentCompany.name}</p>
+                      <CheckCircle2 className="h-3.5 w-3.5 text-[#16A34A] shrink-0 ml-1" />
                     </div>
-                    <p className="text-[9px] text-slate-200 mt-0.5">
+                    <p className="text-[9px] text-[#718096] mt-0.5">
                       {currentCompany.city}/{currentCompany.state} {currentCompany.cnpj ? `• CNPJ: ${currentCompany.cnpj}` : ''}
                     </p>
-                    <span className="inline-block mt-1 text-[8px] font-bold text-[#D8C7A3] bg-[#123C2A] px-1.5 py-0.5 rounded border border-[#5F8F4E]/40">
+                    <span className="inline-block mt-1 text-[8px] font-bold text-[#05521F] bg-white px-1.5 py-0.5 rounded border border-[#B7D8C1]">
                       ✓ Empresa Vinculada
                     </span>
                   </div>
 
-                  <div className="rounded-lg bg-[#123C2A] p-2 text-[9px] text-slate-300 border border-[#2F6B3F]/30">
-                    <p className="font-semibold text-slate-200">🔒 Ambiente Exclusivo</p>
-                    <p className="text-slate-400 mt-0.5 leading-relaxed">
+                  <div className="rounded-lg bg-[#F0F4F1] p-2 text-[9px] text-[#718096] border border-[#E2E8E5]">
+                    <p className="font-semibold text-[#263238]">🔒 Ambiente Exclusivo</p>
+                    <p className="text-[#718096] mt-0.5 leading-relaxed">
                       Sua assinatura dá acesso direto e exclusivo ao seu tenant.
                     </p>
                   </div>
@@ -262,14 +262,14 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
         </div>
 
         {/* Navigation Sections */}
-        <div className="flex-1 overflow-y-auto px-3 py-4 space-y-6 scrollbar-thin">
+        <div className="flex-1 overflow-y-auto px-3 py-4 space-y-5 scrollbar-thin">
           {navSections.map((section, sIdx) => {
             const visibleItems = section.items.filter((item) => item.visible);
             if (visibleItems.length === 0) return null;
 
             return (
               <div key={sIdx} className="space-y-1">
-                <p className="px-3 text-[10px] font-bold text-[#D8C7A3]/70 uppercase tracking-wider">
+                <p className="px-3 text-[10px] font-bold text-[#718096] uppercase tracking-wider">
                   {section.title}
                 </p>
                 <div className="space-y-0.5 mt-1">
@@ -280,29 +280,33 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
                       <button
                         key={item.id}
                         onClick={() => handleNavClick(item.id)}
-                        className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-xs font-medium transition-all cursor-pointer ${
+                        className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-xs font-medium transition-colors cursor-pointer ${
                           isActive
-                            ? 'bg-[#2F6B3F] text-white font-bold shadow-md shadow-[#123C2A]/50 border border-[#5F8F4E]/40'
+                            ? 'bg-[#E8F3EC] text-[#05521F] font-bold border border-[#B7D8C1] shadow-2xs'
                             : item.highlight
-                            ? 'text-[#D8C7A3] hover:bg-[#2F6B3F]/30 hover:text-white'
-                            : 'text-slate-200 hover:bg-[#2F6B3F]/25 hover:text-white'
+                            ? 'text-[#263238] hover:bg-[#F0F4F1] hover:text-[#05521F]'
+                            : 'text-[#52636B] hover:bg-[#F0F4F1] hover:text-[#263238]'
                         }`}
                       >
                         <div className="flex items-center gap-2.5">
                           <Icon
                             className={`h-4 w-4 ${
-                              isActive ? 'text-[#D8C7A3]' : item.highlight ? 'text-[#D8C7A3]' : 'text-slate-300'
+                              isActive ? 'text-[#0B6B32]' : item.highlight ? 'text-[#05521F]' : 'text-[#718096]'
                             }`}
                           />
                           <span>{item.label}</span>
                         </div>
                         {item.badge && (
-                          <span className="rounded-md bg-[#2F6B3F] px-1.5 py-0.5 text-[9px] font-bold text-[#D8C7A3] border border-[#5F8F4E]/30">
+                          <span className={`rounded-md px-1.5 py-0.5 text-[9px] font-bold border ${
+                            isActive
+                              ? 'bg-[#05521F] text-white border-[#05521F]'
+                              : 'bg-[#E8F3EC] text-[#05521F] border-[#B7D8C1]'
+                          }`}>
                             {item.badge}
                           </span>
                         )}
                         {item.highlight && !isActive && (
-                          <span className="flex h-2 w-2 rounded-full bg-[#5F8F4E] animate-pulse" />
+                          <span className="flex h-1.5 w-1.5 rounded-full bg-[#05521F]" />
                         )}
                       </button>
                     );
@@ -314,10 +318,10 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
         </div>
 
         {/* Footer Info */}
-        <div className="border-t border-[#2F6B3F]/30 p-3 text-center">
-          <div className="rounded-xl bg-[#0B251A] p-2.5 border border-[#2F6B3F]/30 text-[10px]">
-            <span className="font-bold text-slate-200 block tracking-wide">MOUTRYX Intelligence</span>
-            <span className="text-[#D8C7A3] block mt-0.5 font-medium">MAPA & ANAC Compliance</span>
+        <div className="border-t border-[#E2E8E5] p-3 text-center bg-[#F6F8F7]">
+          <div className="rounded-xl bg-white p-2.5 border border-[#E2E8E5] text-[10px] shadow-2xs">
+            <span className="font-bold text-[#263238] block tracking-wide">Agro Intelligence</span>
+            <span className="text-[#718096] block mt-0.5 font-medium">MAPA & ANAC Compliance</span>
           </div>
         </div>
       </aside>

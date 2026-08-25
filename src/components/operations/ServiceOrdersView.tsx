@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useApp } from '../../context/AppContext';
 import { ServiceOrder } from '../../types';
+import { MoutryxXSymbol } from '../common/MoutryxXSymbol';
 import {
   ClipboardList,
   Plus,
@@ -104,8 +105,8 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <ClipboardList className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">Ordens de Serviço (OS)</h1>
+            <ClipboardList className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">Ordens de Serviço (OS)</h1>
           </div>
           <p className="text-xs text-slate-500 mt-1">
             Gestão operacional de aplicações aéreas, dosagens fitossanitárias, pilotos, drones e ciclo financeiro
@@ -114,7 +115,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
 
         <button
           onClick={onOpenNewOS}
-          className="flex items-center justify-center gap-2 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2.5 text-xs font-bold transition-colors shadow-md cursor-pointer border border-[#5F8F4E]/30"
+          className="flex items-center justify-center gap-2 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2.5 text-xs font-bold transition-colors shadow-md cursor-pointer border border-[#05521F]/30"
         >
           <Plus className="h-4 w-4" /> Nova Ordem de Serviço
         </button>
@@ -130,7 +131,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
               placeholder="Buscar por OS, cliente, serviço, fazenda..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:border-[#2F6B3F] focus:outline-hidden"
+              className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:border-[#05521F] focus:outline-hidden"
             />
           </div>
 
@@ -190,7 +191,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
             </p>
             <button
               onClick={onOpenNewOS}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] text-white px-4 py-2 text-xs font-bold shadow-xs hover:bg-[#245431] cursor-pointer"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#05521F] text-white px-4 py-2 text-xs font-bold shadow-xs hover:bg-[#2E7D32] cursor-pointer"
             >
               <Plus className="h-4 w-4" /> Nova Ordem de Serviço
             </button>
@@ -199,17 +200,17 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
           filteredOS.map((os) => (
             <div
               key={os.id}
-              className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#2F6B3F]/50 transition-all space-y-4"
+              className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#05521F]/50 transition-all space-y-4"
             >
               {/* Row 1: Number, Client, Date & Status */}
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#123C2A] text-[#D8C7A3] font-black text-xs border border-[#5F8F4E]/30">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#111827] text-[#667085] font-black text-xs border border-[#05521F]/30">
                     OS
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="font-extrabold text-sm text-[#17211C]">{os.osNumber}</span>
+                      <span className="font-extrabold text-sm text-[#111827]">{os.osNumber}</span>
                       <span className="text-sm font-bold text-slate-800">• {os.clientName}</span>
                     </div>
                     <p className="text-xs text-slate-500">
@@ -227,13 +228,13 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
                   <span
                     className={`rounded-full px-3 py-1 text-xs font-bold uppercase ${
                       os.status === 'em_operacao'
-                        ? 'bg-emerald-100 text-[#2F6B3F] border border-emerald-200 animate-pulse'
+                        ? 'bg-blue-100 text-[#05521F] border border-blue-200 animate-pulse'
                         : os.status === 'concluido'
                         ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
                         : os.status === 'faturado'
-                        ? 'bg-amber-100 text-[#C6922E] border border-amber-200'
+                        ? 'bg-amber-100 text-amber-800 border border-amber-200'
                         : os.status === 'pago'
-                        ? 'bg-teal-100 text-teal-800 border border-teal-200'
+                        ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
                         : os.status === 'em_deslocamento'
                         ? 'bg-indigo-100 text-indigo-800 border border-indigo-200'
                         : os.status === 'pausado'
@@ -265,7 +266,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
 
                 <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
                   <span className="text-slate-500 font-semibold block text-[10px] uppercase">Faturamento Total</span>
-                  <span className="font-extrabold text-[#2F6B3F] mt-0.5 block">
+                  <span className="font-extrabold text-[#05521F] mt-0.5 block">
                     R$ {(os.finalAmount || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2 })} (R$ {(os.pricePerHa || 0).toFixed(2)}/ha)
                   </span>
                 </div>
@@ -281,8 +282,8 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
               {/* Application Parameters if present */}
               {os.applicationParameters && (
                 <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
-                  <span className="text-[#2F6B3F] font-bold text-[10px] uppercase flex items-center gap-1.5 mb-1.5">
-                    <SlidersHorizontal className="h-3.5 w-3.5 text-[#2F6B3F]" /> Parâmetros de Aplicação:
+                  <span className="text-[#05521F] font-bold text-[10px] uppercase flex items-center gap-1.5 mb-1.5">
+                    <SlidersHorizontal className="h-3.5 w-3.5 text-[#05521F]" /> Parâmetros de Aplicação:
                   </span>
                   <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-slate-700 text-[11px]">
                     {os.applicationParameters.flightSpeedKmH !== undefined && (
@@ -345,7 +346,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
                       </button>
                       <button
                         onClick={() => handleStatusChange(os, 'em_operacao')}
-                        className="rounded-lg bg-[#2F6B3F] hover:bg-[#245431] text-white px-3 py-1.5 font-bold text-xs transition-colors cursor-pointer"
+                        className="rounded-lg bg-[#05521F] hover:bg-[#2E7D32] text-white px-3 py-1.5 font-bold text-xs transition-colors cursor-pointer"
                       >
                         Iniciar Operação
                       </button>
@@ -355,7 +356,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
                   {os.status === 'em_deslocamento' && (
                     <button
                       onClick={() => handleStatusChange(os, 'em_operacao')}
-                      className="rounded-lg bg-[#2F6B3F] hover:bg-[#245431] text-white px-3 py-1.5 font-bold text-xs transition-colors cursor-pointer"
+                      className="rounded-lg bg-[#05521F] hover:bg-[#2E7D32] text-white px-3 py-1.5 font-bold text-xs transition-colors cursor-pointer"
                     >
                       Iniciar Operação
                     </button>
@@ -381,7 +382,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
                   {os.status === 'pausado' && (
                     <button
                       onClick={() => handleStatusChange(os, 'em_operacao')}
-                      className="rounded-lg bg-[#2F6B3F] hover:bg-[#245431] text-white px-3 py-1.5 font-bold text-xs transition-colors cursor-pointer"
+                      className="rounded-lg bg-[#05521F] hover:bg-[#2E7D32] text-white px-3 py-1.5 font-bold text-xs transition-colors cursor-pointer"
                     >
                       Retomar Operação
                     </button>
@@ -426,7 +427,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
                     }}
                     className="flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white hover:bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors cursor-pointer"
                   >
-                    <Printer className="h-3.5 w-3.5 text-[#2F6B3F]" /> Imprimir / PDF
+                    <Printer className="h-3.5 w-3.5 text-[#05521F]" /> Imprimir / PDF
                   </button>
                 </div>
               </div>
@@ -442,8 +443,8 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
             {/* Modal Actions Bar (hidden during printing) */}
             <div className="no-print flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-200 pb-4 gap-3">
               <div>
-                <h3 className="font-black text-base text-[#17211C] flex items-center gap-2">
-                  <Printer className="h-5 w-5 text-[#2F6B3F]" />
+                <h3 className="font-black text-base text-[#111827] flex items-center gap-2">
+                  <Printer className="h-5 w-5 text-[#05521F]" />
                   Visualização de Impressão — OS {selectedOS.osNumber}
                 </h3>
                 <p className="text-xs text-slate-500">
@@ -464,7 +465,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
                   className="flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 px-3.5 py-2 text-xs font-bold transition-colors cursor-pointer shadow-xs"
                   title="Imprimir documento oficial em formato A4"
                 >
-                  <Printer className="h-4 w-4 text-[#2F6B3F]" /> Imprimir
+                  <Printer className="h-4 w-4 text-[#05521F]" /> Imprimir
                 </button>
                 <button
                   disabled={isGeneratingPdf}
@@ -478,7 +479,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
                     }
                     setIsGeneratingPdf(false);
                   }}
-                  className="flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] disabled:bg-slate-400 text-white px-4 py-2 text-xs font-black shadow-sm transition-colors cursor-pointer border border-[#5F8F4E]/30"
+                  className="flex items-center gap-1.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] disabled:bg-slate-400 text-white px-4 py-2 text-xs font-black shadow-sm transition-colors cursor-pointer border border-[#05521F]/30"
                   title="Baixar arquivo PDF no seu computador"
                 >
                   {isGeneratingPdf ? (
@@ -506,11 +507,11 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
               {/* Printable Header with Company Info */}
               <div className="flex items-center justify-between border-b border-slate-300 pb-4">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#123C2A] text-[#D8C7A3] font-black text-base border border-[#5F8F4E]/30">
-                    MTX
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white p-1.5 border border-slate-200 shadow-2xs overflow-hidden">
+                    <MoutryxXSymbol size="lg" className="h-full w-full object-contain" />
                   </div>
                   <div>
-                    <h3 className="font-black text-lg text-[#17211C]">{currentCompany.tradeName || currentCompany.name}</h3>
+                    <h3 className="font-black text-lg text-[#111827]">{currentCompany.tradeName || currentCompany.name}</h3>
                     <p className="text-xs text-slate-600">
                       CNPJ: {currentCompany.cnpj || 'Não informado'} • {currentCompany.city}/{currentCompany.state} • Contato: {currentCompany.phone || 'Não informado'}
                     </p>
@@ -528,10 +529,10 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
               </div>
 
               <div className="text-center py-3 bg-slate-50 rounded-xl border border-slate-200">
-                <h2 className="text-base font-black text-[#17211C] uppercase tracking-wide">
+                <h2 className="text-base font-black text-[#111827] uppercase tracking-wide">
                   ORDEM DE SERVIÇO DE PULVERIZAÇÃO AÉREA AGRÍCOLA
                 </h2>
-                <p className="text-xs font-black text-[#2F6B3F] mt-0.5">{selectedOS.osNumber}</p>
+                <p className="text-xs font-black text-[#05521F] mt-0.5">{selectedOS.osNumber}</p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -560,8 +561,8 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
 
               {/* Parâmetros de Aplicação Box */}
               <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200">
-                <p className="font-bold text-[#2F6B3F] uppercase text-[10px] mb-2 flex items-center gap-1.5">
-                  <SlidersHorizontal className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                <p className="font-bold text-[#05521F] uppercase text-[10px] mb-2 flex items-center gap-1.5">
+                  <SlidersHorizontal className="h-3.5 w-3.5 text-[#05521F]" />
                   Parâmetros de Aplicação (Voo & Pulverização)
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-slate-700">
@@ -705,7 +706,7 @@ export const ServiceOrdersView: React.FC<ServiceOrdersViewProps> = ({ onOpenNewO
                 </div>
                 <div className="text-right">
                   <span className="text-emerald-900 font-bold block text-[10px] uppercase">Valor Total do Serviço</span>
-                  <p className="text-xl font-black text-[#2F6B3F]">
+                  <p className="text-xl font-black text-[#05521F]">
                     R$ {selectedOS.finalAmount.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}
                   </p>
                 </div>

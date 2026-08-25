@@ -137,8 +137,8 @@ export const FinancialView: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Wallet className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">Módulo Financeiro & Contas</h1>
+            <Wallet className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">Módulo Financeiro & Contas</h1>
           </div>
           <p className="text-xs text-slate-500 mt-1">
             Controle de contas a receber, contas a pagar e rentabilidade operacional consolidada
@@ -159,12 +159,12 @@ export const FinancialView: React.FC = () => {
           <span className="text-[10px] text-slate-500">Liquidado na conta</span>
         </div>
 
-        <div className="p-4 rounded-2xl border border-[#5F8F4E]/30 bg-white shadow-xs">
+        <div className="p-4 rounded-2xl border border-[#05521F]/30 bg-white shadow-xs">
           <div className="flex items-center justify-between text-xs text-slate-500 font-semibold">
             <span>Contas a Receber</span>
-            <Clock className="h-4 w-4 text-[#2F6B3F]" />
+            <Clock className="h-4 w-4 text-[#05521F]" />
           </div>
-          <p className="mt-2 text-xl font-black text-[#2F6B3F]">
+          <p className="mt-2 text-xl font-black text-[#05521F]">
             R$ {metrics.totalReceivablePending.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}
           </p>
           <span className="text-[10px] text-slate-500">A vencer nos próximos dias</span>
@@ -184,9 +184,9 @@ export const FinancialView: React.FC = () => {
         <div className="p-4 rounded-2xl border border-slate-200 bg-white shadow-xs">
           <div className="flex items-center justify-between text-xs text-slate-500 font-semibold">
             <span>Margem Líquida</span>
-            <Percent className="h-4 w-4 text-[#2F6B3F]" />
+            <Percent className="h-4 w-4 text-[#05521F]" />
           </div>
-          <p className="mt-2 text-xl font-black text-[#17211C]">
+          <p className="mt-2 text-xl font-black text-[#111827]">
             {metrics.averageMarginPercent > 0 ? `${metrics.averageMarginPercent}%` : '0%'}
           </p>
           <span className="text-[10px] text-slate-500">
@@ -203,7 +203,7 @@ export const FinancialView: React.FC = () => {
             setFilterStatus('all');
           }}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 whitespace-nowrap cursor-pointer ${
-            activeTab === 'visao_geral' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            activeTab === 'visao_geral' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           Visão Geral & Fluxo
@@ -215,7 +215,7 @@ export const FinancialView: React.FC = () => {
             setFilterStatus('all');
           }}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 whitespace-nowrap cursor-pointer ${
-            activeTab === 'receber' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            activeTab === 'receber' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           A Receber ({accountsReceivable.length})
@@ -227,7 +227,7 @@ export const FinancialView: React.FC = () => {
             setFilterStatus('all');
           }}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 whitespace-nowrap cursor-pointer ${
-            activeTab === 'pagar' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            activeTab === 'pagar' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           A Pagar ({accountsPayable.length})
@@ -236,7 +236,7 @@ export const FinancialView: React.FC = () => {
         <button
           onClick={() => setActiveTab('rentabilidade')}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 whitespace-nowrap cursor-pointer ${
-            activeTab === 'rentabilidade' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            activeTab === 'rentabilidade' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           Rentabilidade por Drone & Cliente
@@ -252,11 +252,11 @@ export const FinancialView: React.FC = () => {
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   <TrendingUp className="h-5 w-5 text-emerald-600" />
-                  <h3 className="font-extrabold text-sm text-[#17211C]">Próximos Recebimentos</h3>
+                  <h3 className="font-extrabold text-sm text-[#111827]">Próximos Recebimentos</h3>
                 </div>
                 <button
                   onClick={() => setActiveTab('receber')}
-                  className="text-xs font-bold text-[#2F6B3F] hover:underline cursor-pointer"
+                  className="text-xs font-bold text-[#05521F] hover:underline cursor-pointer"
                 >
                   Ver todos ({accountsReceivable.filter(r => r.status !== 'pago').length}) →
                 </button>
@@ -270,7 +270,7 @@ export const FinancialView: React.FC = () => {
                       <p className="text-[11px] text-slate-500">{rec.osNumber} • Vencimento: {rec.dueDate}</p>
                     </div>
                     <div className="text-right">
-                      <p className="font-black text-[#2F6B3F]">
+                      <p className="font-black text-[#05521F]">
                         R$ {rec.amount.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}
                       </p>
                       <span className={`text-[9px] font-bold uppercase px-1.5 py-0.5 rounded ${
@@ -292,11 +292,11 @@ export const FinancialView: React.FC = () => {
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   <TrendingDown className="h-5 w-5 text-rose-600" />
-                  <h3 className="font-extrabold text-sm text-[#17211C]">Próximos Pagamentos & Despesas</h3>
+                  <h3 className="font-extrabold text-sm text-[#111827]">Próximos Pagamentos & Despesas</h3>
                 </div>
                 <button
                   onClick={() => setActiveTab('pagar')}
-                  className="text-xs font-bold text-[#2F6B3F] hover:underline cursor-pointer"
+                  className="text-xs font-bold text-[#05521F] hover:underline cursor-pointer"
                 >
                   Ver todos ({accountsPayable.filter(p => p.status !== 'pago').length}) →
                 </button>
@@ -333,7 +333,7 @@ export const FinancialView: React.FC = () => {
         <div className="space-y-4">
           <div className="p-3 bg-emerald-50 rounded-xl border border-emerald-200 text-xs text-emerald-900 flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <Sparkles className="h-4 w-4 text-[#2F6B3F]" />
+              <Sparkles className="h-4 w-4 text-[#05521F]" />
               <span>
                 <strong>Automação MOUTRYX:</strong> Ao clicar em <strong>"Dar Baixa"</strong> no recebimento de uma OS, a comissão do respectivo piloto é automaticamente liberada para aprovação e repasse!
               </span>
@@ -348,7 +348,7 @@ export const FinancialView: React.FC = () => {
                 placeholder="Buscar cliente, OS ou descrição..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2F6B3F] bg-slate-50"
+                className="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#05521F] bg-slate-50"
               />
             </div>
             <div className="flex items-center gap-1.5 w-full sm:w-auto">
@@ -358,7 +358,7 @@ export const FinancialView: React.FC = () => {
                   onClick={() => setFilterStatus(st)}
                   className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer capitalize ${
                     filterStatus === st
-                      ? 'bg-[#123C2A] text-white'
+                      ? 'bg-[#111827] text-white'
                       : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
                   }`}
                 >
@@ -389,7 +389,7 @@ export const FinancialView: React.FC = () => {
                     </td>
 
                     <td className="py-3.5 px-4">
-                      <span className="font-bold text-[#2F6B3F]">{rec.osNumber}</span>
+                      <span className="font-bold text-[#05521F]">{rec.osNumber}</span>
                     </td>
 
                     <td className="py-3.5 px-4 text-slate-700 font-medium">
@@ -407,7 +407,7 @@ export const FinancialView: React.FC = () => {
                             ? 'bg-emerald-100 text-emerald-800'
                             : rec.status === 'vencido'
                             ? 'bg-rose-100 text-rose-800 animate-pulse'
-                            : 'bg-emerald-50 text-[#2F6B3F] border border-emerald-200'
+                            : 'bg-emerald-50 text-[#05521F] border border-emerald-200'
                         }`}
                       >
                         {rec.status === 'pago' ? 'Recebido' : rec.status === 'vencido' ? 'Vencido' : 'Pendente'}
@@ -418,7 +418,7 @@ export const FinancialView: React.FC = () => {
                       {rec.status !== 'pago' ? (
                         <button
                           onClick={() => handleSettleReceivable(rec.id, rec.clientName)}
-                          className="rounded-lg bg-[#2F6B3F] hover:bg-[#245431] text-white font-bold px-3 py-1.5 text-xs transition-colors shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+                          className="rounded-lg bg-[#05521F] hover:bg-[#2E7D32] text-white font-bold px-3 py-1.5 text-xs transition-colors shadow-xs cursor-pointer border border-[#05521F]/30"
                         >
                           Dar Baixa (Recebido)
                         </button>
@@ -454,7 +454,7 @@ export const FinancialView: React.FC = () => {
                 placeholder="Buscar fornecedor ou descrição..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2F6B3F] bg-slate-50"
+                className="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#05521F] bg-slate-50"
               />
             </div>
             <div className="flex items-center gap-1.5 w-full sm:w-auto">
@@ -464,7 +464,7 @@ export const FinancialView: React.FC = () => {
                   onClick={() => setFilterStatus(st)}
                   className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer capitalize ${
                     filterStatus === st
-                      ? 'bg-[#123C2A] text-white'
+                      ? 'bg-[#111827] text-white'
                       : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
                   }`}
                 >
@@ -522,7 +522,7 @@ export const FinancialView: React.FC = () => {
                       {pay.status !== 'pago' ? (
                         <button
                           onClick={() => handleSettlePayable(pay.id)}
-                          className="rounded-lg bg-[#2F6B3F] hover:bg-[#245431] text-white font-bold px-3 py-1.5 text-xs transition-colors shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+                          className="rounded-lg bg-[#05521F] hover:bg-[#2E7D32] text-white font-bold px-3 py-1.5 text-xs transition-colors shadow-xs cursor-pointer border border-[#05521F]/30"
                         >
                           Registrar Pagamento
                         </button>
@@ -550,8 +550,8 @@ export const FinancialView: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-4">
             <div className="flex items-center gap-2">
-              <Plane className="h-5 w-5 text-[#2F6B3F]" />
-              <h3 className="font-extrabold text-sm text-[#17211C]">Rentabilidade por Drone</h3>
+              <Plane className="h-5 w-5 text-[#05521F]" />
+              <h3 className="font-extrabold text-sm text-[#111827]">Rentabilidade por Drone</h3>
             </div>
             <div className="space-y-3 text-xs">
               {droneProfitability.map((dp) => (
@@ -575,8 +575,8 @@ export const FinancialView: React.FC = () => {
 
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-4">
             <div className="flex items-center gap-2">
-              <Users className="h-5 w-5 text-[#2F6B3F]" />
-              <h3 className="font-extrabold text-sm text-[#17211C]">Top Clientes por Volume & Margem</h3>
+              <Users className="h-5 w-5 text-[#05521F]" />
+              <h3 className="font-extrabold text-sm text-[#111827]">Top Clientes por Volume & Margem</h3>
             </div>
             <div className="space-y-3 text-xs">
               {clientProfitability.slice(0, 5).map((cp) => (
@@ -586,7 +586,7 @@ export const FinancialView: React.FC = () => {
                     <p className="text-slate-500">{cp.city}/{cp.state} • {cp.totalHa.toFixed(1)} ha totais</p>
                   </div>
                   <div className="text-right">
-                    <p className="font-black text-[#2F6B3F]">
+                    <p className="font-black text-[#05521F]">
                       R$ {cp.revenue.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}
                     </p>
                     <span className="text-[10px] text-emerald-700 font-bold bg-emerald-100 px-2 py-0.5 rounded">

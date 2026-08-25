@@ -86,8 +86,8 @@ export const PilotsView: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Users className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">Pilotos & Equipe de Campo</h1>
+            <Users className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">Pilotos & Equipe de Campo</h1>
           </div>
           <p className="text-xs text-slate-500 mt-1">
             Cadastro de Pilotos e Auxiliares/Caldistas, regras de remuneração (Fixo / Comissão) e habilitações (CAAR / ANAC / CNH)
@@ -96,7 +96,7 @@ export const PilotsView: React.FC = () => {
 
         <button
           onClick={handleOpenCreate}
-          className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2.5 text-xs font-black shadow-md transition-all cursor-pointer border border-[#5F8F4E]/30 shrink-0"
+          className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2.5 text-xs font-black shadow-md transition-all cursor-pointer border border-[#05521F]/30 shrink-0"
         >
           <Plus className="h-4 w-4" /> NOVO PROFISSIONAL
         </button>
@@ -108,7 +108,7 @@ export const PilotsView: React.FC = () => {
           onClick={() => setRoleFilter('all')}
           className={`p-3.5 rounded-2xl border text-left transition-all cursor-pointer ${
             roleFilter === 'all'
-              ? 'bg-[#123C2A] text-white border-[#5F8F4E]'
+              ? 'bg-[#111827] text-white border-[#05521F]'
               : 'bg-white text-slate-700 border-slate-200 hover:border-slate-300'
           }`}
         >
@@ -154,7 +154,7 @@ export const PilotsView: React.FC = () => {
               placeholder="Buscar por profissional, cidade, contrato..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:border-[#2F6B3F] focus:outline-hidden"
+              className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:border-[#05521F] focus:outline-hidden"
             />
           </div>
 
@@ -185,7 +185,7 @@ export const PilotsView: React.FC = () => {
           </p>
           <button
             onClick={handleOpenCreate}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] text-white px-4 py-2 text-xs font-bold shadow-xs hover:bg-[#245431] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#05521F] text-white px-4 py-2 text-xs font-bold shadow-xs hover:bg-[#2E7D32] transition-colors cursor-pointer"
           >
             <Plus className="h-3.5 w-3.5" /> Cadastrar Profissional
           </button>
@@ -221,7 +221,7 @@ export const PilotsView: React.FC = () => {
             return (
               <div
                 key={pilot.id}
-                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#2F6B3F]/50 transition-all space-y-4 flex flex-col justify-between"
+                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#05521F]/50 transition-all space-y-4 flex flex-col justify-between"
               >
                 <div className="space-y-4">
                   {/* Card Header */}
@@ -231,14 +231,14 @@ export const PilotsView: React.FC = () => {
                         className={`flex h-11 w-11 items-center justify-center rounded-xl font-black text-sm text-white shadow-xs ${
                           isCaldista
                             ? 'bg-gradient-to-br from-teal-600 to-teal-800'
-                            : 'bg-gradient-to-br from-[#2F6B3F] to-[#123C2A]'
+                            : 'bg-gradient-to-br from-[#05521F] to-[#111827]'
                         }`}
                       >
                         {pilot.name.split(' ').map((n) => n[0]).join('').substring(0, 2)}
                       </div>
                       <div>
                         <div className="flex items-center gap-1.5">
-                          <h3 className="font-extrabold text-sm text-[#17211C]">{pilot.name}</h3>
+                          <h3 className="font-extrabold text-sm text-[#111827]">{pilot.name}</h3>
                         </div>
                         <p className="text-[11px] text-slate-500">{pilot.city}/{pilot.state}</p>
                       </div>
@@ -275,7 +275,7 @@ export const PilotsView: React.FC = () => {
                         <Briefcase className="h-3 w-3 text-slate-500" />
                         {pilot.contractType?.toUpperCase() || 'CLT'}
                       </span>
-                      <span className="bg-emerald-50 text-[#2F6B3F] font-bold px-2 py-0.5 rounded border border-emerald-200 flex items-center gap-1">
+                      <span className="bg-emerald-50 text-[#05521F] font-bold px-2 py-0.5 rounded border border-emerald-200 flex items-center gap-1">
                         <DollarSign className="h-3 w-3 text-emerald-600" />
                         {remSummary}
                       </span>
@@ -347,7 +347,7 @@ export const PilotsView: React.FC = () => {
                                   uploadDate: doc.uploadDate,
                                 })
                               }
-                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-[#2F6B3F] text-[10px] font-bold transition-colors cursor-pointer"
+                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-[#05521F] text-[10px] font-bold transition-colors cursor-pointer"
                               title={`Visualizar documento: ${doc.title}`}
                             >
                               <Eye className="h-2.5 w-2.5" />
@@ -374,7 +374,7 @@ export const PilotsView: React.FC = () => {
                               uploadDate: pilot.contractUploadDate,
                             })
                           }
-                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-[#2F6B3F] text-[10px] font-bold transition-colors cursor-pointer"
+                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-[#05521F] text-[10px] font-bold transition-colors cursor-pointer"
                           title="Visualizar contrato PDF"
                         >
                           <Eye className="h-2.5 w-2.5" /> Ver PDF
@@ -402,7 +402,7 @@ export const PilotsView: React.FC = () => {
                 <div className="flex items-center justify-end gap-2 pt-3 border-t border-slate-100">
                   <button
                     onClick={() => handleOpenEdit(pilot)}
-                    className="p-1.5 rounded-lg border border-slate-200 text-slate-600 hover:text-[#2F6B3F] hover:bg-emerald-50 text-xs font-bold flex items-center gap-1 transition-colors cursor-pointer"
+                    className="p-1.5 rounded-lg border border-slate-200 text-slate-600 hover:text-[#05521F] hover:bg-emerald-50 text-xs font-bold flex items-center gap-1 transition-colors cursor-pointer"
                   >
                     <Edit2 className="h-3.5 w-3.5" /> Editar
                   </button>

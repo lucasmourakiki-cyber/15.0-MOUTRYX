@@ -163,7 +163,7 @@ export const ReactivationMessageBankModal: React.FC<ReactivationMessageBankModal
         id="reactivation-message-bank-modal"
       >
         {/* MODAL HEADER */}
-        <div className="bg-[#15231B] text-white px-5 py-4 flex items-center justify-between border-b border-[#243B2E]">
+        <div className="bg-[#111827] text-white px-5 py-4 flex items-center justify-between border-b border-[#111827]">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-lg">
               <BookOpen className="w-5 h-5" />
@@ -243,7 +243,7 @@ export const ReactivationMessageBankModal: React.FC<ReactivationMessageBankModal
                     isCustom: true,
                   });
                 }}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-[#15231B] hover:bg-[#233B2E] px-4 py-2 rounded-xl transition-all shadow-xs"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-[#111827] hover:bg-[#111827] px-4 py-2 rounded-xl transition-all shadow-xs"
               >
                 <Plus className="w-4 h-4 text-emerald-400" />
                 <span>Nova Mensagem</span>
@@ -257,7 +257,7 @@ export const ReactivationMessageBankModal: React.FC<ReactivationMessageBankModal
               onClick={() => setSelectedCategory('todos')}
               className={`px-3 py-1.5 rounded-lg font-bold whitespace-nowrap transition-colors cursor-pointer ${
                 selectedCategory === 'todos'
-                  ? 'bg-[#15231B] text-white shadow-xs'
+                  ? 'bg-[#111827] text-white shadow-xs'
                   : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
               }`}
             >
@@ -289,7 +289,7 @@ export const ReactivationMessageBankModal: React.FC<ReactivationMessageBankModal
         </div>
 
         {/* TEMPLATES LIST / GRID */}
-        <div className="flex-1 overflow-y-auto p-4 sm:p-6 bg-[#F9FAF7] space-y-3">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 bg-[#F7F8F7] space-y-3">
           {filteredTemplates.length === 0 ? (
             <div className="text-center py-12 text-stone-500 space-y-2">
               <BookOpen className="w-10 h-10 mx-auto text-stone-400 stroke-1" />
@@ -513,7 +513,7 @@ const TemplateEditModal: React.FC<TemplateEditModalProps> = ({
   return (
     <div className="fixed inset-0 z-60 flex items-center justify-center bg-black/70 p-3 sm:p-4 overflow-y-auto">
       <div className="bg-white rounded-2xl shadow-2xl border border-stone-200 w-full max-w-2xl overflow-hidden animate-in zoom-in-95 duration-150 my-auto">
-        <div className="bg-[#15231B] text-white px-5 py-4 flex items-center justify-between border-b border-[#243B2E]">
+        <div className="bg-[#111827] text-white px-5 py-4 flex items-center justify-between border-b border-[#111827]">
           <h3 className="font-bold text-sm sm:text-base text-white">
             {isNew ? 'Criar Nova Mensagem de Reativação' : 'Editar Mensagem de Reativação'}
           </h3>
@@ -670,7 +670,7 @@ const TestPreviewModal: React.FC<TestPreviewModalProps> = ({
   return (
     <div className="fixed inset-0 z-60 flex items-center justify-center bg-black/70 p-3 sm:p-4">
       <div className="bg-white rounded-2xl shadow-2xl border border-stone-200 w-full max-w-lg overflow-hidden animate-in zoom-in-95 duration-150">
-        <div className="bg-[#15231B] text-white px-5 py-4 flex items-center justify-between border-b border-[#243B2E]">
+        <div className="bg-[#111827] text-white px-5 py-4 flex items-center justify-between border-b border-[#111827]">
           <h3 className="font-bold text-sm text-white flex items-center gap-2">
             <Eye className="w-4 h-4 text-emerald-400" />
             Simulação em Tempo Real

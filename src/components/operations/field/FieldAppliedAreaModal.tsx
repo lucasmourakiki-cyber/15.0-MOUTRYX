@@ -43,8 +43,8 @@ export const FieldAppliedAreaModal: React.FC<FieldAppliedAreaModalProps> = ({
       <div className="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-white p-5 sm:p-6 shadow-2xl space-y-4">
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-          <div className="flex items-center gap-2 text-[#123C2A] font-extrabold text-base">
-            <Ruler className="h-5 w-5 text-[#2F6B3F]" />
+          <div className="flex items-center gap-2 text-[#111827] font-extrabold text-base">
+            <Ruler className="h-5 w-5 text-[#05521F]" />
             <span>Informar Área Aplicada Acumulada</span>
           </div>
           <button
@@ -61,7 +61,7 @@ export const FieldAppliedAreaModal: React.FC<FieldAppliedAreaModalProps> = ({
             <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 block">
               Área Contratada
             </span>
-            <span className="text-lg font-black text-[#123C2A]">
+            <span className="text-lg font-black text-[#111827]">
               {contractedAreaHa.toLocaleString('pt-BR')} ha
             </span>
           </div>
@@ -101,10 +101,10 @@ export const FieldAppliedAreaModal: React.FC<FieldAppliedAreaModalProps> = ({
               value={inputValue}
               onChange={(e) => setInputValue(e.target.value)}
               placeholder={`Ex: ${contractedAreaHa}`}
-              className={`w-full text-center text-3xl font-black rounded-2xl border-2 p-4 focus:outline-hidden bg-[#F4F6F1]/50 ${
+              className={`w-full text-center text-3xl font-black rounded-2xl border-2 p-4 focus:outline-hidden bg-[#F7F8F7]/50 ${
                 isOverContracted
                   ? 'border-rose-500 text-rose-700 bg-rose-50/50'
-                  : 'border-[#5F8F4E]/50 focus:border-[#2F6B3F] text-[#123C2A]'
+                  : 'border-[#05521F]/50 focus:border-[#05521F] text-[#111827]'
               }`}
             />
             <span className="absolute right-4 top-1/2 -translate-y-1/2 text-sm font-black text-slate-400">
@@ -188,7 +188,7 @@ export const FieldAppliedAreaModal: React.FC<FieldAppliedAreaModalProps> = ({
             onClick={handleConfirm}
             className={`flex items-center justify-center gap-2 rounded-2xl py-3.5 text-xs font-extrabold shadow-md transition-all cursor-pointer ${
               isValid
-                ? 'bg-[#123C2A] hover:bg-[#0B251A] text-white'
+                ? 'bg-[#111827] hover:bg-[#111827] text-white'
                 : 'bg-slate-200 text-slate-400 cursor-not-allowed'
             }`}
           >

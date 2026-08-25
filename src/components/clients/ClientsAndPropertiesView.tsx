@@ -515,8 +515,8 @@ export const ClientsAndPropertiesView: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <MapPin className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">
+            <MapPin className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">
               Clientes, Fazendas & Talhões
             </h1>
           </div>
@@ -542,7 +542,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                 id="btn-add-talhao"
                 type="button"
                 onClick={() => handleOpenNewTalhao()}
-                className="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white transition-colors shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+                className="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white transition-colors shadow-xs cursor-pointer border border-[#05521F]/30"
               >
                 <Plus className="h-4 w-4" />
                 Novo Talhão / Gleba
@@ -555,7 +555,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
               id="btn-add-property"
               type="button"
               onClick={() => handleOpenNewProperty()}
-              className="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white transition-colors shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+              className="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white transition-colors shadow-xs cursor-pointer border border-[#05521F]/30"
             >
               <Plus className="h-4 w-4" />
               Nova Fazenda / Propriedade
@@ -567,7 +567,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
               id="btn-add-client"
               type="button"
               onClick={handleOpenNewClient}
-              className="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white transition-colors shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+              className="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white transition-colors shadow-xs cursor-pointer border border-[#05521F]/30"
             >
               <Plus className="h-4 w-4" />
               Novo Cliente
@@ -584,7 +584,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
           onClick={() => setActiveTab('clientes')}
           className={`pb-3 text-xs font-black transition-colors border-b-2 flex items-center gap-2 cursor-pointer ${
             activeTab === 'clientes'
-              ? 'border-[#2F6B3F] text-[#2F6B3F]'
+              ? 'border-[#05521F] text-[#05521F]'
               : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
@@ -598,7 +598,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
           onClick={() => setActiveTab('propriedades')}
           className={`pb-3 text-xs font-black transition-colors border-b-2 flex items-center gap-2 cursor-pointer ${
             activeTab === 'propriedades'
-              ? 'border-[#2F6B3F] text-[#2F6B3F]'
+              ? 'border-[#05521F] text-[#05521F]'
               : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
@@ -612,7 +612,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
           onClick={() => setActiveTab('talhoes')}
           className={`pb-3 text-xs font-black transition-colors border-b-2 flex items-center gap-2 cursor-pointer ${
             activeTab === 'talhoes'
-              ? 'border-[#2F6B3F] text-[#2F6B3F]'
+              ? 'border-[#05521F] text-[#05521F]'
               : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
@@ -634,7 +634,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                 placeholder="Buscar clientes por nome, contato, cidade ou UF..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-white pl-9 pr-3 py-2 text-xs focus:outline-hidden focus:border-[#2F6B3F]"
+                className="w-full rounded-xl border border-slate-200 bg-white pl-9 pr-3 py-2 text-xs focus:outline-hidden focus:border-[#05521F]"
               />
             </div>
 
@@ -648,14 +648,14 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     onClick={() => setSelectedClientId(client.id)}
                     className={`p-4 rounded-2xl border transition-all cursor-pointer ${
                       isSelected
-                        ? 'border-[#2F6B3F] bg-emerald-50/60 shadow-xs ring-1 ring-[#2F6B3F]/20'
+                        ? 'border-[#05521F] bg-emerald-50/60 shadow-xs ring-1 ring-[#05521F]/20'
                         : 'border-slate-200 bg-white hover:bg-slate-50'
                     }`}
                   >
                     <div className="flex justify-between items-start">
                       <div className="space-y-1">
                         <div className="flex items-center gap-2">
-                          <h4 className="font-extrabold text-sm text-[#17211C]">{client.name}</h4>
+                          <h4 className="font-extrabold text-sm text-[#111827]">{client.name}</h4>
                           <span className="text-[11px] font-medium text-slate-500">
                             {client.state ? `(${client.state})` : ''}
                           </span>
@@ -664,7 +664,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                           {client.contactName} • {client.city}/{client.state}
                         </p>
                       </div>
-                      <span className="text-xs font-black text-[#2F6B3F] bg-emerald-100 px-2 py-0.5 rounded-md">
+                      <span className="text-xs font-black text-[#05521F] bg-emerald-100 px-2 py-0.5 rounded-md">
                         {client.totalHectares || 0} ha
                       </span>
                     </div>
@@ -679,7 +679,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                   <button
                     type="button"
                     onClick={handleOpenNewClient}
-                    className="text-xs font-bold text-[#2F6B3F] hover:underline cursor-pointer"
+                    className="text-xs font-bold text-[#05521F] hover:underline cursor-pointer"
                   >
                     + Cadastrar novo cliente
                   </button>
@@ -694,7 +694,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
                 <div className="space-y-1">
                   <div className="flex items-center gap-2.5 flex-wrap">
-                    <h3 className="font-black text-lg text-[#17211C]">{selectedClient.name}</h3>
+                    <h3 className="font-black text-lg text-[#111827]">{selectedClient.name}</h3>
                     <span className="bg-slate-100 text-slate-600 text-xs font-semibold px-2.5 py-0.5 rounded-md border border-slate-200">
                       UF: {selectedClient.state}
                     </span>
@@ -737,9 +737,9 @@ export const ClientsAndPropertiesView: React.FC = () => {
               <div className="space-y-2">
                 <div className="flex items-center justify-between text-xs text-slate-500 font-medium">
                   <span className="flex items-center gap-1 font-bold text-slate-700">
-                    <Info className="h-3.5 w-3.5 text-[#2F6B3F]" /> Dados Cadastrais & Contatos Oficiais
+                    <Info className="h-3.5 w-3.5 text-[#05521F]" /> Dados Cadastrais & Contatos Oficiais
                   </span>
-                  <span className="text-[11px] text-[#2F6B3F] font-bold bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200">
+                  <span className="text-[11px] text-[#05521F] font-bold bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200">
                     Fonte Principal para Fazendas
                   </span>
                 </div>
@@ -758,7 +758,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                       Telefone / WhatsApp
                     </span>
                     <span className="font-bold text-slate-900 mt-0.5 block flex items-center gap-1">
-                      <Phone className="h-3 w-3 text-[#2F6B3F]" /> {selectedClient.phone || selectedClient.whatsapp || 'Não informado'}
+                      <Phone className="h-3 w-3 text-[#05521F]" /> {selectedClient.phone || selectedClient.whatsapp || 'Não informado'}
                     </span>
                   </div>
                   <div className="p-3 bg-slate-50 rounded-xl border border-slate-100">
@@ -766,7 +766,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                       E-mail Cadastral
                     </span>
                     <span className="font-bold text-slate-900 mt-0.5 block truncate flex items-center gap-1">
-                      <Mail className="h-3 w-3 text-[#2F6B3F]" /> {selectedClient.email || 'Não informado'}
+                      <Mail className="h-3 w-3 text-[#05521F]" /> {selectedClient.email || 'Não informado'}
                     </span>
                   </div>
                 </div>
@@ -776,8 +776,8 @@ export const ClientsAndPropertiesView: React.FC = () => {
               <div className="space-y-3 pt-2">
                 <div className="flex items-center justify-between">
                   <div>
-                    <h4 className="font-extrabold text-sm text-[#17211C] flex items-center gap-2">
-                      <Building2 className="h-4 w-4 text-[#2F6B3F]" /> Fazendas Vinculadas ({clientProperties.length})
+                    <h4 className="font-extrabold text-sm text-[#111827] flex items-center gap-2">
+                      <Building2 className="h-4 w-4 text-[#05521F]" /> Fazendas Vinculadas ({clientProperties.length})
                     </h4>
                     <p className="text-[11px] text-slate-500 mt-0.5">
                       Herança cadastral ativa: todas as novas fazendas puxam automaticamente a UF (<strong className="text-slate-800">{selectedClient.state}</strong>) e contatos deste cliente.
@@ -786,7 +786,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => handleOpenNewProperty(selectedClient.id)}
-                    className="text-xs font-bold text-[#2F6B3F] hover:underline flex items-center gap-1 cursor-pointer bg-emerald-50 px-3 py-1.5 rounded-xl border border-emerald-200 shadow-xs"
+                    className="text-xs font-bold text-[#05521F] hover:underline flex items-center gap-1 cursor-pointer bg-emerald-50 px-3 py-1.5 rounded-xl border border-emerald-200 shadow-xs"
                   >
                     <Plus className="h-3.5 w-3.5" /> Adicionar Fazenda
                   </button>
@@ -799,7 +799,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => handleOpenNewProperty(selectedClient.id)}
-                      className="text-xs font-bold text-[#2F6B3F] hover:underline cursor-pointer"
+                      className="text-xs font-bold text-[#05521F] hover:underline cursor-pointer"
                     >
                       + Cadastrar primeira fazenda para {selectedClient.name}
                     </button>
@@ -894,7 +894,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                 placeholder="Buscar fazendas por nome, cliente, cidade ou UF..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-white pl-9 pr-3 py-2 text-xs focus:outline-hidden focus:border-[#2F6B3F]"
+                className="w-full rounded-xl border border-slate-200 bg-white pl-9 pr-3 py-2 text-xs focus:outline-hidden focus:border-[#05521F]"
               />
             </div>
           </div>
@@ -914,10 +914,10 @@ export const ClientsAndPropertiesView: React.FC = () => {
                   <div className="space-y-3">
                     <div className="flex justify-between items-start">
                       <div>
-                        <span className="text-[10px] font-black text-[#2F6B3F] uppercase tracking-wider block">
+                        <span className="text-[10px] font-black text-[#05521F] uppercase tracking-wider block">
                           Cliente: {prop.clientName}
                         </span>
-                        <h3 className="font-black text-base text-[#17211C] mt-0.5">{prop.name}</h3>
+                        <h3 className="font-black text-base text-[#111827] mt-0.5">{prop.name}</h3>
                         <div className="flex items-center gap-1.5 mt-0.5 text-xs text-slate-500">
                           <span>{prop.city}</span>
                           <span className="text-slate-400">•</span>
@@ -940,7 +940,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                       </div>
                       <div className="flex justify-between">
                         <span className="text-slate-500">Talhões Cadastrados:</span>
-                        <span className="font-bold text-[#2F6B3F]">{talhoesCount} talhões</span>
+                        <span className="font-bold text-[#05521F]">{talhoesCount} talhões</span>
                       </div>
                       <div className="flex justify-between">
                         <span className="text-slate-500">Coordenadas GPS:</span>
@@ -956,7 +956,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => handleOpenNewTalhao(prop.id)}
-                        className="flex-1 flex items-center justify-center gap-1 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-[#2F6B3F] border border-emerald-200 py-1.5 text-xs font-bold transition-colors cursor-pointer"
+                        className="flex-1 flex items-center justify-center gap-1 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-[#05521F] border border-emerald-200 py-1.5 text-xs font-bold transition-colors cursor-pointer"
                       >
                         <Plus className="h-3.5 w-3.5" /> Adicionar Talhão
                       </button>
@@ -1023,7 +1023,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => handleOpenNewProperty()}
-                  className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-xl bg-[#2F6B3F] text-white hover:bg-[#245431] cursor-pointer border border-[#5F8F4E]/30"
+                  className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-xl bg-[#05521F] text-white hover:bg-[#2E7D32] cursor-pointer border border-[#05521F]/30"
                 >
                   <Plus className="h-4 w-4" /> Cadastrar Fazenda
                 </button>
@@ -1046,7 +1046,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                 placeholder="Buscar talhão por identificação, fazenda, cliente ou cultura..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs focus:outline-hidden focus:border-[#2F6B3F]"
+                className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs focus:outline-hidden focus:border-[#05521F]"
               />
             </div>
 
@@ -1212,7 +1212,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                             '_blank'
                           )
                         }
-                        className="w-full flex items-center justify-center gap-1 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white py-2 text-[11px] font-bold shadow-xs transition-colors cursor-pointer border border-[#5F8F4E]/30"
+                        className="w-full flex items-center justify-center gap-1 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white py-2 text-[11px] font-bold shadow-xs transition-colors cursor-pointer border border-[#05521F]/30"
                       >
                         <Navigation className="h-3.5 w-3.5" /> Abrir no Google Maps
                       </button>
@@ -1233,7 +1233,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleOpenNewTalhao()}
-                className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-xl bg-[#2F6B3F] text-white hover:bg-[#245431] cursor-pointer border border-[#5F8F4E]/30"
+                className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-xl bg-[#05521F] text-white hover:bg-[#2E7D32] cursor-pointer border border-[#05521F]/30"
               >
                 <Plus className="h-4 w-4" /> Cadastrar Talhão
               </button>
@@ -1250,8 +1250,8 @@ export const ClientsAndPropertiesView: React.FC = () => {
           <div className="bg-white rounded-3xl max-w-xl w-full p-6 shadow-2xl space-y-5 border border-slate-100 my-8">
             <div className="flex justify-between items-center border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
-                <Users className="h-5 w-5 text-[#2F6B3F]" />
-                <h3 className="font-black text-base text-[#17211C]">
+                <Users className="h-5 w-5 text-[#05521F]" />
+                <h3 className="font-black text-base text-[#111827]">
                   {isEditClientOpen ? 'Editar Cliente' : 'Novo Cliente'}
                 </h3>
               </div>
@@ -1284,7 +1284,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: Lucas Moura / Agropecuária Santa Maria"
                     value={clientFormName}
                     onChange={(e) => setClientFormName(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -1305,14 +1305,14 @@ export const ClientsAndPropertiesView: React.FC = () => {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 p-3 bg-emerald-50/50 rounded-2xl border border-emerald-100">
                 <div>
                   <label className="block font-bold text-emerald-950 mb-1 flex items-center gap-1">
-                    <ShieldCheck className="h-3.5 w-3.5 text-[#2F6B3F]" /> Estado (UF) *
+                    <ShieldCheck className="h-3.5 w-3.5 text-[#05521F]" /> Estado (UF) *
                   </label>
                   <select
                     id="client-state-select"
                     required
                     value={clientFormState}
                     onChange={(e) => setClientFormState(e.target.value)}
-                    className="w-full rounded-xl border-2 border-emerald-400 p-2.5 bg-white font-extrabold text-slate-900 focus:outline-hidden focus:border-[#2F6B3F] cursor-pointer"
+                    className="w-full rounded-xl border-2 border-emerald-400 p-2.5 bg-white font-extrabold text-slate-900 focus:outline-hidden focus:border-[#05521F] cursor-pointer"
                   >
                     <option value="">Selecione a UF</option>
                     {BRAZILIAN_UFS.map((uf) => (
@@ -1331,7 +1331,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: Chapecó, Cascavel, Sorriso, Rio Verde..."
                     value={clientFormCity}
                     onChange={(e) => setClientFormCity(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-white focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-white focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
               </div>
@@ -1345,7 +1345,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: Lucas Moura"
                     value={clientFormContact}
                     onChange={(e) => setClientFormContact(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -1356,7 +1356,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: 00.000.000/0001-00 ou 000.000.000-00"
                     value={clientFormDoc}
                     onChange={(e) => setClientFormDoc(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
               </div>
@@ -1370,7 +1370,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: (49) 99988-7766"
                     value={clientFormPhone}
                     onChange={(e) => setClientFormPhone(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -1381,7 +1381,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: contato@cliente.com.br"
                     value={clientFormEmail}
                     onChange={(e) => setClientFormEmail(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
               </div>
@@ -1394,7 +1394,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                   placeholder="Informações adicionais do cliente..."
                   value={clientFormNotes}
                   onChange={(e) => setClientFormNotes(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -1412,7 +1412,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 rounded-xl bg-[#2F6B3F] text-white font-black hover:bg-[#245431] shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+                  className="px-5 py-2 rounded-xl bg-[#05521F] text-white font-black hover:bg-[#2E7D32] shadow-xs cursor-pointer border border-[#05521F]/30"
                 >
                   {isEditClientOpen ? 'Atualizar Cliente' : 'Salvar Cliente'}
                 </button>
@@ -1430,8 +1430,8 @@ export const ClientsAndPropertiesView: React.FC = () => {
           <div className="bg-white rounded-3xl max-w-xl w-full p-6 shadow-2xl space-y-5 border border-slate-100 my-8">
             <div className="flex justify-between items-center border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
-                <Building2 className="h-5 w-5 text-[#2F6B3F]" />
-                <h3 className="font-black text-base text-[#17211C]">
+                <Building2 className="h-5 w-5 text-[#05521F]" />
+                <h3 className="font-black text-base text-[#111827]">
                   {isEditPropertyOpen ? 'Editar Fazenda / Propriedade' : 'Nova Fazenda / Propriedade'}
                 </h3>
               </div>
@@ -1473,7 +1473,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                       }
                     }
                   }}
-                  className="w-full rounded-xl border border-slate-300 p-2.5 bg-slate-50 font-bold text-slate-900 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 p-2.5 bg-slate-50 font-bold text-slate-900 focus:outline-hidden focus:border-[#05521F]"
                 >
                   {clients.map((c) => (
                     <option key={c.id} value={c.id}>
@@ -1527,7 +1527,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: Fazenda Santa Inês - Gleba Central"
                     value={propFormName}
                     onChange={(e) => setPropFormName(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -1540,7 +1540,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: 850"
                     value={propFormArea}
                     onChange={(e) => setPropFormArea(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
               </div>
@@ -1554,7 +1554,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: Chapecó, Cascavel, Campo Verde..."
                     value={propFormCity}
                     onChange={(e) => setPropFormCity(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -1567,7 +1567,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder={propertyModalSelectedClient?.contactName || 'Ex: Gerente Agrícola'}
                     value={propFormManager}
                     onChange={(e) => setPropFormManager(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
               </div>
@@ -1580,7 +1580,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder={propertyModalSelectedClient?.phone || 'Ex: (00) 00000-0000'}
                     value={propFormPhone}
                     onChange={(e) => setPropFormPhone(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -1612,7 +1612,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                   placeholder="Roteiro de acesso, pontos de referência ou observações da fazenda..."
                   value={propFormNotes}
                   onChange={(e) => setPropFormNotes(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -1630,7 +1630,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 rounded-xl bg-[#2F6B3F] text-white font-black hover:bg-[#245431] shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+                  className="px-5 py-2 rounded-xl bg-[#05521F] text-white font-black hover:bg-[#2E7D32] shadow-xs cursor-pointer border border-[#05521F]/30"
                 >
                   {isEditPropertyOpen ? 'Atualizar Fazenda' : 'Salvar Fazenda'}
                 </button>
@@ -1648,8 +1648,8 @@ export const ClientsAndPropertiesView: React.FC = () => {
           <div className="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl space-y-5 border border-slate-100 my-8">
             <div className="flex justify-between items-center border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
-                <Layers className="h-5 w-5 text-[#2F6B3F]" />
-                <h3 className="font-black text-base text-[#17211C]">
+                <Layers className="h-5 w-5 text-[#05521F]" />
+                <h3 className="font-black text-base text-[#111827]">
                   {isEditTalhaoOpen ? 'Editar Talhão / Gleba' : 'Novo Talhão / Gleba'}
                 </h3>
               </div>
@@ -1678,7 +1678,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                   placeholder="Ex: Talhão 09 - Pivô Sul"
                   value={talhaoFormName}
                   onChange={(e) => setTalhaoFormName(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -1708,7 +1708,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                     placeholder="Ex: 85.5"
                     value={talhaoFormArea}
                     onChange={(e) => setTalhaoFormArea(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
               </div>
@@ -1743,7 +1743,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                       placeholder="Ex: Erva-mate, Melancia, Noz-pecã"
                       value={talhaoFormCustomCrop}
                       onChange={(e) => setTalhaoFormCustomCrop(e.target.value)}
-                      className="w-full rounded-xl border border-emerald-400 p-2.5 bg-emerald-50/40 text-slate-800 font-semibold focus:outline-hidden focus:border-[#2F6B3F]"
+                      className="w-full rounded-xl border border-emerald-400 p-2.5 bg-emerald-50/40 text-slate-800 font-semibold focus:outline-hidden focus:border-[#05521F]"
                       autoFocus
                     />
                   </div>
@@ -1779,7 +1779,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                   placeholder="Ex: Relevo plano, sem obstáculos, rede de energia na divisa oeste..."
                   value={talhaoFormNotes}
                   onChange={(e) => setTalhaoFormNotes(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-200 p-2.5 bg-slate-50 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -1797,7 +1797,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 rounded-xl bg-[#2F6B3F] text-white font-black hover:bg-[#245431] shadow-xs cursor-pointer border border-[#5F8F4E]/30"
+                  className="px-5 py-2 rounded-xl bg-[#05521F] text-white font-black hover:bg-[#2E7D32] shadow-xs cursor-pointer border border-[#05521F]/30"
                 >
                   {isEditTalhaoOpen ? 'Atualizar Talhão' : 'Salvar Talhão'}
                 </button>
@@ -1816,7 +1816,7 @@ export const ClientsAndPropertiesView: React.FC = () => {
             <div className="flex justify-between items-center border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
                 <FileUp className="h-5 w-5 text-emerald-600" />
-                <h3 className="font-black text-base text-[#17211C]">Importar Polígonos (KML / GeoJSON / Shapefile)</h3>
+                <h3 className="font-black text-base text-[#111827]">Importar Polígonos (KML / GeoJSON / Shapefile)</h3>
               </div>
               <button
                 type="button"
@@ -1833,8 +1833,8 @@ export const ClientsAndPropertiesView: React.FC = () => {
               </p>
 
               {/* Drag & Drop mockup */}
-              <div className="border-2 border-dashed border-slate-300 hover:border-[#2F6B3F] rounded-2xl p-8 text-center bg-slate-50 transition-colors cursor-pointer space-y-3">
-                <Upload className="h-10 w-10 text-[#2F6B3F] mx-auto" />
+              <div className="border-2 border-dashed border-slate-300 hover:border-[#05521F] rounded-2xl p-8 text-center bg-slate-50 transition-colors cursor-pointer space-y-3">
+                <Upload className="h-10 w-10 text-[#05521F] mx-auto" />
                 <div>
                   <span className="font-bold text-slate-800 block">Arraste seu arquivo .KML, .KMZ ou .GeoJSON aqui</span>
                   <span className="text-slate-400 text-[11px]">ou clique para selecionar do computador</span>

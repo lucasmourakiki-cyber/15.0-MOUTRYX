@@ -140,8 +140,8 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
         {/* Modal Header */}
         <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4 bg-slate-50/80">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#123C2A] text-white shadow-xs">
-              <Megaphone className="h-5 w-5 text-[#D8C7A3]" />
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#111827] text-white shadow-xs">
+              <Megaphone className="h-5 w-5 text-[#667085]" />
             </div>
             <div>
               <div className="flex items-center gap-2">
@@ -183,7 +183,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
                     placeholder="Ex: Campanha Dessecação de Soja Safra 2026"
-                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs text-slate-800 focus:border-[#2F6B3F] outline-none"
+                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs text-slate-800 focus:border-[#05521F] outline-none"
                   />
                 </div>
 
@@ -194,7 +194,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                   <select
                     value={objective}
                     onChange={(e) => setObjective(e.target.value as any)}
-                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs font-semibold text-slate-800 focus:border-[#2F6B3F] outline-none bg-white"
+                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs font-semibold text-slate-800 focus:border-[#05521F] outline-none bg-white"
                   >
                     <option value="novos_clientes">Conseguir Novos Clientes</option>
                     <option value="divulgar_servico">Divulgar Serviço Específico</option>
@@ -211,7 +211,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                   <select
                     value={service}
                     onChange={(e) => setService(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs font-semibold text-slate-800 focus:border-[#2F6B3F] outline-none bg-white"
+                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs font-semibold text-slate-800 focus:border-[#05521F] outline-none bg-white"
                   >
                     <option value="Pulverização e Dessecação">Pulverização e Dessecação</option>
                     <option value="Aplicação de Fungicida">Aplicação de Fungicida</option>
@@ -228,7 +228,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                   <select
                     value={crop}
                     onChange={(e) => setCrop(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs font-semibold text-slate-800 focus:border-[#2F6B3F] outline-none bg-white"
+                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs font-semibold text-slate-800 focus:border-[#05521F] outline-none bg-white"
                   >
                     <option value="Soja">Soja</option>
                     <option value="Milho">Milho</option>
@@ -248,7 +248,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                     value={region}
                     onChange={(e) => setRegion(e.target.value)}
                     placeholder="Ex: Sorriso / MT"
-                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs text-slate-800 focus:border-[#2F6B3F] outline-none"
+                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs text-slate-800 focus:border-[#05521F] outline-none"
                   />
                 </div>
 
@@ -261,7 +261,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                     value={offer}
                     onChange={(e) => setOffer(e.target.value)}
                     placeholder="Ex: Fechando acima de 500 ha ganhe taxa zero de deslocamento"
-                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs text-slate-800 focus:border-[#2F6B3F] outline-none"
+                    className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs text-slate-800 focus:border-[#05521F] outline-none"
                   />
                 </div>
               </div>
@@ -271,15 +271,15 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                   type="button"
                   onClick={handleGenerateCampaign}
                   disabled={isGenerating}
-                  className="flex items-center gap-2 rounded-2xl bg-[#123C2A] hover:bg-[#2F6B3F] text-white px-8 py-3 text-sm font-black shadow-md hover:shadow-lg transition-all cursor-pointer disabled:opacity-50"
+                  className="flex items-center gap-2 rounded-2xl bg-[#111827] hover:bg-[#05521F] text-white px-8 py-3 text-sm font-black shadow-md hover:shadow-lg transition-all cursor-pointer disabled:opacity-50"
                 >
                   {isGenerating ? (
                     <>
-                      <RefreshCw className="h-4 w-4 animate-spin text-[#D8C7A3]" /> Estruturando Campanha...
+                      <RefreshCw className="h-4 w-4 animate-spin text-[#667085]" /> Estruturando Campanha...
                     </>
                   ) : (
                     <>
-                      <Sparkles className="h-4 w-4 text-[#D8C7A3]" /> Gerar Pacote de Campanha
+                      <Sparkles className="h-4 w-4 text-[#667085]" /> Gerar Pacote de Campanha
                     </>
                   )}
                 </button>
@@ -291,7 +291,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
               {/* Campaign Header */}
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-900 text-white p-5 rounded-2xl shadow-md">
                 <div>
-                  <span className="text-[10px] font-black uppercase tracking-wider text-[#D8C7A3] bg-white/10 px-2.5 py-0.5 rounded-md">
+                  <span className="text-[10px] font-black uppercase tracking-wider text-[#667085] bg-white/10 px-2.5 py-0.5 rounded-md">
                     Campanha Estratégica
                   </span>
                   <h4 className="text-lg font-black text-white mt-1">{campaignResult.title}</h4>
@@ -303,9 +303,9 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                 <div className="flex items-center gap-2">
                   <button
                     onClick={handleSaveCampaign}
-                    className="flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] hover:bg-emerald-600 text-white px-4 py-2 text-xs font-bold shadow-xs transition-colors cursor-pointer"
+                    className="flex items-center gap-1.5 rounded-xl bg-[#05521F] hover:bg-emerald-600 text-white px-4 py-2 text-xs font-bold shadow-xs transition-colors cursor-pointer"
                   >
-                    {savedSuccess ? <CheckCircle2 className="h-4 w-4 text-emerald-200" /> : <Sparkles className="h-4 w-4 text-[#D8C7A3]" />}
+                    {savedSuccess ? <CheckCircle2 className="h-4 w-4 text-emerald-200" /> : <Sparkles className="h-4 w-4 text-[#667085]" />}
                     {savedSuccess ? 'Salva em Campanhas!' : 'Salvar Campanha'}
                   </button>
 
@@ -322,7 +322,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="rounded-2xl bg-white p-4 border border-slate-200 shadow-sm space-y-2">
                   <h5 className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                    <Target className="h-4 w-4 text-[#2F6B3F]" />
+                    <Target className="h-4 w-4 text-[#05521F]" />
                     Público-Alvo Recomendado
                   </h5>
                   <p className="text-xs text-slate-700 leading-relaxed">{campaignResult.targetAudience}</p>
@@ -330,7 +330,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
 
                 <div className="rounded-2xl bg-white p-4 border border-slate-200 shadow-sm space-y-2">
                   <h5 className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                    <TrendingUp className="h-4 w-4 text-[#2F6B3F]" />
+                    <TrendingUp className="h-4 w-4 text-[#05521F]" />
                     Abordagem Comercial da Equipe
                   </h5>
                   <p className="text-xs text-slate-700 leading-relaxed">{campaignResult.salesApproach}</p>
@@ -360,7 +360,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                     </span>
                     <button
                       onClick={() => handleCopyText(campaignResult.feedPostText, 'feed')}
-                      className="flex items-center gap-1 text-[11px] font-bold text-[#2F6B3F] bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200 cursor-pointer"
+                      className="flex items-center gap-1 text-[11px] font-bold text-[#05521F] bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200 cursor-pointer"
                     >
                       {copiedSection === 'feed' ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
                       {copiedSection === 'feed' ? 'Copiado!' : 'Copiar Post'}
@@ -379,7 +379,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                     </span>
                     <button
                       onClick={() => handleCopyText(campaignResult.whatsappPitch, 'zap')}
-                      className="flex items-center gap-1 text-[11px] font-bold text-[#2F6B3F] bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200 cursor-pointer"
+                      className="flex items-center gap-1 text-[11px] font-bold text-[#05521F] bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200 cursor-pointer"
                     >
                       {copiedSection === 'zap' ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
                       {copiedSection === 'zap' ? 'Copiado!' : 'Copiar Mensagem'}
@@ -398,7 +398,7 @@ export const CampaignGeneratorModal: React.FC<CampaignGeneratorModalProps> = ({
                     </span>
                     <button
                       onClick={() => handleCopyText(campaignResult.storyHook, 'story')}
-                      className="flex items-center gap-1 text-[11px] font-bold text-[#2F6B3F] bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200 cursor-pointer"
+                      className="flex items-center gap-1 text-[11px] font-bold text-[#05521F] bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200 cursor-pointer"
                     >
                       {copiedSection === 'story' ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
                       {copiedSection === 'story' ? 'Copiado!' : 'Copiar Gancho'}

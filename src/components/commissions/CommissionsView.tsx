@@ -85,8 +85,8 @@ export const CommissionsView: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Percent className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">Comissões de Pilotos & Equipe</h1>
+            <Percent className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">Comissões de Pilotos & Equipe</h1>
           </div>
           <p className="text-xs text-slate-500 mt-1">
             Motor de comissionamento automático com trava de segurança vinculada à liquidação do cliente (Valores reais)
@@ -101,8 +101,8 @@ export const CommissionsView: React.FC = () => {
       </div>
 
       {/* 7-Step Lifecycle Rule Visual Stepper */}
-      <div className="rounded-2xl border border-[#5F8F4E]/30 bg-[#123C2A] p-4 text-white shadow-md">
-        <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#D8C7A3] block mb-2">
+      <div className="rounded-2xl border border-[#05521F]/30 bg-[#111827] p-4 text-white shadow-md">
+        <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#667085] block mb-2">
           Ciclo de Vida da Comissão (Fluxo Operacional Seguro MOUTRYX)
         </span>
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2 text-center text-xs">
@@ -123,15 +123,15 @@ export const CommissionsView: React.FC = () => {
             <span className="font-bold text-blue-200">Cliente Paga OS</span>
           </div>
           <div className="p-2 bg-emerald-950/40 rounded-lg border border-emerald-800/50">
-            <span className="text-[#D8C7A3] block text-[10px]">Passo 5</span>
+            <span className="text-[#667085] block text-[10px]">Passo 5</span>
             <span className="font-bold text-emerald-200">Liberada</span>
           </div>
           <div className="p-2 bg-teal-950/40 rounded-lg border border-teal-800/50">
             <span className="text-teal-400 block text-[10px]">Passo 6</span>
             <span className="font-bold text-teal-200">Aprovada Gestor</span>
           </div>
-          <div className="p-2 bg-[#2F6B3F] rounded-lg border border-[#5F8F4E]">
-            <span className="text-[#D8C7A3] block text-[10px]">Passo 7</span>
+          <div className="p-2 bg-[#05521F] rounded-lg border border-[#05521F]">
+            <span className="text-[#667085] block text-[10px]">Passo 7</span>
             <span className="font-bold text-white">Paga (Liquidada)</span>
           </div>
         </div>
@@ -292,7 +292,7 @@ export const CommissionsView: React.FC = () => {
                       </td>
 
                       <td className="py-3.5 px-4">
-                        <span className="font-bold text-[#2F6B3F] block">{comm.osNumber}</span>
+                        <span className="font-bold text-[#05521F] block">{comm.osNumber}</span>
                         <span className="text-slate-600">{comm.clientName}</span>
                       </td>
 

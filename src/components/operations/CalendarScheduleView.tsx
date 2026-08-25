@@ -80,8 +80,8 @@ export const CalendarScheduleView: React.FC<CalendarScheduleViewProps> = ({ onOp
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Calendar className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">Agenda & Escala Operacional</h1>
+            <Calendar className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">Agenda & Escala Operacional</h1>
           </div>
           <p className="text-xs text-slate-500 mt-1">
             Planejamento de voos, detecção de conflitos de pilotos/drones e alocação de equipes
@@ -90,7 +90,7 @@ export const CalendarScheduleView: React.FC<CalendarScheduleViewProps> = ({ onOp
 
         <button
           onClick={onOpenNewOS}
-          className="flex items-center justify-center gap-2 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2.5 text-xs font-bold transition-colors shadow-md cursor-pointer border border-[#5F8F4E]/30"
+          className="flex items-center justify-center gap-2 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2.5 text-xs font-bold transition-colors shadow-md cursor-pointer border border-[#05521F]/30"
         >
           <Plus className="h-4 w-4" /> Agendar Voo / OS
         </button>
@@ -122,11 +122,11 @@ export const CalendarScheduleView: React.FC<CalendarScheduleViewProps> = ({ onOp
           </button>
           <button
             onClick={handleToday}
-            className="px-2.5 py-1 text-xs font-bold text-[#2F6B3F] bg-emerald-50 hover:bg-emerald-100 rounded-lg border border-emerald-200 cursor-pointer"
+            className="px-2.5 py-1 text-xs font-bold text-[#05521F] bg-emerald-50 hover:bg-emerald-100 rounded-lg border border-emerald-200 cursor-pointer"
           >
             Hoje
           </button>
-          <span className="font-extrabold text-sm text-[#17211C] capitalize">{formattedDateLabel}</span>
+          <span className="font-extrabold text-sm text-[#111827] capitalize">{formattedDateLabel}</span>
           <button
             onClick={handleNextDay}
             className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 cursor-pointer border border-slate-200"
@@ -160,17 +160,17 @@ export const CalendarScheduleView: React.FC<CalendarScheduleViewProps> = ({ onOp
           ordersForSelectedDate.map((os) => (
             <div
               key={os.id}
-              className="flex flex-col sm:flex-row sm:items-center justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#2F6B3F]/50 transition-all gap-4"
+              className="flex flex-col sm:flex-row sm:items-center justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-[#05521F]/50 transition-all gap-4"
             >
               <div className="flex items-start gap-3.5">
-                <div className="flex h-12 w-12 flex-col items-center justify-center rounded-xl bg-[#123C2A] text-white border border-[#5F8F4E]/30">
-                  <Clock className="h-4 w-4 text-[#D8C7A3]" />
+                <div className="flex h-12 w-12 flex-col items-center justify-center rounded-xl bg-[#111827] text-white border border-[#05521F]/30">
+                  <Clock className="h-4 w-4 text-[#667085]" />
                   <span className="text-[11px] font-black mt-0.5">{os.scheduledTime}</span>
                 </div>
 
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="font-extrabold text-sm text-[#17211C]">{os.osNumber}</span>
+                    <span className="font-extrabold text-sm text-[#111827]">{os.osNumber}</span>
                     <span className="font-bold text-slate-800">• {os.clientName}</span>
                   </div>
                   <p className="text-xs text-slate-500">

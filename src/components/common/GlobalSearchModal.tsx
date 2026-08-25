@@ -195,55 +195,55 @@ export const GlobalSearchModal: React.FC = () => {
   const getIcon = (type: string) => {
     switch (type) {
       case 'client':
-        return <Users className="h-4 w-4 text-blue-400" />;
+        return <Users className="h-4 w-4 text-[#05521F]" />;
       case 'property':
-        return <MapPin className="h-4 w-4 text-emerald-400" />;
+        return <MapPin className="h-4 w-4 text-[#0B6B32]" />;
       case 'talhao':
-        return <MapPin className="h-4 w-4 text-teal-400" />;
+        return <MapPin className="h-4 w-4 text-[#2E7D32]" />;
       case 'drone':
-        return <Plane className="h-4 w-4 text-cyan-400" />;
+        return <Plane className="h-4 w-4 text-[#05521F]" />;
       case 'pilot':
-        return <Users className="h-4 w-4 text-amber-400" />;
+        return <Users className="h-4 w-4 text-[#E6A817]" />;
       case 'os':
-        return <ClipboardList className="h-4 w-4 text-[#D8C7A3]" />;
+        return <ClipboardList className="h-4 w-4 text-[#64748B]" />;
       case 'quote':
-        return <FileText className="h-4 w-4 text-[#5F8F4E]" />;
+        return <FileText className="h-4 w-4 text-[#05521F]" />;
       case 'finance':
-        return <DollarSign className="h-4 w-4 text-emerald-400" />;
+        return <DollarSign className="h-4 w-4 text-[#16A34A]" />;
       default:
-        return <FileText className="h-4 w-4 text-slate-400" />;
+        return <FileText className="h-4 w-4 text-[#64748B]" />;
     }
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center p-4 pt-16 sm:pt-24 bg-slate-950/80 backdrop-blur-xs">
-      <div className="relative w-full max-w-2xl rounded-2xl border border-[#2F6B3F]/50 bg-[#123C2A] shadow-2xl overflow-hidden flex flex-col max-h-[80vh]">
+    <div className="fixed inset-0 z-50 flex items-start justify-center p-4 pt-16 sm:pt-24 bg-slate-900/40 backdrop-blur-xs">
+      <div className="relative w-full max-w-2xl rounded-2xl border border-[#E2E8E5] bg-white shadow-2xl overflow-hidden flex flex-col max-h-[80vh]">
         {/* Search Input Bar */}
-        <div className="flex items-center gap-3 border-b border-[#2F6B3F]/30 px-4 py-3.5 bg-[#123C2A]">
-          <Search className="h-5 w-5 text-[#D8C7A3]" />
+        <div className="flex items-center gap-3 border-b border-[#E2E8E5] px-4 py-3.5 bg-white">
+          <Search className="h-5 w-5 text-[#64748B]" />
           <input
             type="text"
             placeholder="Digite para buscar em toda a plataforma MOUTRYX..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             autoFocus
-            className="flex-1 bg-transparent text-sm text-white placeholder-slate-400 focus:outline-hidden"
+            className="flex-1 bg-transparent text-sm text-[#111827] placeholder-[#64748B] focus:outline-hidden"
           />
           {searchQuery && (
-            <button onClick={() => setSearchQuery('')} className="p-1 text-slate-400 hover:text-white cursor-pointer">
+            <button onClick={() => setSearchQuery('')} className="p-1 text-[#64748B] hover:text-[#111827] cursor-pointer">
               <X className="h-4 w-4" />
             </button>
           )}
           <button
             onClick={() => setIsSearchOpen(false)}
-            className="rounded-lg border border-[#2F6B3F]/50 bg-[#0B251A] px-2 py-1 text-[11px] text-[#D8C7A3] hover:bg-[#2F6B3F]/30 cursor-pointer"
+            className="rounded-lg border border-[#E2E8E5] bg-[#F0F4F1] px-2 py-1 text-[11px] text-[#64748B] hover:bg-[#E8F3EC] cursor-pointer"
           >
             ESC
           </button>
         </div>
 
         {/* Filter Pills */}
-        <div className="flex items-center gap-1.5 border-b border-[#2F6B3F]/20 bg-[#0B251A]/60 px-4 py-2 overflow-x-auto text-xs">
+        <div className="flex items-center gap-1.5 border-b border-[#E2E8E5] bg-[#F6F8F7] px-4 py-2 overflow-x-auto text-xs">
           {[
             { id: 'all', label: 'Tudo' },
             { id: 'client', label: 'Clientes' },
@@ -259,8 +259,8 @@ export const GlobalSearchModal: React.FC = () => {
               onClick={() => setFilterType(pill.id)}
               className={`rounded-full px-2.5 py-1 text-[11px] font-medium transition-colors shrink-0 cursor-pointer ${
                 filterType === pill.id
-                  ? 'bg-[#2F6B3F] text-white font-bold border border-[#5F8F4E]/40'
-                  : 'text-slate-300 hover:bg-[#2F6B3F]/30 hover:text-white'
+                  ? 'bg-[#05521F] text-white font-bold border border-[#05521F]'
+                  : 'text-[#374151] hover:bg-[#E8F3EC] hover:text-[#05521F]'
               }`}
             >
               {pill.label}
@@ -269,22 +269,22 @@ export const GlobalSearchModal: React.FC = () => {
         </div>
 
         {/* Results List */}
-        <div className="flex-1 overflow-y-auto p-3 space-y-1.5 bg-[#0B251A]/30">
+        <div className="flex-1 overflow-y-auto p-3 space-y-1.5 bg-[#F6F8F7]">
           {query.length === 0 ? (
-            <div className="py-12 text-center text-xs text-slate-400">
-              <Sparkles className="mx-auto h-8 w-8 text-[#D8C7A3] mb-2 opacity-90" />
-              <p className="font-semibold text-slate-200">Pesquisa Global Rápida</p>
-              <p className="mt-1 text-slate-400">
-                Experimente buscar por <span className="text-[#D8C7A3]">"Fazenda São João"</span>,{' '}
-                <span className="text-[#D8C7A3]">"T100"</span>, <span className="text-[#D8C7A3]">"João"</span> ou{' '}
-                <span className="text-[#D8C7A3]">"OS-2026"</span>.
+            <div className="py-12 text-center text-xs text-[#64748B]">
+              <Sparkles className="mx-auto h-8 w-8 text-[#05521F] mb-2 opacity-90" />
+              <p className="font-semibold text-[#111827]">Pesquisa Global Rápida</p>
+              <p className="mt-1 text-[#64748B]">
+                Experimente buscar por <span className="text-[#05521F] font-semibold">"Fazenda São João"</span>,{' '}
+                <span className="text-[#05521F] font-semibold">"T100"</span>, <span className="text-[#05521F] font-semibold">"João"</span> ou{' '}
+                <span className="text-[#05521F] font-semibold">"OS-2026"</span>.
               </p>
             </div>
           ) : filteredResults.length === 0 ? (
-            <div className="py-12 text-center text-xs text-slate-400">
-              <Search className="mx-auto h-8 w-8 text-slate-500 mb-2" />
-              <p className="font-semibold text-slate-300">Nenhum resultado encontrado</p>
-              <p className="mt-1 text-slate-500">Tente buscar por termos mais genéricos ou verifique a ortografia.</p>
+            <div className="py-12 text-center text-xs text-[#64748B]">
+              <Search className="mx-auto h-8 w-8 text-[#64748B] mb-2" />
+              <p className="font-semibold text-[#111827]">Nenhum resultado encontrado</p>
+              <p className="mt-1 text-[#64748B]">Tente buscar por termos mais genéricos ou verifique a ortografia.</p>
             </div>
           ) : (
             filteredResults.map((item) => (
@@ -294,27 +294,27 @@ export const GlobalSearchModal: React.FC = () => {
                   setActiveTab(item.tab);
                   setIsSearchOpen(false);
                 }}
-                className="flex items-center justify-between rounded-xl border border-[#2F6B3F]/30 bg-[#123C2A]/70 p-3 hover:bg-[#2F6B3F]/30 hover:border-[#5F8F4E]/50 transition-all cursor-pointer group"
+                className="flex items-center justify-between rounded-xl border border-[#E2E8E5] bg-white p-3 hover:bg-[#E8F3EC] hover:border-[#B7D8C1] transition-all cursor-pointer group shadow-2xs"
               >
                 <div className="flex items-center gap-3">
-                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0B251A] border border-[#2F6B3F]/40">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#F0F4F1] border border-[#E2E8E5]">
                     {getIcon(item.type)}
                   </div>
                   <div>
-                    <p className="font-semibold text-white text-xs group-hover:text-[#D8C7A3] transition-colors">
+                    <p className="font-semibold text-[#111827] text-xs group-hover:text-[#05521F] transition-colors">
                       {item.title}
                     </p>
-                    <p className="text-[11px] text-slate-300">{item.subtitle}</p>
+                    <p className="text-[11px] text-[#64748B]">{item.subtitle}</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-2">
                   {item.extra && (
-                    <span className="rounded bg-[#0B251A] px-2 py-0.5 text-[10px] font-mono text-[#D8C7A3] border border-[#2F6B3F]/40">
+                    <span className="rounded bg-[#F0F4F1] px-2 py-0.5 text-[10px] font-mono text-[#374151] border border-[#E2E8E5]">
                       {item.extra}
                     </span>
                   )}
-                  <ArrowRight className="h-4 w-4 text-slate-400 group-hover:text-[#D8C7A3] group-hover:translate-x-0.5 transition-all" />
+                  <ArrowRight className="h-4 w-4 text-[#64748B] group-hover:text-[#05521F] group-hover:translate-x-0.5 transition-all" />
                 </div>
               </div>
             ))
@@ -322,11 +322,11 @@ export const GlobalSearchModal: React.FC = () => {
         </div>
 
         {/* Footer */}
-        <div className="border-t border-[#2F6B3F]/30 bg-[#123C2A] px-4 py-2.5 text-[11px] text-slate-400 flex items-center justify-between">
+        <div className="border-t border-[#E2E8E5] bg-white px-4 py-2.5 text-[11px] text-[#64748B] flex items-center justify-between">
           <span>
-            Pressione <kbd className="rounded border border-[#2F6B3F]/50 bg-[#0B251A] px-1 py-0.5 text-[10px] text-[#D8C7A3]">ESC</kbd> para sair
+            Pressione <kbd className="rounded border border-[#E2E8E5] bg-[#F0F4F1] px-1 py-0.5 text-[10px] text-[#111827]">ESC</kbd> para sair
           </span>
-          <span className="text-[#D8C7A3] font-semibold">{filteredResults.length} resultados</span>
+          <span className="text-[#05521F] font-semibold">{filteredResults.length} resultados</span>
         </div>
       </div>
     </div>

@@ -42,8 +42,8 @@ export const FieldFinishModal: React.FC<FieldFinishModalProps> = ({
       <div className="w-full max-w-lg rounded-t-3xl sm:rounded-3xl bg-white p-5 sm:p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-          <div className="flex items-center gap-2 text-[#123C2A] font-extrabold text-base">
-            <CheckCircle2 className="h-6 w-6 text-[#2F6B3F]" />
+          <div className="flex items-center gap-2 text-[#111827] font-extrabold text-base">
+            <CheckCircle2 className="h-6 w-6 text-[#05521F]" />
             <span>
               {isFullyCompleted ? 'Finalizar Operação' : 'Encerrar Trabalho do Dia (Área Pendente)'}
             </span>
@@ -57,15 +57,15 @@ export const FieldFinishModal: React.FC<FieldFinishModalProps> = ({
         </div>
 
         {/* Structured Summary Card */}
-        <div className="rounded-2xl bg-[#123C2A] p-5 text-white space-y-3 shadow-md">
+        <div className="rounded-2xl bg-[#111827] p-5 text-white space-y-3 shadow-md">
           <div className="flex items-center justify-between border-b border-white/10 pb-2">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#D8C7A3]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#667085]">
               RESUMO DA OPERAÇÃO
             </span>
             <span
               className={`px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase ${
                 isFullyCompleted
-                  ? 'bg-[#5F8F4E] text-white'
+                  ? 'bg-[#05521F] text-white'
                   : 'bg-amber-500 text-slate-950'
               }`}
             >
@@ -97,9 +97,9 @@ export const FieldFinishModal: React.FC<FieldFinishModalProps> = ({
 
             <div className="space-y-0.5">
               <span className="text-white/60 text-[10px] uppercase font-bold flex items-center gap-1">
-                <FileCheck className="h-3 w-3 text-[#D8C7A3]" /> Área Aplicada
+                <FileCheck className="h-3 w-3 text-[#667085]" /> Área Aplicada
               </span>
-              <p className="font-extrabold text-[#D8C7A3]">
+              <p className="font-extrabold text-[#667085]">
                 {appliedAreaHa.toLocaleString('pt-BR')} ha ({appliedPct}%)
               </p>
             </div>
@@ -161,11 +161,11 @@ export const FieldFinishModal: React.FC<FieldFinishModalProps> = ({
                 ? "Ex: Aplicação pausada no dia por vento forte. Retomaremos amanhã a partir do saldo restante..."
                 : "Ex: Aplicação 100% concluída sem desvios, lavoura limpa..."
             }
-            className="w-full rounded-2xl border border-slate-200 p-3 text-xs text-slate-800 placeholder-slate-400 focus:border-[#2F6B3F] focus:outline-hidden"
+            className="w-full rounded-2xl border border-slate-200 p-3 text-xs text-slate-800 placeholder-slate-400 focus:border-[#05521F] focus:outline-hidden"
           />
         </div>
 
-        <div className="p-3 rounded-2xl bg-emerald-50 border border-emerald-200 text-[11px] text-[#123C2A] font-medium">
+        <div className="p-3 rounded-2xl bg-emerald-50 border border-emerald-200 text-[11px] text-[#111827] font-medium">
           🔒 <strong>Garantia Offline:</strong> Todos os dados e fotos ficam salvos no aparelho e não são perdidos em caso de retomada ou continuidade.
         </div>
 
@@ -186,11 +186,11 @@ export const FieldFinishModal: React.FC<FieldFinishModalProps> = ({
             }}
             className={`flex items-center justify-center gap-2 rounded-2xl py-3.5 text-xs font-black shadow-lg transition-colors cursor-pointer ${
               isFullyCompleted
-                ? 'bg-[#123C2A] hover:bg-[#0B251A] text-white'
+                ? 'bg-[#111827] hover:bg-[#111827] text-white'
                 : 'bg-amber-500 hover:bg-amber-400 text-slate-950'
             }`}
           >
-            <CheckCircle2 className={`h-4 w-4 ${isFullyCompleted ? 'text-[#D8C7A3]' : 'text-slate-950'}`} />
+            <CheckCircle2 className={`h-4 w-4 ${isFullyCompleted ? 'text-[#667085]' : 'text-slate-950'}`} />
             <span>{isFullyCompleted ? 'Confirmar Conclusão Total' : 'Encerrar Dia (Em Andamento)'}</span>
           </button>
         </div>

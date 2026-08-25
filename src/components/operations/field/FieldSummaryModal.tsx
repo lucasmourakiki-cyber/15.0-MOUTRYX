@@ -141,15 +141,15 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
 
   return (
     <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-950/85 backdrop-blur-xs animate-in fade-in">
-      <div className="w-full max-w-2xl rounded-t-3xl sm:rounded-3xl bg-[#F4F6F1] shadow-2xl max-h-[92vh] flex flex-col overflow-hidden border border-slate-200">
+      <div className="w-full max-w-2xl rounded-t-3xl sm:rounded-3xl bg-[#F7F8F7] shadow-2xl max-h-[92vh] flex flex-col overflow-hidden border border-slate-200">
         {/* Header Modal Bar */}
         <div className="flex items-center justify-between px-5 py-4 bg-white border-b border-slate-200 shrink-0">
           <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-xl bg-[#123C2A] text-[#D8C7A3]">
+            <div className="p-2 rounded-xl bg-[#111827] text-[#667085]">
               <FileText className="h-5 w-5" />
             </div>
             <div>
-              <h3 className="font-black text-base text-[#123C2A] leading-tight">
+              <h3 className="font-black text-base text-[#111827] leading-tight">
                 Resumo da Operação • {serviceOrder.osNumber}
               </h3>
               <p className="text-[11px] font-bold text-slate-500">
@@ -191,18 +191,18 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
         {/* Scrollable Content Body */}
         <div className="p-4 sm:p-6 overflow-y-auto space-y-5 flex-1">
           {/* 1. PRINCIPAL CARD: COMPROVANTE OPERACIONAL DE CAMPO */}
-          <div className="rounded-3xl bg-[#123C2A] text-white p-5 sm:p-6 shadow-md relative overflow-hidden border border-[#2F6B3F]/40 space-y-4">
+          <div className="rounded-3xl bg-[#111827] text-white p-5 sm:p-6 shadow-md relative overflow-hidden border border-[#05521F]/40 space-y-4">
             {/* Header Badge */}
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/15 pb-3">
               <div className="space-y-0.5">
-                <span className="text-xs font-black text-[#D8C7A3] uppercase tracking-wider block">
+                <span className="text-xs font-black text-[#667085] uppercase tracking-wider block">
                   COMPROVANTE OPERACIONAL DE CAMPO
                 </span>
                 <span className="text-[11px] text-white/70 font-medium">
                   Moutryx Aero Agrícola • Registro Operacional
                 </span>
               </div>
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#5F8F4E]/30 border border-[#5F8F4E]/60 text-[#D8C7A3] text-[10px] font-black uppercase tracking-wide">
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#05521F]/30 border border-[#05521F]/60 text-[#667085] text-[10px] font-black uppercase tracking-wide">
                 <CheckCircle2 className="h-3 w-3 text-emerald-400" />
                 Operação Registrada
               </span>
@@ -213,7 +213,7 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
               {/* Cliente */}
               <div className="space-y-0.5 bg-white/5 p-2.5 rounded-2xl border border-white/5">
                 <span className="text-white/60 text-[10px] uppercase font-bold flex items-center gap-1">
-                  <User className="h-3 w-3 text-[#D8C7A3]" /> Cliente
+                  <User className="h-3 w-3 text-[#667085]" /> Cliente
                 </span>
                 <p className="font-extrabold text-sm text-white truncate">
                   {serviceOrder.clientName}
@@ -242,11 +242,11 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
               </div>
 
               {/* Área Aplicada */}
-              <div className="space-y-0.5 bg-[#5F8F4E]/20 p-2.5 rounded-2xl border border-[#5F8F4E]/40">
+              <div className="space-y-0.5 bg-[#05521F]/20 p-2.5 rounded-2xl border border-[#05521F]/40">
                 <span className="text-white/80 text-[10px] uppercase font-bold flex items-center gap-1">
-                  <FileCheck className="h-3 w-3 text-[#D8C7A3]" /> Área Aplicada
+                  <FileCheck className="h-3 w-3 text-[#667085]" /> Área Aplicada
                 </span>
-                <p className="font-black text-sm text-[#D8C7A3]">
+                <p className="font-black text-sm text-[#667085]">
                   {appliedAreaHa.toLocaleString('pt-BR')} ha ({appliedPct}%)
                 </p>
               </div>
@@ -297,7 +297,7 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
               <span className="text-[10px] uppercase font-black text-slate-500 block">
                 Área Aplicada
               </span>
-              <span className="text-lg sm:text-xl font-black text-[#123C2A]">
+              <span className="text-lg sm:text-xl font-black text-[#111827]">
                 {appliedAreaHa.toLocaleString('pt-BR')} ha
               </span>
             </div>
@@ -307,7 +307,7 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
           <div className="space-y-3">
             <div className="flex items-center justify-between">
               <h4 className="text-xs font-black uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
-                <Clock className="h-4 w-4 text-[#2F6B3F]" />
+                <Clock className="h-4 w-4 text-[#05521F]" />
                 Linha do Tempo Registrada
               </h4>
               <span className="text-[11px] font-bold text-slate-500">
@@ -390,7 +390,7 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
                                   time: act.displayTime,
                                 })
                               }
-                              className="inline-flex items-center gap-1 text-[11px] font-black text-[#2F6B3F] hover:text-[#123C2A] bg-emerald-50 hover:bg-emerald-100 px-2 py-0.5 rounded-lg transition-colors cursor-pointer"
+                              className="inline-flex items-center gap-1 text-[11px] font-black text-[#05521F] hover:text-[#111827] bg-emerald-50 hover:bg-emerald-100 px-2 py-0.5 rounded-lg transition-colors cursor-pointer"
                             >
                               <Camera className="h-3 w-3" />
                               <span>📷 Foto anexada</span>
@@ -521,7 +521,7 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
           <div className="space-y-3">
             <div className="flex items-center justify-between">
               <h4 className="text-xs font-black uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
-                <Camera className="h-4 w-4 text-[#2F6B3F]" />
+                <Camera className="h-4 w-4 text-[#05521F]" />
                 Evidências Fotográficas
               </h4>
               <span className="text-[11px] font-bold text-slate-500">
@@ -570,7 +570,7 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
                         <p className="text-[10px] font-extrabold truncate text-white leading-tight">
                           {photo.caption}
                         </p>
-                        <span className="text-[8px] font-bold text-[#D8C7A3] uppercase">
+                        <span className="text-[8px] font-bold text-[#667085] uppercase">
                           {photo.source === 'occurrence' ? 'Ocorrência' : 'Registro de Campo'}
                         </span>
                       </div>
@@ -587,7 +587,7 @@ Resumo: ${occurrenceActions.length} ocorrências | ${allPhotos.length} fotos reg
           <button
             type="button"
             onClick={onClose}
-            className="flex-1 py-3.5 px-4 rounded-2xl bg-[#123C2A] hover:bg-[#0B251A] active:bg-[#05140e] text-white font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer transition-all"
+            className="flex-1 py-3.5 px-4 rounded-2xl bg-[#111827] hover:bg-[#111827] active:bg-[#111827] text-white font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer transition-all"
           >
             <span>Fechar Resumo</span>
           </button>

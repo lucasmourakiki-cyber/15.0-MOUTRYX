@@ -66,8 +66,8 @@ export const FieldPhotoModal: React.FC<FieldPhotoModalProps> = ({
       <div className="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-white p-5 sm:p-6 shadow-2xl space-y-4">
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-          <div className="flex items-center gap-2 text-[#123C2A] font-extrabold text-base">
-            <Camera className="h-5 w-5 text-[#2F6B3F]" />
+          <div className="flex items-center gap-2 text-[#111827] font-extrabold text-base">
+            <Camera className="h-5 w-5 text-[#05521F]" />
             <span>Foto da Operação</span>
           </div>
           <button
@@ -106,27 +106,27 @@ export const FieldPhotoModal: React.FC<FieldPhotoModalProps> = ({
                 value={caption}
                 onChange={(e) => setCaption(e.target.value)}
                 placeholder="Ex: Condição da calda, talhão antes da aplicação..."
-                className="w-full rounded-2xl border border-slate-200 p-3 text-xs text-slate-800 placeholder-slate-400 focus:border-[#2F6B3F] focus:outline-hidden"
+                className="w-full rounded-2xl border border-slate-200 p-3 text-xs text-slate-800 placeholder-slate-400 focus:border-[#05521F] focus:outline-hidden"
               />
             </div>
           </div>
         ) : (
           <div className="space-y-3 py-2">
-            <label className="flex flex-col items-center justify-center border-2 border-dashed border-[#5F8F4E]/60 rounded-3xl p-8 cursor-pointer bg-emerald-50/50 hover:bg-emerald-50 transition-colors">
-              <div className="p-4 rounded-full bg-[#123C2A] text-[#D8C7A3] mb-3 shadow-md">
+            <label className="flex flex-col items-center justify-center border-2 border-dashed border-[#05521F]/60 rounded-3xl p-8 cursor-pointer bg-emerald-50/50 hover:bg-emerald-50 transition-colors">
+              <div className="p-4 rounded-full bg-[#111827] text-[#667085] mb-3 shadow-md">
                 {isProcessing ? (
                   <Loader2 className="h-8 w-8 animate-spin" />
                 ) : (
                   <Camera className="h-8 w-8" />
                 )}
               </div>
-              <span className="text-sm font-extrabold text-[#123C2A]">
+              <span className="text-sm font-extrabold text-[#111827]">
                 {isProcessing ? 'Processando imagem...' : 'Tirar Foto com a Câmera'}
               </span>
               <span className="text-xs text-slate-500 mt-1 text-center">
                 Toque para abrir a câmera ou selecionar da galeria
               </span>
-              <span className="mt-3 px-3 py-1 bg-[#2F6B3F]/10 text-[#2F6B3F] rounded-full text-[11px] font-bold">
+              <span className="mt-3 px-3 py-1 bg-[#05521F]/10 text-[#05521F] rounded-full text-[11px] font-bold">
                 ✓ 100% Offline
               </span>
               <input
@@ -157,7 +157,7 @@ export const FieldPhotoModal: React.FC<FieldPhotoModalProps> = ({
             onClick={handleConfirm}
             className={`flex items-center justify-center gap-2 rounded-2xl py-3.5 text-xs font-extrabold shadow-md transition-all cursor-pointer ${
               photoBase64 && !isProcessing
-                ? 'bg-[#123C2A] hover:bg-[#0B251A] text-white'
+                ? 'bg-[#111827] hover:bg-[#111827] text-white'
                 : 'bg-slate-200 text-slate-400 cursor-not-allowed'
             }`}
           >

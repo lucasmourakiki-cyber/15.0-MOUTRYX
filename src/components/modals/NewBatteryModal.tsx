@@ -191,10 +191,10 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xs overflow-y-auto">
       <div className="relative w-full max-w-xl rounded-3xl bg-white shadow-2xl border border-slate-200 overflow-hidden my-6">
         {/* Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-linear-to-r from-slate-900 via-[#123C2A] to-slate-900 text-white">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-linear-to-r from-slate-900 via-[#111827] to-slate-900 text-white">
           <div className="flex items-center gap-3">
             <div className="h-10 w-10 rounded-2xl bg-white/10 flex items-center justify-center border border-white/20">
-              <BatteryCharging className="h-5 w-5 text-[#D8C7A3]" />
+              <BatteryCharging className="h-5 w-5 text-[#667085]" />
             </div>
             <div>
               <h2 className="text-base font-black tracking-tight text-white">
@@ -232,7 +232,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                     onClick={() => handleSelectPreset(p)}
                     className={`px-2.5 py-1 text-[11px] font-bold rounded-lg transition-all cursor-pointer ${
                       formData.model === p.model
-                        ? 'bg-[#2F6B3F] text-white shadow-xs'
+                        ? 'bg-[#05521F] text-white shadow-xs'
                         : 'bg-white text-slate-700 hover:bg-slate-200 border border-slate-200'
                     }`}
                   >
@@ -245,8 +245,8 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
 
           {/* Seção 1: Identificação & Drone Vinculado */}
           <div className="space-y-3">
-            <h3 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
-              <Zap className="h-3.5 w-3.5 text-[#2F6B3F]" /> Dados da Bateria & Alocação
+            <h3 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
+              <Zap className="h-3.5 w-3.5 text-[#05521F]" /> Dados da Bateria & Alocação
             </h3>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -259,7 +259,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                   placeholder="Ex: Bateria DB1560 #01, BAT-01"
                   value={formData.identifier}
                   onChange={(e) => setFormData({ ...formData, identifier: e.target.value })}
-                  className={`w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] ${
+                  className={`w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F] ${
                     errors.identifier ? 'border-red-400 bg-red-50' : 'border-slate-300'
                   }`}
                 />
@@ -273,7 +273,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                 <select
                   value={formData.droneId}
                   onChange={(e) => setFormData({ ...formData, droneId: e.target.value })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 >
                   <option value="">-- Nenhuma / Bateria Reserva --</option>
                   {drones.map((d) => (
@@ -295,7 +295,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                   placeholder="Ex: DJI Agriculture, XAG"
                   value={formData.manufacturer}
                   onChange={(e) => setFormData({ ...formData, manufacturer: e.target.value })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
 
@@ -308,7 +308,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                   placeholder="Ex: DB1560 (T50)"
                   value={formData.model}
                   onChange={(e) => setFormData({ ...formData, model: e.target.value })}
-                  className={`w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] ${
+                  className={`w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F] ${
                     errors.model ? 'border-red-400 bg-red-50' : 'border-slate-300'
                   }`}
                 />
@@ -324,7 +324,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                   placeholder="Ex: BAT-T50-9988"
                   value={formData.serialNumber}
                   onChange={(e) => setFormData({ ...formData, serialNumber: e.target.value })}
-                  className={`w-full rounded-xl border px-3 py-2 text-xs font-mono font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F] ${
+                  className={`w-full rounded-xl border px-3 py-2 text-xs font-mono font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F] ${
                     errors.serialNumber ? 'border-red-400 bg-red-50' : 'border-slate-300'
                   }`}
                 />
@@ -335,8 +335,8 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
 
           {/* Seção 2: Ciclos, Capacidade & Status */}
           <div className="space-y-3">
-            <h3 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
-              <BatteryCharging className="h-3.5 w-3.5 text-[#2F6B3F]" /> Ciclos, Capacidade & Estado
+            <h3 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-1.5 border-b border-slate-100 pb-1.5">
+              <BatteryCharging className="h-3.5 w-3.5 text-[#05521F]" /> Ciclos, Capacidade & Estado
             </h3>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -350,7 +350,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                   max="2000"
                   value={formData.cycles}
                   onChange={(e) => setFormData({ ...formData, cycles: parseInt(e.target.value, 10) || 0 })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-900 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-900 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
 
@@ -364,7 +364,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                   max="2000"
                   value={formData.maxRecommendedCycles}
                   onChange={(e) => setFormData({ ...formData, maxRecommendedCycles: parseInt(e.target.value, 10) || 500 })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
 
@@ -375,7 +375,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                   placeholder="Ex: 30.000 mAh ou 1.560 Wh"
                   value={formData.capacity}
                   onChange={(e) => setFormData({ ...formData, capacity: e.target.value })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
             </div>
@@ -388,7 +388,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                 <select
                   value={formData.status}
                   onChange={(e) => setFormData({ ...formData, status: e.target.value as BatteryStatus })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 >
                   <option value="disponivel">🟢 Disponível</option>
                   <option value="em_uso">🔵 Em Uso</option>
@@ -404,7 +404,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
                   type="date"
                   value={formData.purchaseDate}
                   onChange={(e) => setFormData({ ...formData, purchaseDate: e.target.value })}
-                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
                 />
               </div>
             </div>
@@ -418,7 +418,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
               placeholder="Ex: Células equilibradas. Evitar carga ultra rápida sob sol forte."
               value={formData.notes}
               onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-              className="w-full rounded-xl border border-slate-300 p-2.5 text-xs focus:outline-hidden focus:ring-2 focus:ring-[#2F6B3F]"
+              className="w-full rounded-xl border border-slate-300 p-2.5 text-xs focus:outline-hidden focus:ring-2 focus:ring-[#05521F]"
             />
           </div>
 
@@ -434,7 +434,7 @@ export const NewBatteryModal: React.FC<NewBatteryModalProps> = ({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white text-xs font-bold transition-all shadow-md cursor-pointer border border-[#5F8F4E]/30 disabled:opacity-50"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white text-xs font-bold transition-all shadow-md cursor-pointer border border-[#05521F]/30 disabled:opacity-50"
             >
               <CheckCircle2 className="h-4 w-4" />
               {isSubmitting ? 'Salvando...' : batteryToEdit ? 'Salvar Alterações' : 'Concluir Cadastro'}

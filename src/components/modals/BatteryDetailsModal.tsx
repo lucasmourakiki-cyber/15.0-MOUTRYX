@@ -91,7 +91,7 @@ export const BatteryDetailsModal: React.FC<BatteryDetailsModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xs overflow-y-auto">
       <div className="relative w-full max-w-2xl rounded-3xl bg-white shadow-2xl border border-slate-200 overflow-hidden my-6">
         {/* Header */}
-        <div className="relative bg-linear-to-r from-slate-900 via-[#123C2A] to-slate-900 p-6 text-white">
+        <div className="relative bg-linear-to-r from-slate-900 via-[#111827] to-slate-900 p-6 text-white">
           <button
             onClick={onClose}
             className="absolute top-4 right-4 p-2 rounded-xl bg-black/30 hover:bg-black/50 text-white transition-colors cursor-pointer"
@@ -102,18 +102,18 @@ export const BatteryDetailsModal: React.FC<BatteryDetailsModalProps> = ({
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-center gap-4">
               <div className="h-16 w-16 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center shrink-0">
-                <BatteryCharging className="h-8 w-8 text-[#D8C7A3]" />
+                <BatteryCharging className="h-8 w-8 text-[#667085]" />
               </div>
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
-                  <span className="text-[11px] font-black uppercase text-[#D8C7A3] bg-white/10 px-2 py-0.5 rounded-md">
+                  <span className="text-[11px] font-black uppercase text-[#667085] bg-white/10 px-2 py-0.5 rounded-md">
                     {battery.model}
                   </span>
                   {getStatusBadge()}
                 </div>
                 <h2 className="text-xl font-black text-white">{battery.identifier}</h2>
                 <p className="text-xs text-slate-300">
-                  {battery.manufacturer} • SN: <span className="font-mono text-[#D8C7A3]">{battery.serialNumber}</span>
+                  {battery.manufacturer} • SN: <span className="font-mono text-[#667085]">{battery.serialNumber}</span>
                 </p>
               </div>
             </div>
@@ -207,8 +207,8 @@ export const BatteryDetailsModal: React.FC<BatteryDetailsModalProps> = ({
 
           {/* Drone Vinculado */}
           <div className="space-y-2">
-            <h4 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-2">
-              <Plane className="h-4 w-4 text-[#2F6B3F]" /> Drone Vinculado
+            <h4 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-2">
+              <Plane className="h-4 w-4 text-[#05521F]" /> Drone Vinculado
             </h4>
 
             {linkedDrone ? (
@@ -217,7 +217,7 @@ export const BatteryDetailsModal: React.FC<BatteryDetailsModalProps> = ({
                   onClose();
                   onSelectDrone(linkedDrone);
                 }}
-                className="p-4 rounded-2xl border border-slate-200 bg-white hover:border-[#2F6B3F] hover:shadow-xs transition-all cursor-pointer flex items-center justify-between group"
+                className="p-4 rounded-2xl border border-slate-200 bg-white hover:border-[#05521F] hover:shadow-xs transition-all cursor-pointer flex items-center justify-between group"
               >
                 <div className="flex items-center gap-3">
                   <div className="h-12 w-12 rounded-xl bg-slate-100 border border-slate-200 overflow-hidden shrink-0 flex items-center justify-center">
@@ -233,7 +233,7 @@ export const BatteryDetailsModal: React.FC<BatteryDetailsModalProps> = ({
                     )}
                   </div>
                   <div>
-                    <h5 className="font-black text-xs text-slate-900 group-hover:text-[#2F6B3F] transition-colors">
+                    <h5 className="font-black text-xs text-slate-900 group-hover:text-[#05521F] transition-colors">
                       {linkedDrone.name || linkedDrone.model}
                     </h5>
                     <span className="text-[11px] text-slate-500 font-mono">
@@ -242,7 +242,7 @@ export const BatteryDetailsModal: React.FC<BatteryDetailsModalProps> = ({
                   </div>
                 </div>
 
-                <span className="text-xs font-bold text-[#2F6B3F] flex items-center gap-1 group-hover:underline">
+                <span className="text-xs font-bold text-[#05521F] flex items-center gap-1 group-hover:underline">
                   Ver Drone <ArrowRight className="h-3.5 w-3.5" />
                 </span>
               </div>
@@ -256,8 +256,8 @@ export const BatteryDetailsModal: React.FC<BatteryDetailsModalProps> = ({
 
           {/* Especificações Técnicas */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold text-[#123C2A] uppercase tracking-wider flex items-center gap-2 border-b border-slate-100 pb-2">
-              <Layers className="h-4 w-4 text-[#2F6B3F]" /> Especificações Técnicas
+            <h4 className="text-xs font-bold text-[#111827] uppercase tracking-wider flex items-center gap-2 border-b border-slate-100 pb-2">
+              <Layers className="h-4 w-4 text-[#05521F]" /> Especificações Técnicas
             </h4>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">

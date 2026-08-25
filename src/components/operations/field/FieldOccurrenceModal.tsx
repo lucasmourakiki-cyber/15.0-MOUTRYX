@@ -188,7 +188,7 @@ export const FieldOccurrenceModal: React.FC<FieldOccurrenceModalProps> = ({
                   }}
                   className={`flex items-center gap-2.5 p-3 rounded-2xl border-2 text-left transition-all cursor-pointer ${
                     isSelected
-                      ? 'border-[#2F6B3F] bg-[#123C2A]/5 text-[#123C2A] font-bold shadow-xs'
+                      ? 'border-[#05521F] bg-[#111827]/5 text-[#111827] font-bold shadow-xs'
                       : 'border-slate-200 hover:border-slate-300 bg-white text-slate-700'
                   }`}
                 >
@@ -213,7 +213,7 @@ export const FieldOccurrenceModal: React.FC<FieldOccurrenceModalProps> = ({
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             placeholder="Ex: Poste dentro da área de aplicação..."
-            className="w-full rounded-2xl border border-slate-200 p-3 text-xs text-slate-800 placeholder-slate-400 focus:border-[#2F6B3F] focus:outline-hidden"
+            className="w-full rounded-2xl border border-slate-200 p-3 text-xs text-slate-800 placeholder-slate-400 focus:border-[#05521F] focus:outline-hidden"
           />
         </div>
 
@@ -257,8 +257,8 @@ export const FieldOccurrenceModal: React.FC<FieldOccurrenceModalProps> = ({
             </div>
           ) : (
             <div className="space-y-2">
-              <label className="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 hover:border-[#5F8F4E] rounded-2xl p-4 cursor-pointer bg-slate-50 hover:bg-slate-100 transition-colors">
-                <Camera className="h-6 w-6 text-[#2F6B3F] mb-1" />
+              <label className="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 hover:border-[#05521F] rounded-2xl p-4 cursor-pointer bg-slate-50 hover:bg-slate-100 transition-colors">
+                <Camera className="h-6 w-6 text-[#05521F] mb-1" />
                 <span className="text-xs font-bold text-slate-700">Tirar Foto ou Escolher Imagem</span>
                 <span className="text-[11px] text-slate-500">Salva localmente sem depender de internet</span>
                 <input

@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useApp } from '../../context/AppContext';
 import { useAuth } from '../../context/AuthContext';
+import { MoutryxXSymbol } from '../common/MoutryxXSymbol';
 import {
   Sparkles,
   Bot,
@@ -55,8 +56,8 @@ function parseLineTokens(line: string): React.ReactNode {
           rel="noopener noreferrer"
           className={`inline-flex items-center gap-1.5 my-1 px-3 py-1.5 rounded-lg font-bold text-xs transition-all no-underline ${
             isMaps
-              ? 'bg-[#2F6B3F]/40 text-[#D8C7A3] border border-[#5F8F4E]/40 hover:bg-[#2F6B3F]/60 hover:text-white shadow-xs'
-              : 'bg-[#2F6B3F]/40 text-[#D8C7A3] border border-[#5F8F4E]/40 hover:bg-[#2F6B3F]/60 hover:text-white'
+              ? 'bg-[#05521F]/40 text-[#667085] border border-[#05521F]/40 hover:bg-[#05521F]/60 hover:text-white shadow-xs'
+              : 'bg-[#05521F]/40 text-[#667085] border border-[#05521F]/40 hover:bg-[#05521F]/60 hover:text-white'
           }`}
         >
           {isMaps && <MapPin className="h-3.5 w-3.5 text-emerald-400 shrink-0" />}
@@ -257,28 +258,28 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/80 backdrop-blur-xs">
-      <div className="relative w-full max-w-4xl h-[90vh] max-h-[820px] rounded-2xl border border-[#2F6B3F]/50 bg-[#123C2A] shadow-2xl flex flex-col overflow-hidden text-slate-200">
+      <div className="relative w-full max-w-4xl h-[90vh] max-h-[820px] rounded-2xl border border-[#05521F]/50 bg-[#111827] shadow-2xl flex flex-col overflow-hidden text-slate-200">
         {/* Header */}
-        <div className="flex items-center justify-between border-b border-[#2F6B3F]/30 px-6 py-4 bg-[#123C2A]">
+        <div className="flex items-center justify-between border-b border-[#05521F]/30 px-6 py-4 bg-[#111827]">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2F6B3F] text-white font-black text-sm shadow-md border border-[#5F8F4E]/40">
-              MTX
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white p-1 shadow-md border border-[#05521F]/40 overflow-hidden">
+              <MoutryxXSymbol size="xl" className="h-full w-full object-contain" />
             </div>
             <div>
               <div className="flex items-center gap-2">
                 <h3 className="font-extrabold text-base text-white tracking-wide">MOUTRYX INTELLIGENCE</h3>
-                <span className="rounded-full bg-[#2F6B3F] px-2.5 py-0.5 text-[10px] font-bold text-[#D8C7A3] border border-[#5F8F4E]/30 flex items-center gap-1">
-                  <Zap className="h-3 w-3 text-[#D8C7A3]" /> IA Ativa
+                <span className="rounded-full bg-[#05521F] px-2.5 py-0.5 text-[10px] font-bold text-[#667085] border border-[#05521F]/30 flex items-center gap-1">
+                  <Zap className="h-3 w-3 text-[#667085]" /> IA Ativa
                 </span>
               </div>
-              <p className="text-xs text-[#D8C7A3]/80 font-medium">Inteligência Operacional, Financeira & Agronômica</p>
+              <p className="text-xs text-[#667085]/80 font-medium">Inteligência Operacional, Financeira & Agronômica</p>
             </div>
           </div>
 
           <div className="flex items-center gap-2">
             <button
               onClick={onClose}
-              className="rounded-xl p-2 text-slate-300 hover:bg-[#2F6B3F]/30 hover:text-white transition-colors cursor-pointer"
+              className="rounded-xl p-2 text-slate-300 hover:bg-[#05521F]/30 hover:text-white transition-colors cursor-pointer"
             >
               <X className="h-5 w-5" />
             </button>
@@ -286,12 +287,12 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
         </div>
 
         {/* Tab Navigation */}
-        <div className="flex items-center border-b border-[#2F6B3F]/30 bg-[#0B251A]/80 px-6 pt-2">
+        <div className="flex items-center border-b border-[#05521F]/30 bg-[#111827]/80 px-6 pt-2">
           <button
             onClick={() => setActiveSubTab('intelligence')}
             className={`flex items-center gap-2 border-b-2 px-4 py-2.5 text-xs font-bold transition-all cursor-pointer ${
               activeSubTab === 'intelligence'
-                ? 'border-[#D8C7A3] text-[#D8C7A3]'
+                ? 'border-[#667085] text-[#667085]'
                 : 'border-transparent text-slate-400 hover:text-slate-200'
             }`}
           >
@@ -303,7 +304,7 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
             onClick={() => setActiveSubTab('copilot')}
             className={`flex items-center gap-2 border-b-2 px-4 py-2.5 text-xs font-bold transition-all cursor-pointer ${
               activeSubTab === 'copilot'
-                ? 'border-[#D8C7A3] text-[#D8C7A3]'
+                ? 'border-[#667085] text-[#667085]'
                 : 'border-transparent text-slate-400 hover:text-slate-200'
             }`}
           >
@@ -315,7 +316,7 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
             onClick={() => setActiveSubTab('recommendations')}
             className={`flex items-center gap-2 border-b-2 px-4 py-2.5 text-xs font-bold transition-all cursor-pointer ${
               activeSubTab === 'recommendations'
-                ? 'border-[#D8C7A3] text-[#D8C7A3]'
+                ? 'border-[#667085] text-[#667085]'
                 : 'border-transparent text-slate-400 hover:text-slate-200'
             }`}
           >
@@ -325,14 +326,14 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
         </div>
 
         {/* Content Area */}
-        <div className="flex-1 overflow-y-auto p-6 bg-[#0B251A]/40">
+        <div className="flex-1 overflow-y-auto p-6 bg-[#111827]/40">
           {/* TAB 1: EXECUTIVE INTELLIGENCE */}
           {activeSubTab === 'intelligence' && (
             <div className="space-y-6">
               {/* Executive Briefing Banner */}
-              <div className="rounded-2xl border border-[#5F8F4E]/40 bg-gradient-to-r from-[#123C2A] via-[#0B251A] to-[#123C2A] p-5 shadow-lg relative overflow-hidden">
+              <div className="rounded-2xl border border-[#05521F]/40 bg-gradient-to-r from-[#111827] via-[#111827] to-[#111827] p-5 shadow-lg relative overflow-hidden">
                 <div className="flex items-start gap-4">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#2F6B3F] text-[#D8C7A3] font-black text-xl shrink-0 shadow-md border border-[#5F8F4E]/40">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#05521F] text-[#667085] font-black text-xl shrink-0 shadow-md border border-[#05521F]/40">
                     {droneIAScore.overallScore}
                   </div>
                   <div className="space-y-2 flex-1">
@@ -340,12 +341,12 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
                       <h4 className="font-extrabold text-base text-white">
                         Diagnóstico Geral: {currentCompany.tradeName || currentCompany.name}
                       </h4>
-                      <span className="text-xs font-bold text-[#D8C7A3] bg-[#2F6B3F]/60 border border-[#5F8F4E]/40 px-2.5 py-1 rounded-full">
+                      <span className="text-xs font-bold text-[#667085] bg-[#05521F]/60 border border-[#05521F]/40 px-2.5 py-1 rounded-full">
                         MOUTRYX Score: {droneIAScore.overallScore}/100 (Excelente)
                       </span>
                     </div>
                     <p className="text-xs leading-relaxed text-slate-300">
-                      Sua empresa realizou <strong className="text-white">{metrics.totalHectaresApplied.toFixed(1)} ha</strong> nos últimos 30 dias com margem média de <strong className="text-[#D8C7A3]">{metrics.averageMarginPercent}%</strong>. O faturamento cresceu <strong className="text-emerald-400">12,4%</strong> impulsionado pela safra de milho e dessecação de soja. Existem <strong className="text-amber-400">R$ {metrics.totalReceivablePending.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</strong> a receber.
+                      Sua empresa realizou <strong className="text-white">{metrics.totalHectaresApplied.toFixed(1)} ha</strong> nos últimos 30 dias com margem média de <strong className="text-[#667085]">{metrics.averageMarginPercent}%</strong>. O faturamento cresceu <strong className="text-emerald-400">12,4%</strong> impulsionado pela safra de milho e dessecação de soja. Existem <strong className="text-amber-400">R$ {metrics.totalReceivablePending.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</strong> a receber.
                     </p>
                   </div>
                 </div>
@@ -353,7 +354,7 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
 
               {/* 4 Pillars of Intelligence */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-                <div className="rounded-xl border border-[#2F6B3F]/30 bg-[#123C2A] p-4">
+                <div className="rounded-xl border border-[#05521F]/30 bg-[#111827] p-4">
                   <div className="flex items-center justify-between text-xs text-slate-400">
                     <span>Produtividade</span>
                     <TrendingUp className="h-4 w-4 text-emerald-400" />
@@ -362,28 +363,28 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
                   <p className="mt-1 text-[11px] text-slate-400">Média de 78 ha/dia por drone ativo</p>
                 </div>
 
-                <div className="rounded-xl border border-[#2F6B3F]/30 bg-[#123C2A] p-4">
+                <div className="rounded-xl border border-[#05521F]/30 bg-[#111827] p-4">
                   <div className="flex items-center justify-between text-xs text-slate-400">
                     <span>Margem / Hectare</span>
-                    <DollarSign className="h-4 w-4 text-[#D8C7A3]" />
+                    <DollarSign className="h-4 w-4 text-[#667085]" />
                   </div>
                   <p className="mt-2 font-black text-xl text-white">R$ {metrics.averageMarginPerHa.toFixed(2)}/ha</p>
                   <p className="mt-1 text-[11px] text-slate-400">Custo médio: R$ {metrics.averageCostPerHa.toFixed(2)}/ha</p>
                 </div>
 
-                <div className="rounded-xl border border-[#2F6B3F]/30 bg-[#123C2A] p-4">
+                <div className="rounded-xl border border-[#05521F]/30 bg-[#111827] p-4">
                   <div className="flex items-center justify-between text-xs text-slate-400">
                     <span>Utilização da Frota</span>
-                    <Plane className="h-4 w-4 text-[#5F8F4E]" />
+                    <Plane className="h-4 w-4 text-[#05521F]" />
                   </div>
                   <p className="mt-2 font-black text-xl text-white">{metrics.fleetUtilizationPercent}%</p>
                   <p className="mt-1 text-[11px] text-slate-400">{drones.filter((d) => d.status === 'em_operacao').length} em operação • 1 em manutenção</p>
                 </div>
 
-                <div className="rounded-xl border border-[#2F6B3F]/30 bg-[#123C2A] p-4">
+                <div className="rounded-xl border border-[#05521F]/30 bg-[#111827] p-4">
                   <div className="flex items-center justify-between text-xs text-slate-400">
                     <span>Controle Financeiro</span>
-                    <AlertTriangle className="h-4 w-4 text-[#C6922E]" />
+                    <AlertTriangle className="h-4 w-4 text-[#F59E0B]" />
                   </div>
                   <p className="mt-2 font-black text-xl text-white">{droneIAScore.financialControlScore}/100</p>
                   <p className="mt-1 text-[11px] text-amber-400/90 font-medium">R$ {metrics.totalReceivableOverdue.toLocaleString('pt-BR', { minimumFractionDigits: 2 })} vencidos</p>
@@ -436,16 +437,16 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
                     className={`flex items-start gap-3 ${msg.sender === 'user' ? 'justify-end' : 'justify-start'}`}
                   >
                     {msg.sender === 'ai' && (
-                      <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#2F6B3F] text-white font-black text-xs shrink-0 shadow-md border border-[#5F8F4E]/40">
-                        MTX
+                      <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white p-1 shrink-0 shadow-md border border-[#05521F]/40 overflow-hidden">
+                        <MoutryxXSymbol size="md" className="h-full w-full object-contain" />
                       </div>
                     )}
 
                     <div
                       className={`max-w-[85%] rounded-2xl p-4 text-xs leading-relaxed ${
                         msg.sender === 'user'
-                          ? 'bg-[#2F6B3F] text-white rounded-tr-xs whitespace-pre-wrap'
-                          : 'bg-[#123C2A] text-slate-200 border border-[#2F6B3F]/40 rounded-tl-xs shadow-md'
+                          ? 'bg-[#05521F] text-white rounded-tr-xs whitespace-pre-wrap'
+                          : 'bg-[#111827] text-slate-200 border border-[#05521F]/40 rounded-tl-xs shadow-md'
                       }`}
                     >
                       {msg.sender === 'ai' ? (
@@ -466,12 +467,12 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
 
                 {isLoading && (
                   <div className="flex items-start gap-3">
-                    <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#2F6B3F] text-white font-bold text-xs shrink-0 animate-pulse border border-[#5F8F4E]/40">
-                      MTX
+                    <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white p-1 shrink-0 animate-pulse border border-[#05521F]/40 overflow-hidden">
+                      <MoutryxXSymbol size="md" className="h-full w-full object-contain" />
                     </div>
-                    <div className="rounded-2xl rounded-tl-xs border border-[#2F6B3F]/40 bg-[#123C2A] p-4 text-xs text-slate-300">
+                    <div className="rounded-2xl rounded-tl-xs border border-[#05521F]/40 bg-[#111827] p-4 text-xs text-slate-300">
                       <div className="flex items-center gap-2">
-                        <RefreshCw className="h-4 w-4 animate-spin text-[#D8C7A3]" />
+                        <RefreshCw className="h-4 w-4 animate-spin text-[#667085]" />
                         <span>Processando dados operacionais com a inteligência MOUTRYX...</span>
                       </div>
                     </div>
@@ -482,7 +483,7 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
 
               {/* Quick Prompt Chips */}
               <div className="pt-2">
-                <p className="text-[11px] font-bold text-[#D8C7A3] mb-2 uppercase tracking-wider">
+                <p className="text-[11px] font-bold text-[#667085] mb-2 uppercase tracking-wider">
                   Perguntas Sugeridas
                 </p>
                 <div className="flex flex-wrap gap-1.5">
@@ -491,7 +492,7 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
                       key={idx}
                       onClick={() => handleSendMessage(q)}
                       disabled={isLoading}
-                      className="rounded-full border border-[#2F6B3F]/40 bg-[#2F6B3F]/20 px-3 py-1 text-[11px] text-slate-200 hover:border-[#5F8F4E]/60 hover:bg-[#2F6B3F]/40 hover:text-white transition-all disabled:opacity-50 cursor-pointer"
+                      className="rounded-full border border-[#05521F]/40 bg-[#05521F]/20 px-3 py-1 text-[11px] text-slate-200 hover:border-[#05521F]/60 hover:bg-[#05521F]/40 hover:text-white transition-all disabled:opacity-50 cursor-pointer"
                     >
                       {q}
                     </button>
@@ -500,7 +501,7 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
               </div>
 
               {/* Chat Input */}
-              <div className="flex items-center gap-2 border-t border-[#2F6B3F]/30 pt-3">
+              <div className="flex items-center gap-2 border-t border-[#05521F]/30 pt-3">
                 <input
                   type="text"
                   placeholder="Pergunte sobre rentabilidade, drones, clientes, custos por hectare..."
@@ -510,12 +511,12 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
                     if (e.key === 'Enter') handleSendMessage();
                   }}
                   disabled={isLoading}
-                  className="flex-1 rounded-xl border border-[#2F6B3F]/40 bg-[#0B251A] px-4 py-2.5 text-xs text-white placeholder-slate-400 focus:border-[#5F8F4E] focus:outline-hidden"
+                  className="flex-1 rounded-xl border border-[#05521F]/40 bg-[#111827] px-4 py-2.5 text-xs text-white placeholder-slate-400 focus:border-[#05521F] focus:outline-hidden"
                 />
                 <button
                   onClick={() => handleSendMessage()}
                   disabled={isLoading || !inputMessage.trim()}
-                  className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white font-bold shadow-md transition-all disabled:opacity-50 cursor-pointer border border-[#5F8F4E]/40"
+                  className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white font-bold shadow-md transition-all disabled:opacity-50 cursor-pointer border border-[#05521F]/40"
                 >
                   <Send className="h-4 w-4" />
                 </button>
@@ -526,10 +527,10 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
           {/* TAB 3: RECOMMENDATIONS ENGINE */}
           {activeSubTab === 'recommendations' && (
             <div className="space-y-4">
-              <div className="rounded-xl bg-[#2F6B3F]/20 border border-[#2F6B3F]/40 p-3.5 text-xs text-slate-300">
+              <div className="rounded-xl bg-[#05521F]/20 border border-[#05521F]/40 p-3.5 text-xs text-slate-300">
                 <p className="font-bold text-white mb-1">Princípio do Motor de Recomendações MOUTRYX:</p>
                 <p className="text-slate-300">
-                  Toda recomendação é baseada na fórmula: <strong className="text-[#D8C7A3]">DADO</strong> → <strong className="text-[#D8C7A3]">ANÁLISE</strong> → <strong className="text-[#D8C7A3]">MOTIVO</strong> → <strong className="text-[#D8C7A3]">AÇÃO SUGERIDA</strong>.
+                  Toda recomendação é baseada na fórmula: <strong className="text-[#667085]">DADO</strong> → <strong className="text-[#667085]">ANÁLISE</strong> → <strong className="text-[#667085]">MOTIVO</strong> → <strong className="text-[#667085]">AÇÃO SUGERIDA</strong>.
                 </p>
               </div>
 
@@ -537,7 +538,7 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
                 {aiRecommendations.map((rec) => (
                   <div
                     key={rec.id}
-                    className="rounded-xl border border-[#2F6B3F]/40 bg-[#123C2A] p-4.5 space-y-3 hover:border-[#5F8F4E]/60 transition-colors shadow-md"
+                    className="rounded-xl border border-[#05521F]/40 bg-[#111827] p-4.5 space-y-3 hover:border-[#05521F]/60 transition-colors shadow-md"
                   >
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
@@ -552,19 +553,19 @@ Como posso te ajudar agora? Escolha uma das perguntas rápidas abaixo ou digite 
                         </span>
                         <h4 className="font-bold text-sm text-white">{rec.title}</h4>
                       </div>
-                      <span className="text-xs font-bold text-[#D8C7A3] bg-[#2F6B3F]/40 border border-[#5F8F4E]/40 px-2.5 py-1 rounded-md">
+                      <span className="text-xs font-bold text-[#667085] bg-[#05521F]/40 border border-[#05521F]/40 px-2.5 py-1 rounded-md">
                         {rec.potentialGain}
                       </span>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
-                      <div className="space-y-1 bg-[#0B251A]/60 p-2.5 rounded-lg border border-[#2F6B3F]/30">
-                        <p className="font-bold text-[#D8C7A3] text-[10px] uppercase">📊 Dado Real</p>
+                      <div className="space-y-1 bg-[#111827]/60 p-2.5 rounded-lg border border-[#05521F]/30">
+                        <p className="font-bold text-[#667085] text-[10px] uppercase">📊 Dado Real</p>
                         <p className="text-slate-200">{rec.dataPoint}</p>
                       </div>
 
-                      <div className="space-y-1 bg-[#0B251A]/60 p-2.5 rounded-lg border border-[#2F6B3F]/30">
-                        <p className="font-bold text-[#D8C7A3] text-[10px] uppercase">🔍 Diagnóstico / Motivo</p>
+                      <div className="space-y-1 bg-[#111827]/60 p-2.5 rounded-lg border border-[#05521F]/30">
+                        <p className="font-bold text-[#667085] text-[10px] uppercase">🔍 Diagnóstico / Motivo</p>
                         <p className="text-slate-200">{rec.reason}</p>
                       </div>
                     </div>

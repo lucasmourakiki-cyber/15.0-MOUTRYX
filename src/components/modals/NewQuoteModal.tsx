@@ -264,7 +264,7 @@ export const NewQuoteModal: React.FC<NewQuoteModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xs">
       <div className="relative w-full max-w-2xl max-h-[90vh] rounded-2xl bg-white p-6 shadow-2xl overflow-y-auto space-y-4 text-slate-800">
         <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-          <div className="flex items-center gap-2 text-[#2F6B3F] font-black text-base">
+          <div className="flex items-center gap-2 text-[#05521F] font-black text-base">
             <FileCheck2 className="h-5 w-5" /> Criar Novo Orçamento Comercial
           </div>
           <button onClick={onClose} className="text-slate-400 hover:text-slate-600 cursor-pointer">
@@ -587,7 +587,7 @@ export const NewQuoteModal: React.FC<NewQuoteModalProps> = ({
             </button>
             <button
               type="submit"
-              className="rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-5 py-2.5 text-xs font-bold shadow-md flex items-center gap-1.5 cursor-pointer border border-[#5F8F4E]/30"
+              className="rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-5 py-2.5 text-xs font-bold shadow-md flex items-center gap-1.5 cursor-pointer border border-[#05521F]/30"
             >
               <FileCheck2 className="h-4 w-4" /> Salvar Orçamento
             </button>

@@ -109,8 +109,8 @@ export const ReportsView: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <BarChart3 className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">Relatórios & Análise de Safras</h1>
+            <BarChart3 className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">Relatórios & Análise de Safras</h1>
           </div>
           <p className="text-xs text-slate-500 mt-1">
             Exportação de dados operacionais, comparativo de safras e fechamentos gerenciais
@@ -136,7 +136,7 @@ export const ReportsView: React.FC = () => {
             className="flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 px-3.5 py-2 text-xs font-bold text-slate-800 cursor-pointer shadow-xs"
             title="Imprimir relatório em formato A4"
           >
-            <Printer className="h-4 w-4 text-[#2F6B3F]" /> Imprimir
+            <Printer className="h-4 w-4 text-[#05521F]" /> Imprimir
           </button>
           <button
             disabled={isGeneratingPdf}
@@ -145,7 +145,7 @@ export const ReportsView: React.FC = () => {
               await downloadElementAsPdf('printable-report', { filename: `Relatorio-${reportType.toUpperCase()}` });
               setIsGeneratingPdf(false);
             }}
-            className="flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] disabled:bg-slate-400 text-white px-4 py-2 text-xs font-black shadow-xs transition-colors cursor-pointer border border-[#5F8F4E]/30"
+            className="flex items-center gap-1.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] disabled:bg-slate-400 text-white px-4 py-2 text-xs font-black shadow-xs transition-colors cursor-pointer border border-[#05521F]/30"
             title="Baixar arquivo PDF no seu computador"
           >
             {isGeneratingPdf ? (
@@ -167,12 +167,12 @@ export const ReportsView: React.FC = () => {
           onClick={() => setReportType('operacional')}
           className={`p-4 rounded-2xl border text-left transition-all cursor-pointer ${
             reportType === 'operacional'
-              ? 'border-[#2F6B3F] bg-emerald-50/50 shadow-xs'
+              ? 'border-[#05521F] bg-emerald-50/50 shadow-xs'
               : 'border-slate-200 bg-white hover:bg-slate-50'
           }`}
         >
-          <Layers className="h-5 w-5 text-[#2F6B3F] mb-2" />
-          <h4 className="font-extrabold text-sm text-[#17211C]">Operacional</h4>
+          <Layers className="h-5 w-5 text-[#05521F] mb-2" />
+          <h4 className="font-extrabold text-sm text-[#111827]">Operacional</h4>
           <p className="text-xs text-slate-500 mt-0.5">Hectares, culturas e talhões</p>
         </button>
 
@@ -180,12 +180,12 @@ export const ReportsView: React.FC = () => {
           onClick={() => setReportType('financeiro')}
           className={`p-4 rounded-2xl border text-left transition-all cursor-pointer ${
             reportType === 'financeiro'
-              ? 'border-[#2F6B3F] bg-emerald-50/50 shadow-xs'
+              ? 'border-[#05521F] bg-emerald-50/50 shadow-xs'
               : 'border-slate-200 bg-white hover:bg-slate-50'
           }`}
         >
           <DollarSign className="h-5 w-5 text-emerald-600 mb-2" />
-          <h4 className="font-extrabold text-sm text-[#17211C]">Financeiro</h4>
+          <h4 className="font-extrabold text-sm text-[#111827]">Financeiro</h4>
           <p className="text-xs text-slate-500 mt-0.5">Faturamento, custos e margem</p>
         </button>
 
@@ -193,12 +193,12 @@ export const ReportsView: React.FC = () => {
           onClick={() => setReportType('safra')}
           className={`p-4 rounded-2xl border text-left transition-all cursor-pointer ${
             reportType === 'safra'
-              ? 'border-[#2F6B3F] bg-emerald-50/50 shadow-xs'
+              ? 'border-[#05521F] bg-emerald-50/50 shadow-xs'
               : 'border-slate-200 bg-white hover:bg-slate-50'
           }`}
         >
           <Calendar className="h-5 w-5 text-purple-600 mb-2" />
-          <h4 className="font-extrabold text-sm text-[#17211C]">Safra {temporal.lastYear}/{temporal.currentYear}</h4>
+          <h4 className="font-extrabold text-sm text-[#111827]">Safra {temporal.lastYear}/{temporal.currentYear}</h4>
           <p className="text-xs text-slate-500 mt-0.5">Evolução por cultura</p>
         </button>
 
@@ -206,12 +206,12 @@ export const ReportsView: React.FC = () => {
           onClick={() => setReportType('pilotos')}
           className={`p-4 rounded-2xl border text-left transition-all cursor-pointer ${
             reportType === 'pilotos'
-              ? 'border-[#2F6B3F] bg-emerald-50/50 shadow-xs'
+              ? 'border-[#05521F] bg-emerald-50/50 shadow-xs'
               : 'border-slate-200 bg-white hover:bg-slate-50'
           }`}
         >
           <TrendingUp className="h-5 w-5 text-amber-600 mb-2" />
-          <h4 className="font-extrabold text-sm text-[#17211C]">Pilotos & Comissões</h4>
+          <h4 className="font-extrabold text-sm text-[#111827]">Pilotos & Comissões</h4>
           <p className="text-xs text-slate-500 mt-0.5">Produtividade por piloto</p>
         </button>
       </div>
@@ -220,7 +220,7 @@ export const ReportsView: React.FC = () => {
       <div id="printable-report" className="printable-document rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-4">
         <div className="flex justify-between items-center border-b border-slate-100 pb-3">
           <div>
-            <h3 className="font-black text-base text-[#17211C]">
+            <h3 className="font-black text-base text-[#111827]">
               Relatório Gerencial: {reportType.toUpperCase()}
             </h3>
             <p className="text-xs text-slate-500">
@@ -256,7 +256,7 @@ export const ReportsView: React.FC = () => {
               <tbody className="divide-y divide-slate-100">
                 {serviceOrders.map((os) => (
                   <tr key={os.id} className="hover:bg-slate-50">
-                    <td className="py-2.5 px-3 font-bold text-[#2F6B3F]">{os.osNumber}</td>
+                    <td className="py-2.5 px-3 font-bold text-[#05521F]">{os.osNumber}</td>
                     <td className="py-2.5 px-3 font-semibold text-slate-800">{os.clientName}</td>
                     <td className="py-2.5 px-3 text-slate-600">{os.propertyName}</td>
                     <td className="py-2.5 px-3 text-slate-600">{os.crop}</td>
@@ -295,7 +295,7 @@ export const ReportsView: React.FC = () => {
                   const marginPct = os.finalAmount > 0 ? (net / os.finalAmount) * 100 : 0;
                   return (
                     <tr key={os.id} className="hover:bg-slate-50">
-                      <td className="py-2.5 px-3 font-bold text-[#2F6B3F]">{os.osNumber}</td>
+                      <td className="py-2.5 px-3 font-bold text-[#05521F]">{os.osNumber}</td>
                       <td className="py-2.5 px-3 font-semibold text-slate-800">{os.clientName}</td>
                       <td className="py-2.5 px-3 text-slate-600">{os.crop}</td>
                       <td className="py-2.5 px-3 text-right font-black text-slate-900">
@@ -335,9 +335,9 @@ export const ReportsView: React.FC = () => {
                   const net = c.revenue - c.cost;
                   return (
                     <tr key={c.crop} className="hover:bg-slate-50">
-                      <td className="py-2.5 px-3 font-bold text-[#17211C]">{c.crop}</td>
+                      <td className="py-2.5 px-3 font-bold text-[#111827]">{c.crop}</td>
                       <td className="py-2.5 px-3 text-slate-600">{c.count} missões</td>
-                      <td className="py-2.5 px-3 font-extrabold text-[#2F6B3F]">{c.totalHa.toFixed(1)} ha</td>
+                      <td className="py-2.5 px-3 font-extrabold text-[#05521F]">{c.totalHa.toFixed(1)} ha</td>
                       <td className="py-2.5 px-3 text-right font-black text-slate-900">
                         R$ {c.revenue.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}
                       </td>
@@ -371,10 +371,10 @@ export const ReportsView: React.FC = () => {
               <tbody className="divide-y divide-slate-100">
                 {pilotStats.map((p) => (
                   <tr key={p.id} className="hover:bg-slate-50">
-                    <td className="py-2.5 px-3 font-bold text-[#17211C]">{p.name}</td>
+                    <td className="py-2.5 px-3 font-bold text-[#111827]">{p.name}</td>
                     <td className="py-2.5 px-3 text-slate-500 font-mono">{p.anacCode}</td>
                     <td className="py-2.5 px-3 font-semibold">{p.totalOS} OSs</td>
-                    <td className="py-2.5 px-3 font-bold text-[#2F6B3F]">{p.totalHa.toFixed(1)} ha</td>
+                    <td className="py-2.5 px-3 font-bold text-[#05521F]">{p.totalHa.toFixed(1)} ha</td>
                     <td className="py-2.5 px-3 text-slate-700">{p.totalHours.toFixed(1)}h</td>
                     <td className="py-2.5 px-3 text-right font-black text-slate-900">
                       R$ {p.totalCommission.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}

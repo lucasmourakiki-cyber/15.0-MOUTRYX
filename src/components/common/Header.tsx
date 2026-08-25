@@ -2,7 +2,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import { useApp } from '../../context/AppContext';
 import { useAuth } from '../../context/AuthContext';
 import { UserRole } from '../../types';
-import { MoutryxLogo } from './MoutryxLogo';
+import { formatCurrency } from '../../utils/formatters';
+import moutryxHeaderLogo from '../../assets/images/moutryx_uploaded_logo.png';
 import {
   Search,
   Bell,
@@ -146,55 +147,61 @@ export const Header: React.FC<HeaderProps> = ({
   };
 
   return (
-    <header className="sticky top-0 z-40 flex h-16 w-full items-center justify-between border-b border-[#2F6B3F]/30 bg-[#123C2A] px-4 lg:px-6 text-white shadow-md">
+    <header className="sticky top-0 z-40 flex h-16 w-full items-center justify-between border-b border-[#E2E8E5] bg-white px-4 lg:px-6 text-[#263238] shadow-2xs">
       {/* Left: Mobile Toggle & Brand */}
       <div className="flex items-center gap-3">
         <button
           onClick={onOpenMobileMenu}
-          className="lg:hidden rounded-lg p-2 text-slate-300 hover:bg-[#2F6B3F]/30 hover:text-white transition-colors cursor-pointer"
+          className="lg:hidden rounded-lg p-2 text-[#718096] hover:bg-[#F0F4F1] hover:text-[#263238] transition-colors cursor-pointer"
           title="Abrir Menu"
         >
           <Menu className="h-5 w-5" />
         </button>
 
-        <MoutryxLogo
-          variant="horizontal"
-          size="md"
+        <button
           onClick={() => setActiveTab('dashboard')}
-          className="cursor-pointer"
-        />
+          className="flex items-center cursor-pointer p-0 bg-transparent border-0 focus:outline-none"
+          title="MOUTRYX Agro Intelligence"
+        >
+          <img
+            src={moutryxHeaderLogo}
+            alt="MOUTRYX - Gestão Aeroagrícola"
+            className="w-[105px] sm:w-[120px] lg:w-[130px] h-auto object-contain block select-none"
+            referrerPolicy="no-referrer"
+          />
+        </button>
 
         {/* Company / Multi-tenant Indicator & Switcher */}
         <div ref={companyRef} className="relative ml-2 hidden md:block">
           <button
             onClick={toggleCompany}
-            className="flex items-center gap-2 rounded-xl bg-[#2F6B3F]/25 px-3 py-1.5 text-xs font-semibold text-slate-200 border border-[#5F8F4E]/30 hover:bg-[#2F6B3F]/40 transition-colors cursor-pointer"
+            className="flex items-center gap-2 rounded-xl bg-[#F0F4F1] px-3 py-1.5 text-xs font-semibold text-[#263238] border border-[#E2E8E5] hover:bg-[#E8F3EC] hover:border-[#B7D8C1] transition-colors cursor-pointer"
             title={authUser?.role === 'super_admin' ? 'Painel Master de Gestão Multi-Tenant' : 'Ambiente Exclusivo da Assinatura'}
           >
-            <Building2 className="h-3.5 w-3.5 text-[#D8C7A3]" />
+            <Building2 className="h-3.5 w-3.5 text-[#05521F]" />
             <span className="max-w-[150px] truncate">{currentCompany.tradeName || currentCompany.name}</span>
             {authUser?.role === 'super_admin' ? (
-              <span className="rounded bg-purple-900/80 px-1 py-0.2 text-[9px] font-bold text-purple-200 border border-purple-600">
+              <span className="rounded bg-purple-100 px-1 py-0.2 text-[9px] font-bold text-purple-700 border border-purple-200">
                 Master
               </span>
             ) : (
-              <span className="flex h-1.5 w-1.5 rounded-full bg-[#5F8F4E]" title="Tenant Conectado" />
+              <span className="flex h-1.5 w-1.5 rounded-full bg-[#16A34A]" title="Tenant Conectado" />
             )}
-            <ChevronDown className={`h-3 w-3 text-slate-400 transition-transform ${isCompanyDropdownOpen ? 'rotate-180' : ''}`} />
+            <ChevronDown className={`h-3 w-3 text-[#718096] transition-transform ${isCompanyDropdownOpen ? 'rotate-180' : ''}`} />
           </button>
 
           {isCompanyDropdownOpen && (
-            <div className="absolute left-0 mt-2 w-72 max-w-[calc(100vw-2rem)] rounded-xl border border-[#2F6B3F]/40 bg-[#123C2A] p-2.5 shadow-2xl z-50 animate-fadeIn">
-              <div className="flex items-center justify-between px-2 py-1 border-b border-[#2F6B3F]/30 pb-2">
-                <span className="text-[11px] font-bold text-[#D8C7A3] uppercase tracking-wider">
+            <div className="absolute left-0 mt-2 w-72 max-w-[calc(100vw-2rem)] rounded-xl border border-[#E2E8E5] bg-white p-2.5 shadow-xl z-50 animate-fadeIn">
+              <div className="flex items-center justify-between px-2 py-1 border-b border-[#E2E8E5] pb-2">
+                <span className="text-[11px] font-bold text-[#718096] uppercase tracking-wider">
                   Alternar Empresa (Tenant)
                 </span>
                 {authUser?.role === 'super_admin' ? (
-                  <span className="text-[9px] font-bold text-purple-300 bg-purple-950/80 px-1.5 py-0.5 rounded border border-purple-800">
+                  <span className="text-[9px] font-bold text-purple-700 bg-purple-50 px-1.5 py-0.5 rounded border border-purple-200">
                     MOUTRYX Admin
                   </span>
                 ) : (
-                  <span className="text-[9px] font-bold text-emerald-300 bg-emerald-950/80 px-1.5 py-0.5 rounded border border-emerald-800">
+                  <span className="text-[9px] font-bold text-[#05521F] bg-[#E8F3EC] px-1.5 py-0.5 rounded border border-[#B7D8C1]">
                     SaaS Ativo
                   </span>
                 )}
@@ -212,38 +219,38 @@ export const Header: React.FC<HeaderProps> = ({
                       }}
                       className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-xs transition-colors cursor-pointer ${
                         c.id === currentCompany.id
-                          ? 'bg-[#2F6B3F] text-white font-bold'
-                          : 'text-slate-200 hover:bg-[#2F6B3F]/30 hover:text-white'
+                          ? 'bg-[#E8F3EC] text-[#05521F] font-bold'
+                          : 'text-[#52636B] hover:bg-[#F0F4F1] hover:text-[#263238]'
                       }`}
                     >
                       <div className="truncate">
                         <p className="truncate font-semibold">{c.name}</p>
-                        <p className="text-[10px] text-slate-400">{c.city}/{c.state} • CNPJ: {c.cnpj ? c.cnpj.substring(0, 10) + '...' : 'N/A'}</p>
+                        <p className="text-[10px] text-[#718096]">{c.city}/{c.state} • CNPJ: {c.cnpj ? c.cnpj.substring(0, 10) + '...' : 'N/A'}</p>
                       </div>
-                      {c.id === currentCompany.id && <CheckCircle2 className="h-4 w-4 text-[#D8C7A3] shrink-0" />}
+                      {c.id === currentCompany.id && <CheckCircle2 className="h-4 w-4 text-[#05521F] shrink-0" />}
                     </button>
                   ))}
                 </div>
               ) : (
                 <div className="mt-2 space-y-2">
-                  <div className="rounded-lg bg-[#2F6B3F] p-2.5 text-white font-medium shadow-xs border border-[#5F8F4E]/40">
+                  <div className="rounded-lg bg-[#E8F3EC] p-2.5 text-[#263238] font-medium shadow-xs border border-[#B7D8C1]">
                     <div className="flex items-center justify-between">
-                      <p className="font-bold text-xs truncate">{currentCompany.name}</p>
-                      <CheckCircle2 className="h-4 w-4 text-[#D8C7A3] shrink-0 ml-1" />
+                      <p className="font-bold text-xs truncate text-[#05521F]">{currentCompany.name}</p>
+                      <CheckCircle2 className="h-4 w-4 text-[#16A34A] shrink-0 ml-1" />
                     </div>
-                    <p className="text-[10px] text-slate-200 mt-0.5">
+                    <p className="text-[10px] text-[#718096] mt-0.5">
                       {currentCompany.city}/{currentCompany.state} {currentCompany.cnpj ? `• CNPJ: ${currentCompany.cnpj}` : ''}
                     </p>
-                    <span className="inline-block mt-1.5 text-[9px] font-bold text-[#D8C7A3] bg-[#123C2A] px-2 py-0.5 rounded border border-[#5F8F4E]/40">
+                    <span className="inline-block mt-1.5 text-[9px] font-bold text-[#05521F] bg-white px-2 py-0.5 rounded border border-[#B7D8C1]">
                       ✓ Empresa Vinculada (Ambiente Exclusivo)
                     </span>
                   </div>
 
-                  <div className="rounded-lg bg-[#0B251A] p-2 text-[10px] text-slate-300 border border-[#2F6B3F]/30 space-y-1">
-                    <p className="font-semibold text-slate-200 flex items-center gap-1">
-                      <span className="text-[#5F8F4E]">🔒</span> Ambiente exclusivo da sua empresa
+                  <div className="rounded-lg bg-[#F0F4F1] p-2 text-[10px] text-[#718096] border border-[#E2E8E5] space-y-1">
+                    <p className="font-semibold text-[#263238] flex items-center gap-1">
+                      <span className="text-[#05521F]">🔒</span> Ambiente exclusivo da sua empresa
                     </p>
-                    <p className="text-slate-400 leading-relaxed">
+                    <p className="text-[#718096] leading-relaxed">
                       Seus dados e operações ficam protegidos em um ambiente separado e seguro.
                     </p>
                   </div>
@@ -258,13 +265,13 @@ export const Header: React.FC<HeaderProps> = ({
       <div className="flex-1 max-w-md mx-4 hidden lg:block">
         <button
           onClick={() => setIsSearchOpen(true)}
-          className="flex w-full items-center justify-between rounded-xl border border-[#2F6B3F]/40 bg-[#0B251A] px-3.5 py-1.5 text-xs text-slate-300 hover:border-[#5F8F4E]/60 hover:text-white transition-all shadow-inner cursor-pointer"
+          className="flex w-full items-center justify-between rounded-xl border border-[#E2E8E5] bg-[#F0F4F1] px-3.5 py-1.5 text-xs text-[#718096] hover:border-[#05521F]/40 hover:bg-white hover:text-[#263238] transition-all cursor-pointer shadow-2xs"
         >
           <div className="flex items-center gap-2">
-            <Search className="h-4 w-4 text-[#D8C7A3]" />
+            <Search className="h-4 w-4 text-[#718096]" />
             <span>Buscar clientes, talhões, drones, pilotos, OS, orçamentos...</span>
           </div>
-          <kbd className="rounded border border-[#2F6B3F] bg-[#123C2A] px-1.5 py-0.5 text-[10px] font-mono text-[#D8C7A3]">
+          <kbd className="rounded border border-[#E2E8E5] bg-white px-1.5 py-0.5 text-[10px] font-mono text-[#718096]">
             Ctrl+K
           </kbd>
         </button>
@@ -275,7 +282,7 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Mobile Search Button */}
         <button
           onClick={() => setIsSearchOpen(true)}
-          className="lg:hidden rounded-lg p-2 text-slate-300 hover:bg-[#2F6B3F]/30 hover:text-white transition-colors cursor-pointer"
+          className="lg:hidden rounded-lg p-2 text-[#718096] hover:bg-[#F0F4F1] hover:text-[#263238] transition-colors cursor-pointer"
           title="Pesquisa Global"
         >
           <Search className="h-5 w-5" />
@@ -284,10 +291,10 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Quick Copilot AI Button */}
         <button
           onClick={onOpenCopilot}
-          className="flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition-all border border-[#5F8F4E]/40 cursor-pointer"
+          className="flex items-center gap-1.5 rounded-xl bg-[#05521F] hover:bg-[#0B6B32] px-3 py-1.5 text-xs font-semibold text-white shadow-2xs transition-colors cursor-pointer"
           title="Pergunte ao Copiloto MOUTRYX (Inteligência Aeroagrícola)"
         >
-          <Sparkles className="h-3.5 w-3.5 text-[#D8C7A3] animate-pulse" />
+          <Sparkles className="h-3.5 w-3.5 text-white" />
           <span className="hidden sm:inline">Copiloto IA</span>
         </button>
 
@@ -300,8 +307,8 @@ export const Header: React.FC<HeaderProps> = ({
           }}
           className={`flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-medium border transition-colors cursor-pointer ${
             isFieldMode
-              ? 'bg-[#5F8F4E] text-white border-[#5F8F4E] font-bold shadow-md shadow-[#123C2A]/30'
-              : 'bg-[#2F6B3F]/20 text-slate-200 border-[#2F6B3F]/40 hover:bg-[#2F6B3F]/40'
+              ? 'bg-[#05521F] text-white border-[#05521F] font-bold shadow-2xs'
+              : 'bg-[#E8F3EC] text-[#05521F] border-[#B7D8C1] hover:bg-[#B7D8C1]/30'
           }`}
           title="Alternar Modo Campo (Otimizado para Piloto no Celular)"
         >
@@ -313,25 +320,25 @@ export const Header: React.FC<HeaderProps> = ({
         <div ref={alertsRef} className="relative">
           <button
             onClick={toggleAlerts}
-            className="relative rounded-lg p-2 text-slate-300 hover:bg-[#2F6B3F]/30 hover:text-white transition-colors cursor-pointer"
+            className="relative rounded-lg p-2 text-[#718096] hover:bg-[#F0F4F1] hover:text-[#263238] transition-colors cursor-pointer"
             title="Central de Alertas e Notificações"
           >
             <Bell className="h-5 w-5" />
             {totalAlerts > 0 && (
-              <span className="absolute top-1 right-1 flex h-4 w-4 items-center justify-center rounded-full bg-[#B94A48] text-[10px] font-bold text-white shadow-sm">
+              <span className="absolute top-1 right-1 flex h-4 w-4 items-center justify-center rounded-full bg-[#DC2626] text-[10px] font-bold text-white shadow-xs">
                 {totalAlerts}
               </span>
             )}
           </button>
 
           {isAlertsOpen && (
-            <div className="absolute right-0 mt-2 w-80 sm:w-96 max-w-[calc(100vw-1.5rem)] rounded-xl border border-[#2F6B3F]/40 bg-[#123C2A] p-3 shadow-2xl z-50 animate-fadeIn">
-              <div className="flex items-center justify-between pb-2 border-b border-[#2F6B3F]/40">
+            <div className="absolute right-0 mt-2 w-80 sm:w-96 max-w-[calc(100vw-1.5rem)] rounded-xl border border-[#E2E8E5] bg-white p-3 shadow-xl z-50 animate-fadeIn">
+              <div className="flex items-center justify-between pb-2 border-b border-[#E2E8E5]">
                 <div className="flex items-center gap-1.5">
-                  <Bell className="h-4 w-4 text-[#D8C7A3]" />
-                  <h4 className="text-xs font-bold text-white uppercase tracking-wider">Alertas Operacionais</h4>
+                  <Bell className="h-4 w-4 text-[#05521F]" />
+                  <h4 className="text-xs font-bold text-[#263238] uppercase tracking-wider">Alertas Operacionais</h4>
                 </div>
-                <span className="text-[11px] font-semibold text-slate-300">{totalAlerts} pendentes</span>
+                <span className="text-[11px] font-semibold text-[#718096]">{totalAlerts} pendentes</span>
               </div>
 
               <div className="mt-2 max-h-80 space-y-2 overflow-y-auto pr-1">
@@ -342,12 +349,12 @@ export const Header: React.FC<HeaderProps> = ({
                       setActiveTab('financeiro');
                       setIsAlertsOpen(false);
                     }}
-                    className="flex items-start gap-2.5 rounded-lg border border-[#B94A48]/50 bg-[#B94A48]/20 p-2.5 text-xs text-red-100 cursor-pointer hover:bg-[#B94A48]/30 transition-colors"
+                    className="flex items-start gap-2.5 rounded-lg border border-red-200 bg-red-50 p-2.5 text-xs text-red-900 cursor-pointer hover:bg-red-100 transition-colors"
                   >
-                    <AlertTriangle className="h-4 w-4 text-[#B94A48] shrink-0 mt-0.5" />
+                    <AlertTriangle className="h-4 w-4 text-[#DC2626] shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-bold text-white">🔴 Conta Vencida: R$ {rec.amount.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</p>
-                      <p className="text-[11px] text-red-200">{rec.clientName} • Venceu em {rec.dueDate}</p>
+                      <p className="font-bold text-red-950">🔴 Conta Vencida: {formatCurrency(rec.amount)}</p>
+                      <p className="text-[11px] text-red-700">{rec.clientName} • Venceu em {rec.dueDate}</p>
                     </div>
                   </div>
                 ))}
@@ -359,12 +366,12 @@ export const Header: React.FC<HeaderProps> = ({
                       setActiveTab('comissoes');
                       setIsAlertsOpen(false);
                     }}
-                    className="flex items-start gap-2.5 rounded-lg border border-[#2F6B3F]/60 bg-[#2F6B3F]/30 p-2.5 text-xs text-emerald-100 cursor-pointer hover:bg-[#2F6B3F]/50 transition-colors"
+                    className="flex items-start gap-2.5 rounded-lg border border-emerald-200 bg-emerald-50 p-2.5 text-xs text-emerald-900 cursor-pointer hover:bg-emerald-100 transition-colors"
                   >
-                    <DollarSign className="h-4 w-4 text-[#5F8F4E] shrink-0 mt-0.5" />
+                    <DollarSign className="h-4 w-4 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-bold text-white">💰 Comissão Liberada: R$ {comm.commissionAmount.toFixed(2)}</p>
-                      <p className="text-[11px] text-emerald-200">Piloto: {comm.pilotName} • {comm.osNumber}</p>
+                      <p className="font-bold text-emerald-950">💰 Comissão Liberada: {formatCurrency(comm.commissionAmount)}</p>
+                      <p className="text-[11px] text-emerald-700">Piloto: {comm.pilotName} • {comm.osNumber}</p>
                     </div>
                   </div>
                 ))}
@@ -376,12 +383,12 @@ export const Header: React.FC<HeaderProps> = ({
                       setActiveTab('drones');
                       setIsAlertsOpen(false);
                     }}
-                    className="flex items-start gap-2.5 rounded-lg border border-[#C6922E]/60 bg-[#C6922E]/20 p-2.5 text-xs text-amber-100 cursor-pointer hover:bg-[#C6922E]/30 transition-colors"
+                    className="flex items-start gap-2.5 rounded-lg border border-amber-200 bg-amber-50 p-2.5 text-xs text-amber-900 cursor-pointer hover:bg-amber-100 transition-colors"
                   >
-                    <Clock className="h-4 w-4 text-[#C6922E] shrink-0 mt-0.5" />
+                    <Clock className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-bold text-white">🟠 {bat.identifier}: {bat.cycles} Ciclos</p>
-                      <p className="text-[11px] text-amber-200">{bat.notes || 'Atingiu limite recomendado de ciclos.'}</p>
+                      <p className="font-bold text-amber-950">🟠 {bat.identifier}: {bat.cycles} Ciclos</p>
+                      <p className="text-[11px] text-amber-700">{bat.notes || 'Atingiu limite recomendado de ciclos.'}</p>
                     </div>
                   </div>
                 ))}
@@ -393,19 +400,19 @@ export const Header: React.FC<HeaderProps> = ({
                       setActiveTab('documentos');
                       setIsAlertsOpen(false);
                     }}
-                    className="flex items-start gap-2.5 rounded-lg border border-[#C6922E]/60 bg-[#C6922E]/20 p-2.5 text-xs text-amber-100 cursor-pointer hover:bg-[#C6922E]/30 transition-colors"
+                    className="flex items-start gap-2.5 rounded-lg border border-amber-200 bg-amber-50 p-2.5 text-xs text-amber-900 cursor-pointer hover:bg-amber-100 transition-colors"
                   >
-                    <FileText className="h-4 w-4 text-[#C6922E] shrink-0 mt-0.5" />
+                    <FileText className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-bold text-white">🟡 Documento Vencendo</p>
-                      <p className="text-[11px] text-amber-200">{doc.title} ({doc.relatedName})</p>
+                      <p className="font-bold text-amber-950">🟡 Documento Vencendo</p>
+                      <p className="text-[11px] text-amber-700">{doc.title} ({doc.relatedName})</p>
                     </div>
                   </div>
                 ))}
 
                 {totalAlerts === 0 && (
-                  <div className="py-6 text-center text-xs text-slate-300">
-                    <CheckCircle2 className="mx-auto h-7 w-7 text-[#5F8F4E] mb-1.5 opacity-90" />
+                  <div className="py-6 text-center text-xs text-[#718096]">
+                    <CheckCircle2 className="mx-auto h-7 w-7 text-[#22C55E] mb-1.5 opacity-90" />
                     Nenhum alerta crítico no momento. Operação normal.
                   </div>
                 )}
@@ -418,37 +425,37 @@ export const Header: React.FC<HeaderProps> = ({
         <div ref={roleRef} className="relative">
           <button
             onClick={toggleRole}
-            className="flex items-center gap-2 rounded-xl bg-[#2F6B3F]/25 px-2.5 py-1.5 text-xs border border-[#5F8F4E]/30 hover:bg-[#2F6B3F]/40 transition-colors cursor-pointer"
+            className="flex items-center gap-2 rounded-xl bg-[#F0F4F1] px-2.5 py-1.5 text-xs border border-[#E2E8E5] hover:bg-[#E8F3EC] hover:border-[#05521F]/40 transition-colors cursor-pointer"
           >
-            <div className="h-6 w-6 rounded-full bg-[#2F6B3F] flex items-center justify-center text-white font-bold text-xs border border-[#5F8F4E]/40">
+            <div className="h-6 w-6 rounded-full bg-[#05521F] flex items-center justify-center text-white font-bold text-xs">
               {currentUserName.charAt(0)}
             </div>
             <div className="text-left hidden sm:block">
-              <p className="font-bold text-xs leading-none text-slate-100">{currentUserName.split(' ')[0]}</p>
+              <p className="font-bold text-xs leading-none text-[#263238]">{currentUserName.split(' ')[0]}</p>
               <span className={`inline-block mt-0.5 text-[9px] px-1.5 py-0.2 rounded border ${roleLabels[currentUserRole]?.badgeClass || ''}`}>
                 {roleLabels[currentUserRole]?.title}
               </span>
             </div>
-            <ChevronDown className={`h-3 w-3 text-slate-400 transition-transform ${isRoleDropdownOpen ? 'rotate-180' : ''}`} />
+            <ChevronDown className={`h-3 w-3 text-[#718096] transition-transform ${isRoleDropdownOpen ? 'rotate-180' : ''}`} />
           </button>
 
           {isRoleDropdownOpen && (
-            <div className="absolute right-0 mt-2 w-72 max-w-[calc(100vw-1.5rem)] rounded-xl border border-[#2F6B3F]/40 bg-[#123C2A] p-2 shadow-2xl z-50 animate-fadeIn">
+            <div className="absolute right-0 mt-2 w-72 max-w-[calc(100vw-1.5rem)] rounded-xl border border-[#E2E8E5] bg-white p-2 shadow-xl z-50 animate-fadeIn">
               {authUser && (
-                <div className="p-2 mb-2 rounded-lg bg-[#0B251A] border border-[#2F6B3F]/30">
+                <div className="p-2 mb-2 rounded-lg bg-[#F0F4F1] border border-[#E2E8E5]">
                   <div className="flex items-center gap-2">
-                    <div className="h-8 w-8 rounded-full bg-[#2F6B3F] flex items-center justify-center text-white font-bold text-xs border border-[#5F8F4E]">
+                    <div className="h-8 w-8 rounded-full bg-[#05521F] flex items-center justify-center text-white font-bold text-xs">
                       {authUser.name.charAt(0)}
                     </div>
                     <div className="min-w-0 flex-1">
-                      <p className="font-bold text-xs text-white truncate">{authUser.name}</p>
-                      <p className="text-[10px] text-slate-400 truncate">{authUser.email}</p>
+                      <p className="font-bold text-xs text-[#263238] truncate">{authUser.name}</p>
+                      <p className="text-[10px] text-[#718096] truncate">{authUser.email}</p>
                     </div>
                   </div>
                 </div>
               )}
 
-              <div className="px-2 py-1 text-[11px] font-bold text-[#D8C7A3] uppercase tracking-wider">
+              <div className="px-2 py-1 text-[11px] font-bold text-[#718096] uppercase tracking-wider">
                 Simular Perfil / Permissão
               </div>
               {(Object.keys(roleLabels) as UserRole[]).map((role) => (
@@ -461,23 +468,23 @@ export const Header: React.FC<HeaderProps> = ({
                   }}
                   className={`flex w-full items-center justify-between rounded-lg px-3 py-1.5 text-left text-xs transition-colors cursor-pointer ${
                     currentUserRole === role
-                      ? 'bg-[#2F6B3F] text-white font-bold'
-                      : 'text-slate-200 hover:bg-[#2F6B3F]/30 hover:text-white'
+                      ? 'bg-[#E8F3EC] text-[#05521F] font-bold'
+                      : 'text-[#52636B] hover:bg-[#F0F4F1] hover:text-[#263238]'
                   }`}
                 >
                   <span>{roleLabels[role].title}</span>
-                  {currentUserRole === role && <CheckCircle2 className="h-3.5 w-3.5 text-[#D8C7A3]" />}
+                  {currentUserRole === role && <CheckCircle2 className="h-3.5 w-3.5 text-[#05521F]" />}
                 </button>
               ))}
 
-              <div className="mt-2 pt-2 border-t border-[#2F6B3F]/30">
+              <div className="mt-2 pt-2 border-t border-[#E2E8E5]">
                 <button
                   id="btn-header-logout"
                   onClick={async () => {
                     setIsRoleDropdownOpen(false);
                     await logout();
                   }}
-                  className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-xs font-semibold text-red-300 hover:bg-red-950/40 hover:text-red-200 transition-colors cursor-pointer"
+                  className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-xs font-semibold text-red-600 hover:bg-red-50 transition-colors cursor-pointer"
                 >
                   <LogOut className="h-3.5 w-3.5" />
                   <span>Encerrar Sessão (Logout)</span>

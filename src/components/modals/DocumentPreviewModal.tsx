@@ -59,8 +59,8 @@ function generateCertificateSvgUrl(doc: {
     <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1050" viewBox="0 0 800 1050">
       <defs>
         <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#123C2A" />
-          <stop offset="100%" stop-color="#2F6B3F" />
+          <stop offset="0%" stop-color="#111827" />
+          <stop offset="100%" stop-color="#05521F" />
         </linearGradient>
         <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
           <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f1f5f9" stroke-width="1"/>
@@ -70,18 +70,18 @@ function generateCertificateSvgUrl(doc: {
       <!-- Background -->
       <rect width="800" height="1050" fill="#ffffff" />
       <rect width="800" height="1050" fill="url(#grid)" />
-      <rect x="20" y="20" width="760" height="1010" rx="16" fill="none" stroke="#2F6B3F" stroke-width="3" stroke-dasharray="8 4" opacity="0.4" />
+      <rect x="20" y="20" width="760" height="1010" rx="16" fill="none" stroke="#05521F" stroke-width="3" stroke-dasharray="8 4" opacity="0.4" />
       
       <!-- Header Banner -->
       <rect x="35" y="35" width="730" height="160" rx="12" fill="url(#headerGrad)" />
       
-      <text x="70" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="900" fill="#D8C7A3" letter-spacing="2">
+      <text x="70" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="900" fill="#667085" letter-spacing="2">
         MOUTRYX GESTÃO AEROAGRÍCOLA
       </text>
       <text x="70" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#ffffff" opacity="0.9">
         CERTIFICADO DIGITAL DE CONFORMIDADE OPERACIONAL
       </text>
-      <text x="70" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#D8C7A3">
+      <text x="70" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#667085">
         TIPO: ${typeName} • AUTENTICIDADE VERIFICADA
       </text>
 
@@ -89,7 +89,7 @@ function generateCertificateSvgUrl(doc: {
       <rect x="60" y="230" width="680" height="680" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
       
       <!-- Seal / Icon badge -->
-      <circle cx="400" cy="310" r="45" fill="#2F6B3F" />
+      <circle cx="400" cy="310" r="45" fill="#05521F" />
       <path d="M 385 310 L 395 320 L 415 300" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
       
       <text x="400" y="385" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="middle">
@@ -258,14 +258,14 @@ export const DocumentPreviewModal: React.FC<DocumentPreviewModalProps> = ({
     >
       <div className="relative w-full max-w-4xl h-[88vh] flex flex-col rounded-3xl bg-white shadow-2xl border border-slate-200 overflow-hidden">
         {/* Header */}
-        <div className="flex items-center justify-between border-b border-slate-200 bg-[#123C2A] px-6 py-4 text-white">
+        <div className="flex items-center justify-between border-b border-slate-200 bg-[#111827] px-6 py-4 text-white">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#2F6B3F] text-[#D8C7A3] border border-[#5F8F4E]/40">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#05521F] text-[#667085] border border-[#05521F]/40">
               {isImage ? <ImageIcon className="h-5 w-5" /> : <FileText className="h-5 w-5" />}
             </div>
             <div className="min-w-0">
               <div className="flex items-center gap-2 flex-wrap">
-                <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-white/20 text-[#D8C7A3]">
+                <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-white/20 text-[#667085]">
                   {document.type?.toUpperCase() || 'DOCUMENTO'}
                 </span>
                 <h3 className="text-sm sm:text-base font-black truncate max-w-md">
@@ -294,7 +294,7 @@ export const DocumentPreviewModal: React.FC<DocumentPreviewModalProps> = ({
               id="btn-download-preview-doc"
               type="button"
               onClick={handleDownload}
-              className="flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] px-3.5 py-1.5 text-xs font-bold text-white transition-colors cursor-pointer shadow-xs border border-white/20"
+              className="flex items-center gap-1.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] px-3.5 py-1.5 text-xs font-bold text-white transition-colors cursor-pointer shadow-xs border border-white/20"
               title="Baixar arquivo para o computador"
             >
               <Download className="h-4 w-4" /> Baixar
@@ -345,7 +345,7 @@ export const DocumentPreviewModal: React.FC<DocumentPreviewModalProps> = ({
               </div>
             ) : (
               <div className="text-center p-8 bg-white rounded-2xl border border-slate-200 max-w-md shadow-xs space-y-3">
-                <FileText className="h-12 w-12 text-[#2F6B3F] mx-auto" />
+                <FileText className="h-12 w-12 text-[#05521F] mx-auto" />
                 <h4 className="font-bold text-slate-800 text-sm">{document.title}</h4>
                 <p className="text-xs text-slate-500">
                   Arquivo anexado com sucesso ({document.fileName}). Você pode visualizá-lo ou baixá-lo a qualquer momento.
@@ -354,7 +354,7 @@ export const DocumentPreviewModal: React.FC<DocumentPreviewModalProps> = ({
                   <button
                     type="button"
                     onClick={handleDownload}
-                    className="inline-flex items-center gap-2 rounded-xl bg-[#2F6B3F] text-white px-4 py-2 text-xs font-bold shadow-xs hover:bg-[#245431]"
+                    className="inline-flex items-center gap-2 rounded-xl bg-[#05521F] text-white px-4 py-2 text-xs font-bold shadow-xs hover:bg-[#2E7D32]"
                   >
                     <Download className="h-4 w-4" /> Baixar Arquivo
                   </button>

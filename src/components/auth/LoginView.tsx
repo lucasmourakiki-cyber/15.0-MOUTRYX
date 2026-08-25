@@ -164,9 +164,9 @@ export const LoginView: React.FC = () => {
   const currentDisplayError = localError || error;
 
   return (
-    <div className="min-h-screen w-full bg-gradient-to-br from-[#0B251A] via-[#123C2A] to-[#0D1E16] flex flex-col justify-center items-center p-4 sm:p-6 text-white">
-      {/* Background Subtle Grid Accent */}
-      <div className="absolute inset-0 bg-[radial-gradient(#2F6B3F_1px,transparent_1px)] [background-size:24px_24px] opacity-15 pointer-events-none" />
+    <div className="min-h-screen w-full bg-[#F7F8F7] flex flex-col justify-center items-center p-4 sm:p-6 text-[#111827]">
+      {/* Background Subtle Pattern */}
+      <div className="absolute inset-0 bg-[radial-gradient(#05521F_1px,transparent_1px)] [background-size:24px_24px] opacity-5 pointer-events-none" />
 
       <div className="relative w-full max-w-md z-10">
         {/* Header Branding */}
@@ -174,15 +174,15 @@ export const LoginView: React.FC = () => {
           <div className="flex justify-center mb-3">
             <MoutryxLogo variant="stacked" size="lg" />
           </div>
-          <p className="text-xs text-[#D8C7A3] font-medium tracking-wide">
+          <p className="text-xs text-[#667085] font-semibold tracking-wide uppercase">
             SISTEMA OPERACIONAL AEROAGRÍCOLA & GESTÃO DE DRONES
           </p>
         </div>
 
         {/* Auth Card */}
-        <div className="bg-[#17211C]/90 backdrop-blur-md border border-[#2F6B3F]/40 rounded-2xl p-6 sm:p-8 shadow-2xl">
+        <div className="bg-white border border-[#E2E6E3] rounded-2xl p-6 sm:p-8 shadow-sm">
           {/* Tab Switcher */}
-          <div className="flex rounded-xl bg-[#0B251A] p-1 mb-6 border border-[#2F6B3F]/30">
+          <div className="flex rounded-xl bg-[#F7F8F7] p-1 mb-6 border border-[#E2E6E3]">
             <button
               id="tab-login"
               type="button"
@@ -193,8 +193,8 @@ export const LoginView: React.FC = () => {
               }}
               className={`flex-1 py-2 text-xs font-bold rounded-lg transition-all cursor-pointer ${
                 mode === 'login'
-                  ? 'bg-[#2F6B3F] text-white shadow-md'
-                  : 'text-slate-400 hover:text-slate-200'
+                  ? 'bg-[#05521F] text-white shadow-2xs'
+                  : 'text-[#667085] hover:text-[#111827]'
               }`}
             >
               Acessar Sistema
@@ -209,8 +209,8 @@ export const LoginView: React.FC = () => {
               }}
               className={`flex-1 py-2 text-xs font-bold rounded-lg transition-all cursor-pointer ${
                 mode === 'register'
-                  ? 'bg-[#2F6B3F] text-white shadow-md'
-                  : 'text-slate-400 hover:text-slate-200'
+                  ? 'bg-[#05521F] text-white shadow-2xs'
+                  : 'text-[#667085] hover:text-[#111827]'
               }`}
             >
               Novo Cadastro
@@ -219,8 +219,8 @@ export const LoginView: React.FC = () => {
 
           {/* Error Banner */}
           {currentDisplayError && (
-            <div className="mb-5 flex items-start gap-2.5 rounded-xl border border-[#B94A48]/50 bg-[#B94A48]/20 p-3 text-xs text-red-200 animate-fadeIn">
-              <AlertCircle className="h-4 w-4 text-[#B94A48] shrink-0 mt-0.5" />
+            <div className="mb-5 flex items-start gap-2.5 rounded-xl border border-red-200 bg-red-50 p-3 text-xs text-red-700 animate-fadeIn">
+              <AlertCircle className="h-4 w-4 text-[#DC2626] shrink-0 mt-0.5" />
               <span>{currentDisplayError}</span>
             </div>
           )}
@@ -229,11 +229,11 @@ export const LoginView: React.FC = () => {
           {mode === 'login' ? (
             <form onSubmit={handleLoginSubmit} className="space-y-4">
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1.5" htmlFor="login-email">
+                <label className="block text-xs font-semibold text-[#111827] mb-1.5" htmlFor="login-email">
                   E-mail Profissional
                 </label>
                 <div className="relative">
-                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#667085]">
                     <Mail className="h-4 w-4" />
                   </div>
                   <input
@@ -243,17 +243,17 @@ export const LoginView: React.FC = () => {
                     value={loginEmail}
                     onChange={(e) => setLoginEmail(e.target.value)}
                     placeholder="seu.email@empresa.com.br"
-                    className="w-full pl-9 pr-3 py-2.5 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#5F8F4E] transition-colors"
+                    className="w-full pl-9 pr-3 py-2.5 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] placeholder-[#667085] focus:outline-none focus:border-[#05521F] focus:bg-white transition-colors"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1.5" htmlFor="login-password">
+                <label className="block text-xs font-semibold text-[#111827] mb-1.5" htmlFor="login-password">
                   Senha
                 </label>
                 <div className="relative">
-                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#667085]">
                     <Lock className="h-4 w-4" />
                   </div>
                   <input
@@ -263,12 +263,12 @@ export const LoginView: React.FC = () => {
                     value={loginPassword}
                     onChange={(e) => setLoginPassword(e.target.value)}
                     placeholder="••••••••"
-                    className="w-full pl-9 pr-10 py-2.5 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#5F8F4E] transition-colors"
+                    className="w-full pl-9 pr-10 py-2.5 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] placeholder-[#667085] focus:outline-none focus:border-[#05521F] focus:bg-white transition-colors"
                   />
                   <button
                     type="button"
                     onClick={() => setShowPassword(!showPassword)}
-                    className="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-slate-200 cursor-pointer"
+                    className="absolute inset-y-0 right-0 pr-3 flex items-center text-[#667085] hover:text-[#111827] cursor-pointer"
                   >
                     {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                   </button>
@@ -279,7 +279,7 @@ export const LoginView: React.FC = () => {
                 id="btn-login-submit"
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white font-bold text-xs tracking-wide shadow-lg shadow-[#2F6B3F]/30 transition-all cursor-pointer disabled:opacity-50"
+                className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white font-bold text-xs tracking-wide shadow-2xs transition-colors cursor-pointer disabled:opacity-50"
               >
                 {isSubmitting ? (
                   <>
@@ -298,11 +298,11 @@ export const LoginView: React.FC = () => {
             /* Register Form */
             <form onSubmit={handleRegisterSubmit} className="space-y-3.5">
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1" htmlFor="reg-name">
+                <label className="block text-xs font-semibold text-[#111827] mb-1" htmlFor="reg-name">
                   Nome Completo
                 </label>
                 <div className="relative">
-                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#667085]">
                     <User className="h-4 w-4" />
                   </div>
                   <input
@@ -312,17 +312,17 @@ export const LoginView: React.FC = () => {
                     value={regName}
                     onChange={(e) => setRegName(e.target.value)}
                     placeholder="Ex: João da Silva"
-                    className="w-full pl-9 pr-3 py-2 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#5F8F4E]"
+                    className="w-full pl-9 pr-3 py-2 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] placeholder-[#667085] focus:outline-none focus:border-[#05521F] focus:bg-white"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1" htmlFor="reg-email">
+                <label className="block text-xs font-semibold text-[#111827] mb-1" htmlFor="reg-email">
                   E-mail
                 </label>
                 <div className="relative">
-                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#667085]">
                     <Mail className="h-4 w-4" />
                   </div>
                   <input
@@ -332,18 +332,18 @@ export const LoginView: React.FC = () => {
                     value={regEmail}
                     onChange={(e) => setRegEmail(e.target.value)}
                     placeholder="seu.email@empresa.com"
-                    className="w-full pl-9 pr-3 py-2 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#5F8F4E]"
+                    className="w-full pl-9 pr-3 py-2 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] placeholder-[#667085] focus:outline-none focus:border-[#05521F] focus:bg-white"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-300 mb-1" htmlFor="reg-password">
+                  <label className="block text-xs font-semibold text-[#111827] mb-1" htmlFor="reg-password">
                     Senha (mín. 6)
                   </label>
                   <div className="relative">
-                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#667085]">
                       <Lock className="h-3.5 w-3.5" />
                     </div>
                     <input
@@ -353,17 +353,17 @@ export const LoginView: React.FC = () => {
                       value={regPassword}
                       onChange={(e) => setRegPassword(e.target.value)}
                       placeholder="••••••"
-                      className="w-full pl-8 pr-2 py-2 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#5F8F4E]"
+                      className="w-full pl-8 pr-2 py-2 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] placeholder-[#667085] focus:outline-none focus:border-[#05521F] focus:bg-white"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-300 mb-1" htmlFor="reg-phone">
+                  <label className="block text-xs font-semibold text-[#111827] mb-1" htmlFor="reg-phone">
                     WhatsApp / Fone
                   </label>
                   <div className="relative">
-                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#667085]">
                       <Phone className="h-3.5 w-3.5" />
                     </div>
                     <input
@@ -372,18 +372,18 @@ export const LoginView: React.FC = () => {
                       value={regPhone}
                       onChange={(e) => setRegPhone(e.target.value)}
                       placeholder="(66) 99999-9999"
-                      className="w-full pl-8 pr-2 py-2 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#5F8F4E]"
+                      className="w-full pl-8 pr-2 py-2 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] placeholder-[#667085] focus:outline-none focus:border-[#05521F] focus:bg-white"
                     />
                   </div>
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1" htmlFor="reg-company-name">
+                <label className="block text-xs font-semibold text-[#111827] mb-1" htmlFor="reg-company-name">
                   Nome da Empresa / Operação Agrícola (Tenant)
                 </label>
                 <div className="relative">
-                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#667085]">
                     <Building2 className="h-4 w-4" />
                   </div>
                   <input
@@ -393,14 +393,14 @@ export const LoginView: React.FC = () => {
                     value={regCompanyName}
                     onChange={(e) => setRegCompanyName(e.target.value)}
                     placeholder="Ex: AgroVoo Pulverização Agrícola"
-                    className="w-full pl-9 pr-3 py-2 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#5F8F4E]"
+                    className="w-full pl-9 pr-3 py-2 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] placeholder-[#667085] focus:outline-none focus:border-[#05521F] focus:bg-white"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-300 mb-1" htmlFor="reg-city">
+                  <label className="block text-xs font-semibold text-[#111827] mb-1" htmlFor="reg-city">
                     Cidade / UF
                   </label>
                   <div className="flex gap-1.5">
@@ -410,7 +410,7 @@ export const LoginView: React.FC = () => {
                       value={regCity}
                       onChange={(e) => setRegCity(e.target.value)}
                       placeholder="Sorriso"
-                      className="flex-1 px-2.5 py-2 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#5F8F4E]"
+                      className="flex-1 px-2.5 py-2 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] placeholder-[#667085] focus:outline-none focus:border-[#05521F] focus:bg-white"
                     />
                     <input
                       id="reg-state"
@@ -419,20 +419,20 @@ export const LoginView: React.FC = () => {
                       value={regState}
                       onChange={(e) => setRegState(e.target.value.toUpperCase())}
                       placeholder="MT"
-                      className="w-12 px-2 py-2 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white uppercase text-center focus:outline-none focus:border-[#5F8F4E]"
+                      className="w-12 px-2 py-2 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] uppercase text-center focus:outline-none focus:border-[#05521F] focus:bg-white"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-300 mb-1" htmlFor="reg-role">
+                  <label className="block text-xs font-semibold text-[#111827] mb-1" htmlFor="reg-role">
                     Função Principal
                   </label>
                   <select
                     id="reg-role"
                     value={regRole}
                     onChange={(e) => setRegRole(e.target.value as UserRole)}
-                    className="w-full py-2 px-2.5 bg-[#0B251A] border border-[#2F6B3F]/40 rounded-xl text-xs text-white focus:outline-none focus:border-[#5F8F4E]"
+                    className="w-full py-2 px-2.5 bg-[#F7F8F7] border border-[#E2E6E3] rounded-xl text-xs text-[#111827] focus:outline-none focus:border-[#05521F]"
                   >
                     <option value="proprietario">Proprietário</option>
                     <option value="administrador">Administrador</option>
@@ -444,10 +444,10 @@ export const LoginView: React.FC = () => {
               </div>
 
               {/* SaaS Isolated Tenant Guarantee */}
-              <div className="rounded-xl bg-[#0B251A]/90 p-2.5 border border-[#2F6B3F]/40 text-[11px] text-slate-300 flex items-start gap-2">
-                <ShieldCheck className="h-4 w-4 text-[#5F8F4E] shrink-0 mt-0.5" />
+              <div className="rounded-xl bg-[#E7F3EA] p-2.5 border border-[#05521F]/20 text-[11px] text-[#05521F] flex items-start gap-2">
+                <ShieldCheck className="h-4 w-4 text-[#05521F] shrink-0 mt-0.5" />
                 <span className="leading-tight text-[10.5px]">
-                  <strong className="text-white font-semibold">1 Assinatura = 1 Empresa Exclusiva.</strong> Seu cadastro provisiona um ambiente SaaS isolado e protegido com seus próprios drones, clientes e finanças.
+                  <strong className="text-[#111827] font-bold">1 Assinatura = 1 Empresa Exclusiva.</strong> Seu cadastro provisiona um ambiente SaaS isolado e protegido com seus próprios drones, clientes e finanças.
                 </span>
               </div>
 
@@ -455,7 +455,7 @@ export const LoginView: React.FC = () => {
                 id="btn-register-submit"
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full mt-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#5F8F4E] hover:bg-[#4E763F] text-white font-bold text-xs tracking-wide shadow-lg shadow-[#5F8F4E]/30 transition-all cursor-pointer disabled:opacity-50"
+                className="w-full mt-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white font-bold text-xs tracking-wide shadow-2xs transition-colors cursor-pointer disabled:opacity-50"
               >
                 {isSubmitting ? (
                   <>
@@ -473,13 +473,13 @@ export const LoginView: React.FC = () => {
           )}
 
           {/* Fast Demo Accounts Quick Fill */}
-          <div className="mt-6 pt-5 border-t border-[#2F6B3F]/30">
+          <div className="mt-6 pt-5 border-t border-[#E2E6E3]">
             <div className="flex items-center justify-between mb-2.5">
-              <span className="text-[11px] font-bold text-[#D8C7A3] uppercase tracking-wider flex items-center gap-1.5">
-                <Sparkles className="h-3.5 w-3.5 text-[#D8C7A3]" />
+              <span className="text-[11px] font-bold text-[#667085] uppercase tracking-wider flex items-center gap-1.5">
+                <Sparkles className="h-3.5 w-3.5 text-[#05521F]" />
                 Acesso Rápido de Demonstração
               </span>
-              <span className="text-[10px] text-slate-400">1-clique para entrar</span>
+              <span className="text-[10px] text-[#667085]">1-clique para entrar</span>
             </div>
 
             <div className="grid grid-cols-2 gap-2">
@@ -489,17 +489,17 @@ export const LoginView: React.FC = () => {
                   type="button"
                   onClick={() => handleQuickLogin(acc)}
                   disabled={isSubmitting}
-                  className="flex flex-col items-start p-2 rounded-xl bg-[#0B251A]/80 hover:bg-[#2F6B3F]/30 border border-[#2F6B3F]/40 hover:border-[#5F8F4E] transition-all text-left cursor-pointer group disabled:opacity-50"
+                  className="flex flex-col items-start p-2.5 rounded-xl bg-[#F7F8F7] hover:bg-[#E7F3EA] hover:border-[#05521F]/30 border border-[#E2E6E3] transition-colors text-left cursor-pointer group disabled:opacity-50"
                 >
                   <div className="flex items-center justify-between w-full">
-                    <span className="text-xs font-bold text-slate-100 group-hover:text-white truncate">
+                    <span className="text-xs font-bold text-[#111827] group-hover:text-[#05521F] truncate">
                       {acc.label}
                     </span>
                     <span className={`text-[9px] px-1.5 py-0.2 rounded border font-semibold ${acc.badge}`}>
                       {acc.role.split(' ')[0]}
                     </span>
                   </div>
-                  <span className="text-[10px] text-slate-400 truncate mt-0.5">{acc.email}</span>
+                  <span className="text-[10px] text-[#667085] truncate mt-0.5">{acc.email}</span>
                 </button>
               ))}
             </div>
@@ -507,9 +507,9 @@ export const LoginView: React.FC = () => {
         </div>
 
         {/* Footer Security Note */}
-        <div className="mt-6 text-center text-[11px] text-slate-400 flex items-center justify-center gap-1.5">
-          <ShieldCheck className="h-3.5 w-3.5 text-[#5F8F4E]" />
-          <span>Autenticação criptografada com scrypt e sessões HMAC-SHA256</span>
+        <div className="mt-6 text-center text-[11px] text-[#667085] flex items-center justify-center gap-1.5 font-medium">
+          <ShieldCheck className="h-3.5 w-3.5 text-[#05521F]" />
+          <span>Autenticação criptografada com scrypt e sessões seguras HMAC-SHA256</span>
         </div>
       </div>
     </div>

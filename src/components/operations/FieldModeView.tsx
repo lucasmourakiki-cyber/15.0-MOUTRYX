@@ -1383,7 +1383,7 @@ export const FieldModeView: React.FC = () => {
   };
 
   return (
-    <div className="flex flex-col min-h-screen bg-[#F4F6F1] text-[#17211C] relative">
+    <div className="flex flex-col min-h-screen bg-[#F7F8F7] text-[#111827] relative">
       {/* Real-time Toast Feedback Notification */}
       {toastNotification && (
         <div className="fixed top-4 right-4 z-50 max-w-sm w-full animate-in fade-in slide-in-from-top-4 duration-300">
@@ -1434,16 +1434,16 @@ export const FieldModeView: React.FC = () => {
         </div>
       )}
       {/* 1. TOP HEADER & STATUS BAR */}
-      <div className="sticky top-0 z-20 bg-[#123C2A] text-white border-b border-[#2F6B3F]/40 px-4 py-3 shadow-md">
+      <div className="sticky top-0 z-20 bg-[#111827] text-white border-b border-[#05521F]/40 px-4 py-3 shadow-md">
         <div className="max-w-4xl mx-auto flex items-center justify-between gap-2">
           {/* Brand & Greeting */}
           <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-2xl bg-[#2F6B3F] text-white shadow-inner">
+            <div className="p-2 rounded-2xl bg-[#05521F] text-white shadow-inner">
               <Smartphone className="h-5 w-5" />
             </div>
             <div>
               <div className="flex items-center gap-1.5">
-                <span className="text-[10px] font-black tracking-widest text-[#D8C7A3] uppercase">
+                <span className="text-[10px] font-black tracking-widest text-[#667085] uppercase">
                   MODO CAMPO
                 </span>
                 <span className="px-1.5 py-0.2 rounded-sm bg-white/10 text-[9px] font-bold text-white/80">
@@ -1508,7 +1508,7 @@ export const FieldModeView: React.FC = () => {
             {/* Greeting & Filter Tabs */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
               <div>
-                <h2 className="text-xl font-black text-[#123C2A]">Operações em Campo</h2>
+                <h2 className="text-xl font-black text-[#111827]">Operações em Campo</h2>
                 <p className="text-xs text-slate-600">
                   Escala cronológica de serviços programados para aplicação aérea agrícola.
                 </p>
@@ -1521,7 +1521,7 @@ export const FieldModeView: React.FC = () => {
                   onClick={() => setActiveFilter('hoje')}
                   className={`flex-1 sm:flex-initial px-3.5 py-2 rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1.5 whitespace-nowrap ${
                     activeFilter === 'hoje'
-                      ? 'bg-white text-[#123C2A] shadow-xs'
+                      ? 'bg-white text-[#111827] shadow-xs'
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
@@ -1529,7 +1529,7 @@ export const FieldModeView: React.FC = () => {
                   <span
                     className={`px-1.5 py-0.5 text-[10px] font-black rounded-full leading-none ${
                       activeFilter === 'hoje'
-                        ? 'bg-[#123C2A] text-[#D8C7A3]'
+                        ? 'bg-[#111827] text-[#667085]'
                         : 'bg-slate-300 text-slate-700'
                     }`}
                   >
@@ -1561,7 +1561,7 @@ export const FieldModeView: React.FC = () => {
                   onClick={() => setActiveFilter('todas')}
                   className={`flex-1 sm:flex-initial px-3.5 py-2 rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1.5 whitespace-nowrap ${
                     activeFilter === 'todas'
-                      ? 'bg-white text-[#123C2A] shadow-xs'
+                      ? 'bg-white text-[#111827] shadow-xs'
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
@@ -1569,7 +1569,7 @@ export const FieldModeView: React.FC = () => {
                   <span
                     className={`px-1.5 py-0.5 text-[10px] font-black rounded-full leading-none ${
                       activeFilter === 'todas'
-                        ? 'bg-[#123C2A] text-[#D8C7A3]'
+                        ? 'bg-[#111827] text-[#667085]'
                         : 'bg-slate-300 text-slate-700'
                     }`}
                   >
@@ -1581,7 +1581,7 @@ export const FieldModeView: React.FC = () => {
                   onClick={() => setActiveFilter('concluidas')}
                   className={`flex-1 sm:flex-initial px-3.5 py-2 rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1.5 whitespace-nowrap ${
                     activeFilter === 'concluidas'
-                      ? 'bg-white text-[#123C2A] shadow-xs'
+                      ? 'bg-white text-[#111827] shadow-xs'
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
@@ -1589,7 +1589,7 @@ export const FieldModeView: React.FC = () => {
                   <span
                     className={`px-1.5 py-0.5 text-[10px] font-black rounded-full leading-none ${
                       activeFilter === 'concluidas'
-                        ? 'bg-[#123C2A] text-[#D8C7A3]'
+                        ? 'bg-[#111827] text-[#667085]'
                         : 'bg-slate-300 text-slate-700'
                     }`}
                   >
@@ -1604,8 +1604,8 @@ export const FieldModeView: React.FC = () => {
               <div className="bg-white rounded-3xl p-4 sm:p-6 border-2 border-slate-200 shadow-sm space-y-4">
                 {/* Header with Title */}
                 <div className="flex items-center justify-between gap-2 flex-wrap pb-2 border-b border-slate-100">
-                  <div className="flex items-center gap-2 text-xs sm:text-sm font-black text-[#123C2A] uppercase tracking-wider">
-                    <Calendar className="h-4 w-4 sm:h-5 sm:w-5 text-[#2F6B3F]" />
+                  <div className="flex items-center gap-2 text-xs sm:text-sm font-black text-[#111827] uppercase tracking-wider">
+                    <Calendar className="h-4 w-4 sm:h-5 sm:w-5 text-[#05521F]" />
                     <span>📅 FILTRAR POR PERÍODO DE CONCLUSÃO</span>
                   </div>
                   <span className="text-[11px] font-bold text-slate-500">
@@ -1630,7 +1630,7 @@ export const FieldModeView: React.FC = () => {
                       }}
                       className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5 ${
                         appliedFilterStartDate === getShiftedDateStr(0) && appliedFilterEndDate === getShiftedDateStr(0)
-                          ? 'bg-[#123C2A] text-white shadow-xs'
+                          ? 'bg-[#111827] text-white shadow-xs'
                           : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                       }`}
                     >
@@ -1649,7 +1649,7 @@ export const FieldModeView: React.FC = () => {
                       }}
                       className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5 ${
                         appliedFilterStartDate === getShiftedDateStr(1) && appliedFilterEndDate === getShiftedDateStr(1)
-                          ? 'bg-[#123C2A] text-white shadow-xs'
+                          ? 'bg-[#111827] text-white shadow-xs'
                           : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                       }`}
                     >
@@ -1668,7 +1668,7 @@ export const FieldModeView: React.FC = () => {
                       }}
                       className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5 ${
                         appliedFilterStartDate === getShiftedDateStr(7) && appliedFilterEndDate === getShiftedDateStr(0)
-                          ? 'bg-[#123C2A] text-white shadow-xs'
+                          ? 'bg-[#111827] text-white shadow-xs'
                           : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                       }`}
                     >
@@ -1687,7 +1687,7 @@ export const FieldModeView: React.FC = () => {
                       }}
                       className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5 ${
                         appliedFilterStartDate === getShiftedDateStr(30) && appliedFilterEndDate === getShiftedDateStr(0)
-                          ? 'bg-[#123C2A] text-white shadow-xs'
+                          ? 'bg-[#111827] text-white shadow-xs'
                           : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                       }`}
                     >
@@ -1706,7 +1706,7 @@ export const FieldModeView: React.FC = () => {
                       }}
                       className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5 ${
                         appliedFilterStartDate === getMonthStartDateStr() && appliedFilterEndDate === getShiftedDateStr(0)
-                          ? 'bg-[#123C2A] text-white shadow-xs'
+                          ? 'bg-[#111827] text-white shadow-xs'
                           : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                       }`}
                     >
@@ -1741,7 +1741,7 @@ export const FieldModeView: React.FC = () => {
                       type="date"
                       value={filterStartDate}
                       onChange={(e) => setFilterStartDate(e.target.value)}
-                      className="w-full text-sm font-black px-4 py-3 rounded-2xl border-2 border-slate-300 bg-slate-50 focus:bg-white focus:border-[#2F6B3F] focus:ring-1 focus:ring-[#2F6B3F] outline-none text-[#123C2A]"
+                      className="w-full text-sm font-black px-4 py-3 rounded-2xl border-2 border-slate-300 bg-slate-50 focus:bg-white focus:border-[#05521F] focus:ring-1 focus:ring-[#05521F] outline-none text-[#111827]"
                     />
                   </div>
 
@@ -1753,7 +1753,7 @@ export const FieldModeView: React.FC = () => {
                       type="date"
                       value={filterEndDate}
                       onChange={(e) => setFilterEndDate(e.target.value)}
-                      className="w-full text-sm font-black px-4 py-3 rounded-2xl border-2 border-slate-300 bg-slate-50 focus:bg-white focus:border-[#2F6B3F] focus:ring-1 focus:ring-[#2F6B3F] outline-none text-[#123C2A]"
+                      className="w-full text-sm font-black px-4 py-3 rounded-2xl border-2 border-slate-300 bg-slate-50 focus:bg-white focus:border-[#05521F] focus:ring-1 focus:ring-[#05521F] outline-none text-[#111827]"
                     />
                   </div>
 
@@ -1773,7 +1773,7 @@ export const FieldModeView: React.FC = () => {
                         setAppliedFilterStartDate(start);
                         setAppliedFilterEndDate(end);
                       }}
-                      className="w-full py-3 px-4 rounded-2xl bg-[#123C2A] hover:bg-[#0B251A] text-white text-xs sm:text-sm font-black flex items-center justify-center gap-2 transition-all cursor-pointer shadow-md min-h-[48px]"
+                      className="w-full py-3 px-4 rounded-2xl bg-[#111827] hover:bg-[#111827] text-white text-xs sm:text-sm font-black flex items-center justify-center gap-2 transition-all cursor-pointer shadow-md min-h-[48px]"
                     >
                       <Search className="h-4 w-4" />
                       <span>FILTRAR</span>
@@ -1785,7 +1785,7 @@ export const FieldModeView: React.FC = () => {
                 <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2 flex-wrap text-xs">
                   <div className="flex items-center gap-1.5 text-slate-700">
                     <span className="font-semibold">Exibindo operações concluídas:</span>
-                    <span className="font-black text-[#123C2A] bg-[#123C2A]/10 px-2.5 py-1 rounded-lg">
+                    <span className="font-black text-[#111827] bg-[#111827]/10 px-2.5 py-1 rounded-lg">
                       {appliedFilterStartDate && appliedFilterEndDate && appliedFilterStartDate === appliedFilterEndDate
                         ? `📅 ${formatDateBR(appliedFilterStartDate)}`
                         : appliedFilterStartDate && appliedFilterEndDate
@@ -1808,7 +1808,7 @@ export const FieldModeView: React.FC = () => {
 
             {/* HERO CARD: OPERAÇÃO EM ANDAMENTO (DESTAQUE MÁXIMO) */}
             {ongoingOperation ? (
-              <div className="rounded-3xl p-5 sm:p-6 bg-gradient-to-br from-amber-950 via-slate-900 to-[#123C2A] text-white shadow-xl border-2 border-amber-500/70 relative overflow-hidden">
+              <div className="rounded-3xl p-5 sm:p-6 bg-gradient-to-br from-amber-950 via-slate-900 to-[#111827] text-white shadow-xl border-2 border-amber-500/70 relative overflow-hidden">
                 {/* Ambient glow */}
                 <div className="absolute top-0 right-0 w-72 h-72 bg-amber-500/15 rounded-full blur-3xl pointer-events-none" />
 
@@ -1889,8 +1889,8 @@ export const FieldModeView: React.FC = () => {
             ) : (
               /* HERO CARD: PRÓXIMA OPERAÇÃO AGENDADA (quando nenhuma está em andamento) */
               nextPendingOS && activeFilter !== 'concluidas' && (
-                <div className="rounded-3xl p-5 sm:p-6 bg-gradient-to-br from-[#123C2A] via-[#164732] to-[#0B251A] text-white shadow-xl border-2 border-[#5F8F4E]/40 relative overflow-hidden">
-                  <div className="absolute top-0 right-0 w-72 h-72 bg-[#5F8F4E]/15 rounded-full blur-3xl pointer-events-none" />
+                <div className="rounded-3xl p-5 sm:p-6 bg-gradient-to-br from-[#111827] via-[#164732] to-[#111827] text-white shadow-xl border-2 border-[#05521F]/40 relative overflow-hidden">
+                  <div className="absolute top-0 right-0 w-72 h-72 bg-[#05521F]/15 rounded-full blur-3xl pointer-events-none" />
 
                   <div className="relative z-10 space-y-4">
                     <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -1904,7 +1904,7 @@ export const FieldModeView: React.FC = () => {
                         </span>
                       </div>
 
-                      <div className="px-3 py-1.5 rounded-xl bg-white/15 border border-white/20 text-xs font-black text-[#D8C7A3] flex items-center gap-1.5 shadow-xs">
+                      <div className="px-3 py-1.5 rounded-xl bg-white/15 border border-white/20 text-xs font-black text-[#667085] flex items-center gap-1.5 shadow-xs">
                         <Clock className="h-3.5 w-3.5 text-emerald-400" />
                         <span>
                           📅 {formatDateBR(nextPendingOS.scheduledDate)} — {nextPendingOS.scheduledTime || '08:00'}
@@ -1954,7 +1954,7 @@ export const FieldModeView: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => handleSelectOS(nextPendingOS)}
-                      className="w-full py-3.5 px-5 rounded-2xl bg-[#5F8F4E] hover:bg-[#4d773d] text-white text-sm font-black flex items-center justify-center gap-2 shadow-lg transition-all cursor-pointer hover:scale-[1.01]"
+                      className="w-full py-3.5 px-5 rounded-2xl bg-[#05521F] hover:bg-[#4d773d] text-white text-sm font-black flex items-center justify-center gap-2 shadow-lg transition-all cursor-pointer hover:scale-[1.01]"
                     >
                       <span>INICIAR OPERAÇÃO</span>
                       <ChevronRight className="h-5 w-5" />
@@ -1968,7 +1968,7 @@ export const FieldModeView: React.FC = () => {
             {groupedOSList.length === 0 ? (
               <div className="rounded-3xl border-2 border-dashed border-slate-300 p-8 text-center bg-white space-y-3 shadow-xs">
                 <div className="p-3 bg-slate-100 rounded-2xl w-fit mx-auto text-slate-500">
-                  <Calendar className="h-8 w-8 text-[#5F8F4E]" />
+                  <Calendar className="h-8 w-8 text-[#05521F]" />
                 </div>
                 <div>
                   <h3 className="text-base font-black text-slate-800">
@@ -1981,7 +1981,7 @@ export const FieldModeView: React.FC = () => {
                   {activeFilter === 'concluidas' && (
                     <p className="text-xs font-bold text-slate-500 mt-1">
                       Período consultado:{' '}
-                      <strong className="text-[#123C2A]">
+                      <strong className="text-[#111827]">
                         {appliedFilterStartDate && appliedFilterEndDate && appliedFilterStartDate === appliedFilterEndDate
                           ? formatDateBR(appliedFilterStartDate)
                           : appliedFilterStartDate && appliedFilterEndDate
@@ -2015,9 +2015,9 @@ export const FieldModeView: React.FC = () => {
                         <div
                           className={`p-2 rounded-xl text-white font-black text-xs ${
                             group.category === 'hoje'
-                              ? 'bg-[#123C2A]'
+                              ? 'bg-[#111827]'
                               : group.category === 'amanha'
-                              ? 'bg-[#2F6B3F]'
+                              ? 'bg-[#05521F]'
                               : group.category === 'sem_data'
                               ? 'bg-amber-600'
                               : 'bg-slate-700'
@@ -2062,14 +2062,14 @@ export const FieldModeView: React.FC = () => {
                                 ? 'border-slate-200 bg-slate-50/80 opacity-95'
                                 : isCancelled
                                 ? 'border-rose-200 bg-rose-50/40 opacity-80'
-                                : 'border-slate-200 hover:border-[#5F8F4E] bg-white'
+                                : 'border-slate-200 hover:border-[#05521F] bg-white'
                             }`}
                           >
                             {/* 1. DATA E HORÁRIO EM GRANDE DESTAQUE NO TOPO */}
-                            <div className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl bg-[#123C2A]/5 border border-[#123C2A]/10 mb-3.5">
+                            <div className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl bg-[#111827]/5 border border-[#111827]/10 mb-3.5">
                               <div className="flex items-center gap-2">
-                                <Calendar className="h-4 w-4 text-[#123C2A]" />
-                                <span className="text-sm font-black text-[#123C2A] tracking-tight">
+                                <Calendar className="h-4 w-4 text-[#111827]" />
+                                <span className="text-sm font-black text-[#111827] tracking-tight">
                                   {isFinished ? (
                                     <span>
                                       Concluída em: {formatDateBR(getOSCompletionDate(os) || os.completedDate || os.scheduledDate)}
@@ -2097,7 +2097,7 @@ export const FieldModeView: React.FC = () => {
                                       ? 'bg-blue-800 text-white'
                                       : isCancelled
                                       ? 'bg-rose-700 text-white'
-                                      : 'bg-[#5F8F4E]/15 text-[#123C2A]'
+                                      : 'bg-[#05521F]/15 text-[#111827]'
                                   }`}
                                 >
                                   <Plane className="h-5 w-5" />
@@ -2165,7 +2165,7 @@ export const FieldModeView: React.FC = () => {
                                       <span className="text-[10px] text-slate-500 font-bold block uppercase tracking-wider">
                                         Área Contratada
                                       </span>
-                                      <span className="font-black text-[#123C2A] text-sm">
+                                      <span className="font-black text-[#111827] text-sm">
                                         {os.areaHa.toLocaleString('pt-BR')} ha
                                       </span>
                                     </div>
@@ -2217,7 +2217,7 @@ export const FieldModeView: React.FC = () => {
                                   ? 'bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-md font-black'
                                   : isFinished
                                   ? 'bg-slate-100 hover:bg-slate-200 text-slate-700'
-                                  : 'bg-[#2F6B3F] hover:bg-[#235330] text-white shadow-sm'
+                                  : 'bg-[#05521F] hover:bg-[#2E7D32] text-white shadow-sm'
                               }`}
                             >
                               <span>
@@ -2248,7 +2248,7 @@ export const FieldModeView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSelectedOSId(null)}
-                className="flex items-center gap-1 text-xs font-bold text-slate-600 hover:text-[#123C2A] p-1.5 rounded-xl hover:bg-slate-100 transition-colors cursor-pointer"
+                className="flex items-center gap-1 text-xs font-bold text-slate-600 hover:text-[#111827] p-1.5 rounded-xl hover:bg-slate-100 transition-colors cursor-pointer"
               >
                 <ArrowLeft className="h-4 w-4" />
                 <span>Voltar à lista</span>
@@ -2272,7 +2272,7 @@ export const FieldModeView: React.FC = () => {
                     ? 'bg-amber-500 text-slate-950 font-black animate-pulse shadow-xs'
                     : osOperationalState === 'concluido'
                     ? 'bg-slate-800 text-white'
-                    : 'bg-[#123C2A]/10 text-[#123C2A]'
+                    : 'bg-[#111827]/10 text-[#111827]'
                 }`}
               >
                 {osOperationalState === 'pausado'
@@ -2316,12 +2316,12 @@ export const FieldModeView: React.FC = () => {
             <div className="space-y-3.5 bg-slate-100/70 p-3 sm:p-4 rounded-3xl border border-slate-200 min-h-[420px]">
               {/* Message 1: Initial Briefing from MOUTRYX System */}
               <div className="flex items-start gap-2.5 max-w-xl">
-                <div className="p-2 rounded-2xl bg-[#123C2A] text-[#D8C7A3] shrink-0 mt-1 shadow-sm">
+                <div className="p-2 rounded-2xl bg-[#111827] text-[#667085] shrink-0 mt-1 shadow-sm">
                   <Plane className="h-4 w-4" />
                 </div>
                 <div className="rounded-3xl rounded-tl-sm bg-white p-4 shadow-sm border border-slate-200/80 space-y-3 text-xs">
                   <div className="flex items-center justify-between border-b border-slate-100 pb-2">
-                    <span className="font-extrabold text-[#123C2A] text-sm">
+                    <span className="font-extrabold text-[#111827] text-sm">
                       Briefing Operacional MOUTRYX
                     </span>
                     <span className="text-[10px] font-bold text-slate-400">
@@ -2335,23 +2335,23 @@ export const FieldModeView: React.FC = () => {
 
                   <div className="space-y-1.5 p-3 rounded-2xl bg-slate-50 border border-slate-200/60 text-slate-800">
                     <div className="flex items-center gap-1.5">
-                      <User className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                      <User className="h-3.5 w-3.5 text-[#05521F]" />
                       <span><strong>Cliente:</strong> {selectedOS.clientName}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <MapPin className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                      <MapPin className="h-3.5 w-3.5 text-[#05521F]" />
                       <span><strong>Propriedade:</strong> {selectedOS.propertyName || 'Fazenda'}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <Sprout className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                      <Sprout className="h-3.5 w-3.5 text-[#05521F]" />
                       <span><strong>Talhão:</strong> {selectedOS.talhaoName || 'Talhão 01'}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <Sprout className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                      <Sprout className="h-3.5 w-3.5 text-[#05521F]" />
                       <span><strong>Cultura:</strong> {selectedOS.crop}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <Ruler className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                      <Ruler className="h-3.5 w-3.5 text-[#05521F]" />
                       <span>
                         <strong>Área contratada:</strong>{' '}
                         <span className="text-emerald-700 font-bold">
@@ -2360,7 +2360,7 @@ export const FieldModeView: React.FC = () => {
                       </span>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <Plane className="h-3.5 w-3.5 text-[#2F6B3F]" />
+                      <Plane className="h-3.5 w-3.5 text-[#05521F]" />
                       <span><strong>Drone:</strong> {selectedOS.droneModel || 'DJI Agras T100'}</span>
                     </div>
                     {selectedOS.products && selectedOS.products.length > 0 && (
@@ -2394,7 +2394,7 @@ export const FieldModeView: React.FC = () => {
                   </div>
 
                   {osOperationalState === 'agendado' && (
-                    <div className="pt-2 text-center text-xs font-black text-[#123C2A]">
+                    <div className="pt-2 text-center text-xs font-black text-[#111827]">
                       Pronto para iniciar? Toque no botão verde abaixo.
                     </div>
                   )}
@@ -2422,7 +2422,7 @@ export const FieldModeView: React.FC = () => {
                           <p className="font-medium">
                             Drone {action.payload.droneModel || 'DJI Agras'} conectado e parâmetros de voo registrados.
                           </p>
-                          <p className="text-[11px] font-bold text-[#2F6B3F]">
+                          <p className="text-[11px] font-bold text-[#05521F]">
                             Boa operação, {action.pilotName || currentPilotName}.
                           </p>
                         </div>
@@ -2516,7 +2516,7 @@ export const FieldModeView: React.FC = () => {
                   case 'PHOTO':
                     return (
                       <div key={action.id} className="flex items-start gap-2.5 max-w-xl">
-                        <div className="p-2 rounded-2xl bg-[#123C2A] text-[#D8C7A3] shrink-0 mt-1 shadow-sm">
+                        <div className="p-2 rounded-2xl bg-[#111827] text-[#667085] shrink-0 mt-1 shadow-sm">
                           <Camera className="h-4 w-4" />
                         </div>
                         <div className="rounded-3xl rounded-tl-sm bg-white border border-slate-200 p-4 shadow-sm space-y-2 text-xs">
@@ -2548,7 +2548,7 @@ export const FieldModeView: React.FC = () => {
                   case 'APPLIED_AREA':
                     return (
                       <div key={action.id} className="flex items-start gap-2.5 max-w-xl">
-                        <div className="p-2 rounded-2xl bg-[#2F6B3F] text-white shrink-0 mt-1 shadow-sm">
+                        <div className="p-2 rounded-2xl bg-[#05521F] text-white shrink-0 mt-1 shadow-sm">
                           <Ruler className="h-4 w-4" />
                         </div>
                         <div className="rounded-3xl rounded-tl-sm bg-emerald-50 border border-emerald-200 p-4 shadow-sm space-y-1 text-xs text-emerald-950">
@@ -2560,10 +2560,10 @@ export const FieldModeView: React.FC = () => {
                               {action.displayTime}
                             </span>
                           </div>
-                          <p className="font-black text-base text-[#123C2A]">
+                          <p className="font-black text-base text-[#111827]">
                             {action.payload.appliedAreaHa?.toLocaleString('pt-BR')} ha aplicados
                           </p>
-                          <p className="text-xs font-bold text-[#2F6B3F]">
+                          <p className="text-xs font-bold text-[#05521F]">
                             ({action.payload.appliedPercentage?.toLocaleString('pt-BR')}% da área contratada de {action.payload.contractedAreaHa} ha)
                           </p>
                         </div>
@@ -2617,12 +2617,12 @@ export const FieldModeView: React.FC = () => {
                   case 'FINISH_OPERATION':
                     return (
                       <div key={action.id} className="flex items-start gap-2.5 max-w-xl">
-                        <div className="p-2 rounded-2xl bg-[#123C2A] text-[#D8C7A3] shrink-0 mt-1 shadow-sm">
+                        <div className="p-2 rounded-2xl bg-[#111827] text-[#667085] shrink-0 mt-1 shadow-sm">
                           <CheckCircle2 className="h-5 w-5" />
                         </div>
-                        <div className="rounded-3xl rounded-tl-sm bg-[#123C2A] text-white p-5 shadow-lg border border-emerald-600/40 space-y-3 text-xs">
+                        <div className="rounded-3xl rounded-tl-sm bg-[#111827] text-white p-5 shadow-lg border border-emerald-600/40 space-y-3 text-xs">
                           <div className="flex items-center justify-between border-b border-white/10 pb-2">
-                            <span className="font-black text-sm text-[#D8C7A3] uppercase tracking-wider">
+                            <span className="font-black text-sm text-[#667085] uppercase tracking-wider">
                               🔴 OPERAÇÃO FINALIZADA
                             </span>
                             <span className="text-[10px] font-bold text-white/70">
@@ -2768,7 +2768,7 @@ export const FieldModeView: React.FC = () => {
                     onClick={() => setIsFinishModalOpen(true)}
                     className="flex flex-col items-center justify-center p-2 sm:p-2.5 rounded-2xl bg-slate-900 hover:bg-slate-950 text-white transition-all cursor-pointer shadow-sm active:scale-95 min-h-[62px]"
                   >
-                    <CheckCircle2 className="h-5 w-5 mb-0.5 text-[#D8C7A3]" />
+                    <CheckCircle2 className="h-5 w-5 mb-0.5 text-[#667085]" />
                     <span className="text-[9px] sm:text-[11px] font-black leading-tight uppercase tracking-tight">Finalizar</span>
                   </button>
                 </div>
@@ -2780,9 +2780,9 @@ export const FieldModeView: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setIsSummaryModalOpen(true)}
-                  className="flex-1 py-3.5 px-4 rounded-2xl bg-[#123C2A] hover:bg-[#0B251A] active:bg-[#05140e] text-white font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer min-h-[52px]"
+                  className="flex-1 py-3.5 px-4 rounded-2xl bg-[#111827] hover:bg-[#111827] active:bg-[#111827] text-white font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer min-h-[52px]"
                 >
-                  <FileText className="h-4 w-4 text-[#D8C7A3]" />
+                  <FileText className="h-4 w-4 text-[#667085]" />
                   <span>VER RESUMO DA OPERAÇÃO</span>
                 </button>
                 <button

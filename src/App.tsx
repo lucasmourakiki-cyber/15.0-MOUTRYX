@@ -114,11 +114,11 @@ const AppContent: React.FC = () => {
   // Loading state while checking active session
   if (isLoading) {
     return (
-      <div className="flex h-screen w-full items-center justify-center bg-gradient-to-br from-[#0B251A] via-[#123C2A] to-[#0D1E16] text-white">
+      <div className="flex h-screen w-full items-center justify-center bg-gradient-to-br from-[#111827] via-[#111827] to-[#111827] text-white">
         <div className="flex flex-col items-center gap-4">
           <MoutryxLogo variant="stacked" size="lg" />
-          <div className="flex items-center gap-2.5 text-xs text-[#D8C7A3] font-medium">
-            <div className="h-4 w-4 border-2 border-[#5F8F4E] border-t-transparent rounded-full animate-spin" />
+          <div className="flex items-center gap-2.5 text-xs text-[#667085] font-medium">
+            <div className="h-4 w-4 border-2 border-[#05521F] border-t-transparent rounded-full animate-spin" />
             <span>Iniciando ambiente seguro MOUTRYX...</span>
           </div>
         </div>
@@ -132,7 +132,7 @@ const AppContent: React.FC = () => {
   }
 
   return (
-    <div className="flex h-screen w-full overflow-hidden bg-[#F4F6F1] font-sans antialiased text-[#17211C]">
+    <div className="flex h-screen w-full overflow-hidden bg-[#F6F8F7] font-sans antialiased text-[#263238]">
       {/* Sidebar Navigation */}
       <Sidebar
         isOpen={isMobileSidebarOpen}

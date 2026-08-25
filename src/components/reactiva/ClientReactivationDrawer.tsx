@@ -93,7 +93,7 @@ export const ClientReactivationDrawer: React.FC<ClientReactivationDrawerProps> =
         id="client-reactivation-drawer"
       >
         {/* DRAWER TOP HEADER */}
-        <div className="bg-[#15231B] text-white p-5 flex items-start justify-between border-b border-[#243B2E]">
+        <div className="bg-[#111827] text-white p-5 flex items-start justify-between border-b border-[#111827]">
           <div className="space-y-1">
             <div className="flex items-center gap-2 flex-wrap">
               <h3 className="text-lg font-bold text-white">
@@ -131,7 +131,7 @@ export const ClientReactivationDrawer: React.FC<ClientReactivationDrawerProps> =
         </div>
 
         {/* DRAWER BODY */}
-        <div className="flex-1 overflow-y-auto p-5 space-y-6 bg-[#F9FAF7]">
+        <div className="flex-1 overflow-y-auto p-5 space-y-6 bg-[#F7F8F7]">
           {/* ESSENTIAL STATUS & PRIORITY SUMMARY */}
           <div className="bg-white rounded-xl p-4 border border-stone-200 shadow-xs space-y-3">
             <div className="flex items-center justify-between">
@@ -421,7 +421,7 @@ export const ClientReactivationDrawer: React.FC<ClientReactivationDrawerProps> =
               onReactivate(client);
               onClose();
             }}
-            className="flex-1 inline-flex items-center justify-center gap-1.5 bg-[#15231B] hover:bg-[#22392C] text-white py-2.5 px-3 rounded-xl font-bold text-xs shadow-xs transition-colors cursor-pointer"
+            className="flex-1 inline-flex items-center justify-center gap-1.5 bg-[#111827] hover:bg-[#111827] text-white py-2.5 px-3 rounded-xl font-bold text-xs shadow-xs transition-colors cursor-pointer"
           >
             <Send className="w-4 h-4 text-emerald-400" />
             <span>Reativar Cliente</span>

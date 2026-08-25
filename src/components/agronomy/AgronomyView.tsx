@@ -211,8 +211,8 @@ export const AgronomyView: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <FlaskConical className="h-6 w-6 text-[#2F6B3F]" />
-            <h1 className="text-xl sm:text-2xl font-black text-[#17211C]">
+            <FlaskConical className="h-6 w-6 text-[#05521F]" />
+            <h1 className="text-xl sm:text-2xl font-black text-[#111827]">
               Culturas & Produtos Fitossanitários
             </h1>
           </div>
@@ -224,7 +224,7 @@ export const AgronomyView: React.FC = () => {
         <div className="flex items-center gap-2">
           <button
             onClick={openAddModal}
-            className="flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2 text-xs font-bold transition-colors shadow-md cursor-pointer border border-[#5F8F4E]/30"
+            className="flex items-center gap-1.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2 text-xs font-bold transition-colors shadow-md cursor-pointer border border-[#05521F]/30"
           >
             <Plus className="h-4 w-4" /> Adicionar Produto
           </button>
@@ -239,7 +239,7 @@ export const AgronomyView: React.FC = () => {
         <button
           onClick={() => setActiveTab('defensivos')}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 cursor-pointer ${
-            activeTab === 'defensivos' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            activeTab === 'defensivos' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           Produtos & Agroquímicos ({products.length})
@@ -248,7 +248,7 @@ export const AgronomyView: React.FC = () => {
         <button
           onClick={() => setActiveTab('culturas')}
           className={`pb-3 text-xs font-bold transition-colors border-b-2 cursor-pointer ${
-            activeTab === 'culturas' ? 'border-[#2F6B3F] text-[#2F6B3F]' : 'border-transparent text-slate-500 hover:text-slate-800'
+            activeTab === 'culturas' ? 'border-[#05521F] text-[#05521F]' : 'border-transparent text-slate-500 hover:text-slate-800'
           }`}
         >
           Culturas Agrícolas ({crops.length})
@@ -268,7 +268,7 @@ export const AgronomyView: React.FC = () => {
                   placeholder="Buscar por produto comercial, princípio ativo, fabricante, MAPA..."
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs text-slate-800 placeholder-slate-400 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -313,7 +313,7 @@ export const AgronomyView: React.FC = () => {
                 </p>
                 <button
                   onClick={openAddModal}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-4 py-2 text-xs font-bold transition-colors shadow-sm cursor-pointer"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-4 py-2 text-xs font-bold transition-colors shadow-sm cursor-pointer"
                 >
                   <Plus className="h-4 w-4" /> Adicionar Produto
                 </button>
@@ -323,7 +323,7 @@ export const AgronomyView: React.FC = () => {
                 <div
                   key={p.id}
                   className={`rounded-2xl border bg-white p-5 shadow-xs transition-all space-y-3 ${
-                    p.status === 'inativo' ? 'border-slate-300 opacity-60 bg-slate-50/50' : 'border-slate-200 hover:border-[#2F6B3F]/50'
+                    p.status === 'inativo' ? 'border-slate-300 opacity-60 bg-slate-50/50' : 'border-slate-200 hover:border-[#05521F]/50'
                   }`}
                 >
                   <div className="flex justify-between items-start gap-3">
@@ -333,7 +333,7 @@ export const AgronomyView: React.FC = () => {
                           {p.productClass?.toUpperCase() || 'DEFENSIVO'}
                         </span>
                         {p.mapaRegistration && (
-                          <span className="bg-emerald-50 text-[#2F6B3F] text-[10px] font-bold px-2 py-0.5 rounded border border-emerald-100">
+                          <span className="bg-emerald-50 text-[#05521F] text-[10px] font-bold px-2 py-0.5 rounded border border-emerald-100">
                             MAPA: {p.mapaRegistration}
                           </span>
                         )}
@@ -342,7 +342,7 @@ export const AgronomyView: React.FC = () => {
                         </span>
                       </div>
                       
-                      <h3 className="font-black text-base text-[#17211C] mt-1.5 flex items-center gap-2">
+                      <h3 className="font-black text-base text-[#111827] mt-1.5 flex items-center gap-2">
                         {p.commercialName}
                         {p.status === 'inativo' && (
                           <span className="text-[10px] bg-slate-200 text-slate-600 font-bold px-2 py-0.5 rounded-full">
@@ -350,7 +350,7 @@ export const AgronomyView: React.FC = () => {
                           </span>
                         )}
                       </h3>
-                      <p className="text-xs font-semibold text-[#2F6B3F] mt-0.5">
+                      <p className="text-xs font-semibold text-[#05521F] mt-0.5">
                         I.A.: {p.activeIngredient || 'Não informado'}
                       </p>
                     </div>
@@ -359,7 +359,7 @@ export const AgronomyView: React.FC = () => {
                       <button
                         onClick={() => openEditModal(p)}
                         title="Editar produto"
-                        className="p-1.5 text-slate-500 hover:text-[#2F6B3F] hover:bg-emerald-50 rounded-lg transition-colors cursor-pointer"
+                        className="p-1.5 text-slate-500 hover:text-[#05521F] hover:bg-emerald-50 rounded-lg transition-colors cursor-pointer"
                       >
                         <Edit className="h-4 w-4" />
                       </button>
@@ -380,7 +380,7 @@ export const AgronomyView: React.FC = () => {
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                     <div className="p-2 bg-slate-50 rounded-xl border border-slate-200">
                       <span className="text-slate-500 text-[9px] font-bold uppercase block">Dose Sugerida</span>
-                      <span className="font-extrabold text-[#2F6B3F] mt-0.5 block truncate">
+                      <span className="font-extrabold text-[#05521F] mt-0.5 block truncate">
                         {p.recommendedDoseRange || `0.5 ${p.unit || 'L'}/ha`}
                       </span>
                     </div>
@@ -439,10 +439,10 @@ export const AgronomyView: React.FC = () => {
             <div key={c.id} className="p-5 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-2">
               <div className="flex justify-between items-start">
                 <div>
-                  <h3 className="font-black text-base text-[#17211C]">{c.name}</h3>
+                  <h3 className="font-black text-base text-[#111827]">{c.name}</h3>
                   <p className="text-xs text-slate-500">Ciclo padrão: {c.standardCycleDays} dias</p>
                 </div>
-                <span className="bg-emerald-100 text-[#2F6B3F] text-xs font-bold px-2 py-0.5 rounded">
+                <span className="bg-emerald-100 text-[#05521F] text-xs font-bold px-2 py-0.5 rounded">
                   {c.category}
                 </span>
               </div>
@@ -467,7 +467,7 @@ export const AgronomyView: React.FC = () => {
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xs">
           <div className="relative w-full max-w-2xl max-h-[90vh] rounded-2xl bg-white p-6 shadow-2xl overflow-y-auto space-y-4 text-slate-800">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-              <div className="flex items-center gap-2 text-[#2F6B3F] font-black text-base">
+              <div className="flex items-center gap-2 text-[#05521F] font-black text-base">
                 <FlaskConical className="h-5 w-5" />
                 {editingProduct ? 'Editar Produto Fitossanitário' : 'Cadastrar Novo Produto Fitossanitário'}
               </div>
@@ -501,7 +501,7 @@ export const AgronomyView: React.FC = () => {
                       setCommercialName(e.target.value);
                       if (validationError) setValidationError(null);
                     }}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -512,7 +512,7 @@ export const AgronomyView: React.FC = () => {
                     placeholder="Ex: Bayer, Syngenta, FMC, Corteva, BASF..."
                     value={manufacturer}
                     onChange={(e) => setManufacturer(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -523,7 +523,7 @@ export const AgronomyView: React.FC = () => {
                     placeholder="Ex: Trifloxistrobina + Protioconazol"
                     value={activeIngredient}
                     onChange={(e) => setActiveIngredient(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -532,7 +532,7 @@ export const AgronomyView: React.FC = () => {
                   <select
                     value={productClass}
                     onChange={(e) => setProductClass(e.target.value as ProductClass)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   >
                     <option value="Fungicida">Fungicida</option>
                     <option value="Herbicida">Herbicida</option>
@@ -550,7 +550,7 @@ export const AgronomyView: React.FC = () => {
                   <select
                     value={unit}
                     onChange={(e) => setUnit(e.target.value as 'L' | 'mL' | 'kg' | 'g')}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   >
                     <option value="L">Litros (L)</option>
                     <option value="mL">Mililitros (mL)</option>
@@ -566,7 +566,7 @@ export const AgronomyView: React.FC = () => {
                     placeholder="Ex: 012218 (MAPA)"
                     value={mapaRegistration}
                     onChange={(e) => setMapaRegistration(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -577,7 +577,7 @@ export const AgronomyView: React.FC = () => {
                     placeholder="Ex: SC, EC, WG, SL..."
                     value={formulation}
                     onChange={(e) => setFormulation(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -588,7 +588,7 @@ export const AgronomyView: React.FC = () => {
                     placeholder="Ex: 0.4 a 0.5 L/ha"
                     value={recommendedDoseRange}
                     onChange={(e) => setRecommendedDoseRange(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -600,7 +600,7 @@ export const AgronomyView: React.FC = () => {
                     max="100"
                     value={defaultVolumeCalda}
                     onChange={(e) => setDefaultVolumeCalda(Number(e.target.value) || 10)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
 
@@ -612,7 +612,7 @@ export const AgronomyView: React.FC = () => {
                     max="180"
                     value={safetyIntervalDays}
                     onChange={(e) => setSafetyIntervalDays(Number(e.target.value) || 0)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   />
                 </div>
               </div>
@@ -624,7 +624,7 @@ export const AgronomyView: React.FC = () => {
                   placeholder="Ex: Soja, Milho, Algodão, Cana-de-Açúcar"
                   value={authorizedCropsInput}
                   onChange={(e) => setAuthorizedCropsInput(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -635,7 +635,7 @@ export const AgronomyView: React.FC = () => {
                   placeholder="Ex: Ferrugem Asiática, Mancha Alvo, Helicoverpa, Lagarta do Cartucho"
                   value={targetPestsInput}
                   onChange={(e) => setTargetPestsInput(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -645,7 +645,7 @@ export const AgronomyView: React.FC = () => {
                   <select
                     value={toxicologicalClass}
                     onChange={(e) => setToxicologicalClass(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   >
                     <option value="I - Extremamente Tóxico">I - Extremamente Tóxico (Faixa Vermelha)</option>
                     <option value="II - Altamente Tóxico">II - Altamente Tóxico (Faixa Amarela)</option>
@@ -660,7 +660,7 @@ export const AgronomyView: React.FC = () => {
                   <select
                     value={environmentalClass}
                     onChange={(e) => setEnvironmentalClass(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                    className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                   >
                     <option value="I - Altamente Perigoso">I - Altamente Perigoso (Classe I)</option>
                     <option value="II - Muito Perigoso">II - Muito Perigoso (Classe II)</option>
@@ -677,7 +677,7 @@ export const AgronomyView: React.FC = () => {
                   placeholder="Ex: Respeitar condições de vento (< 15 km/h) e umidade relativa (> 50%)..."
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#2F6B3F]"
+                  className="w-full rounded-xl border border-slate-300 p-2.5 font-semibold text-slate-800 focus:outline-hidden focus:border-[#05521F]"
                 />
               </div>
 
@@ -691,7 +691,7 @@ export const AgronomyView: React.FC = () => {
                 </button>
                 <button
                   type="submit"
-                  className="rounded-xl bg-[#2F6B3F] hover:bg-[#245431] text-white px-5 py-2.5 font-bold shadow-md flex items-center gap-1.5 cursor-pointer transition-colors border border-[#5F8F4E]/30"
+                  className="rounded-xl bg-[#05521F] hover:bg-[#2E7D32] text-white px-5 py-2.5 font-bold shadow-md flex items-center gap-1.5 cursor-pointer transition-colors border border-[#05521F]/30"
                 >
                   <CheckCircle2 className="h-4 w-4" /> {editingProduct ? 'Salvar Alterações' : 'Cadastrar Produto'}
                 </button>
